@@ -68,7 +68,7 @@
         "description": "US Property & Casualty Insurance Comparison and Rate Intelligence",
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://policyguideusa.com/state-guide.html?q={search_term_string}",
+          "target": "https://policyguideusa.com/state-guide?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       },
@@ -469,12 +469,12 @@
         </div>
         <div style="font-size: 0.84rem; color: var(--color-text-dim);">
           Popular State Guidelines: 
-          <a href="/state-guide#CA" style="color: var(--color-primary); font-weight: 600;">California</a> &bull; 
-          <a href="/state-guide#FL" style="color: var(--color-primary); font-weight: 600;">Florida</a> &bull; 
-          <a href="/state-guide#TX" style="color: var(--color-primary); font-weight: 600;">Texas</a> &bull; 
-          <a href="/state-guide#NY" style="color: var(--color-primary); font-weight: 600;">New York</a> &bull; 
-          <a href="/state-guide#OH" style="color: var(--color-primary); font-weight: 600;">Ohio</a> &bull; 
-          <a href="/state-guide#PA" style="color: var(--color-primary); font-weight: 600;">Pennsylvania</a>
+          <a href="/state-california-insurance" style="color: var(--color-primary); font-weight: 600;">California</a> &bull; 
+          <a href="/state-florida-insurance" style="color: var(--color-primary); font-weight: 600;">Florida</a> &bull; 
+          <a href="/state-texas-insurance" style="color: var(--color-primary); font-weight: 600;">Texas</a> &bull; 
+          <a href="/state-new-york-insurance" style="color: var(--color-primary); font-weight: 600;">New York</a> &bull; 
+          <a href="/state-ohio-insurance" style="color: var(--color-primary); font-weight: 600;">Ohio</a> &bull; 
+          <a href="/state-pennsylvania-insurance" style="color: var(--color-primary); font-weight: 600;">Pennsylvania</a>
         </div>
         <div id="zip-result" class="hidden" style="margin-top: 1rem;"></div>
       </div>
@@ -516,14 +516,49 @@
       </div>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; text-align: center;">
-        <a href="/state-guide#CA" class="btn btn-secondary">California (CA)</a>
-        <a href="/state-guide#FL" class="btn btn-secondary">Florida (FL)</a>
-        <a href="/state-guide#TX" class="btn btn-secondary">Texas (TX)</a>
-        <a href="/state-guide#NY" class="btn btn-secondary">New York (NY)</a>
-        <a href="/state-guide#PA" class="btn btn-secondary">Pennsylvania (PA)</a>
-        <a href="/state-guide#OH" class="btn btn-secondary">Ohio (OH)</a>
-        <a href="/state-guide#IL" class="btn btn-secondary">Illinois (IL)</a>
+        <a href="/state-california-insurance" class="btn btn-secondary">California (CA)</a>
+        <a href="/state-florida-insurance" class="btn btn-secondary">Florida (FL)</a>
+        <a href="/state-texas-insurance" class="btn btn-secondary">Texas (TX)</a>
+        <a href="/state-new-york-insurance" class="btn btn-secondary">New York (NY)</a>
+        <a href="/state-pennsylvania-insurance" class="btn btn-secondary">Pennsylvania (PA)</a>
+        <a href="/state-ohio-insurance" class="btn btn-secondary">Ohio (OH)</a>
+        <a href="/state-illinois-insurance" class="btn btn-secondary">Illinois (IL)</a>
+        <a href="/state-georgia-insurance" class="btn btn-secondary">Georgia (GA)</a>
+        <a href="/state-north-carolina-insurance" class="btn btn-secondary">North Carolina (NC)</a>
+        <a href="/state-michigan-insurance" class="btn btn-secondary">Michigan (MI)</a>
+        <a href="/state-new-jersey-insurance" class="btn btn-secondary">New Jersey (NJ)</a>
         <a href="/state-guide" class="btn btn-primary">Browse All 50 States &rarr;</a>
+      </div>
+
+      <!-- Metro & Vehicle Rate Hubs (pSEO Crawl Mesh) -->
+      <div style="margin-top: 2.25rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+        <div style="background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.35rem;">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.75rem;">🏙️ Top US Metro Rate Guides</h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: 0.86rem;">
+            <a href="/city-los-angeles-insurance" class="btn btn-outline btn-sm">Los Angeles</a>
+            <a href="/city-miami-insurance" class="btn btn-outline btn-sm">Miami</a>
+            <a href="/city-houston-insurance" class="btn btn-outline btn-sm">Houston</a>
+            <a href="/city-new-york-insurance" class="btn btn-outline btn-sm">New York City</a>
+            <a href="/city-chicago-insurance" class="btn btn-outline btn-sm">Chicago</a>
+            <a href="/city-dallas-insurance" class="btn btn-outline btn-sm">Dallas</a>
+            <a href="/city-atlanta-insurance" class="btn btn-outline btn-sm">Atlanta</a>
+            <a href="/city-phoenix-insurance" class="btn btn-outline btn-sm">Phoenix</a>
+            <a href="/city-guide" style="color: var(--color-primary); font-weight: 700; align-self: center; margin-left: 0.25rem;">All 15 Cities &rarr;</a>
+          </div>
+        </div>
+        <div style="background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.35rem;">
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.75rem;">🚘 Popular Vehicle Insurance Costs</h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: 0.86rem;">
+            <a href="/vehicle-tesla-model-y-insurance" class="btn btn-outline btn-sm">Tesla Model Y</a>
+            <a href="/vehicle-tesla-model-3-insurance" class="btn btn-outline btn-sm">Tesla Model 3</a>
+            <a href="/vehicle-ford-f150-insurance" class="btn btn-outline btn-sm">Ford F-150</a>
+            <a href="/vehicle-toyota-rav4-insurance" class="btn btn-outline btn-sm">Toyota RAV4</a>
+            <a href="/vehicle-honda-civic-insurance" class="btn btn-outline btn-sm">Honda Civic</a>
+            <a href="/vehicle-honda-crv-insurance" class="btn btn-outline btn-sm">Honda CR-V</a>
+            <a href="/vehicle-subaru-outback-insurance" class="btn btn-outline btn-sm">Subaru Outback</a>
+            <a href="/calculator-vehicle-rate" style="color: var(--color-primary); font-weight: 700; align-self: center; margin-left: 0.25rem;">All Models &rarr;</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>

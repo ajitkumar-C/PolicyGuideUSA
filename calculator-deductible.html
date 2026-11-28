@@ -44,27 +44,63 @@
     }
   </style>
 
-  <!-- WebApplication Schema for Google Rich Snippets -->
+  <!-- WebApplication, FAQPage & BreadcrumbList Schema for Google Rich Snippets -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Insurance Deductible Break-Even Simulator",
-    "url": "https://policyguideusa.com/calculator-deductible",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "description": "Calculate break-even payback timelines when choosing between $500, $1,000, and $2,500 auto and home insurance deductibles.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "PolicyGuide USA",
-      "url": "https://policyguideusa.com",
-      "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
-    }
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://policyguideusa.com/calculator-deductible#app",
+        "name": "Insurance Deductible Break-Even Simulator",
+        "url": "https://policyguideusa.com/calculator-deductible",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Calculate break-even payback timelines when choosing between $500, $1,000, and $2,500 auto and home insurance deductibles.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "PolicyGuide USA",
+          "url": "https://policyguideusa.com",
+          "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://policyguideusa.com/calculator-deductible#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is a $500 or $1,000 deductible better for car insurance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Raising your collision and comprehensive deductible from $500 to $1,000 saves an average of 12% to 15% annually ($220 to $280/year). If you drive claim-free for 22 to 26 months, your cumulative premium savings exceed the $500 extra deductible risk."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should you choose a $2,500 homeowners insurance deductible?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A $2,500 all-peril home deductible cuts homeowners premiums by 10% to 15% and prevents small nuisance claims that trigger 3-to-5-year CLUE report rate surcharges, provided you keep $2,500 in a dedicated emergency fund."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://policyguideusa.com/calculator-deductible#breadcrumbs",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://policyguideusa.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://policyguideusa.com/calculators" },
+          { "@type": "ListItem", "position": 3, "name": "Deductible Break-Even Simulator", "item": "https://policyguideusa.com/calculator-deductible" }
+        ]
+      }
+    ]
   }
   </script>
 </head>

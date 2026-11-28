@@ -1,0 +1,633 @@
+{
+  "states": [
+    {
+      "slug": "state-alabama-insurance",
+      "name": "Alabama",
+      "code": "AL",
+      "region": "South",
+      "avgAuto": 1720,
+      "avgHome": 1980
+    },
+    {
+      "slug": "state-alaska-insurance",
+      "name": "Alaska",
+      "code": "AK",
+      "region": "West",
+      "avgAuto": 1650,
+      "avgHome": 1280
+    },
+    {
+      "slug": "state-arizona-insurance",
+      "name": "Arizona",
+      "code": "AZ",
+      "region": "West",
+      "avgAuto": 1940,
+      "avgHome": 1560
+    },
+    {
+      "slug": "state-arkansas-insurance",
+      "name": "Arkansas",
+      "code": "AR",
+      "region": "South",
+      "avgAuto": 1810,
+      "avgHome": 2320
+    },
+    {
+      "slug": "state-california-insurance",
+      "name": "California",
+      "code": "CA",
+      "region": "West",
+      "avgAuto": 2280,
+      "avgHome": 1480
+    },
+    {
+      "slug": "state-colorado-insurance",
+      "name": "Colorado",
+      "code": "CO",
+      "region": "West",
+      "avgAuto": 2190,
+      "avgHome": 2450
+    },
+    {
+      "slug": "state-connecticut-insurance",
+      "name": "Connecticut",
+      "code": "CT",
+      "region": "Northeast",
+      "avgAuto": 1980,
+      "avgHome": 1720
+    },
+    {
+      "slug": "state-delaware-insurance",
+      "name": "Delaware",
+      "code": "DE",
+      "region": "Northeast",
+      "avgAuto": 2150,
+      "avgHome": 1120
+    },
+    {
+      "slug": "state-florida-insurance",
+      "name": "Florida",
+      "code": "FL",
+      "region": "South",
+      "avgAuto": 3200,
+      "avgHome": 4200
+    },
+    {
+      "slug": "state-georgia-insurance",
+      "name": "Georgia",
+      "code": "GA",
+      "region": "South",
+      "avgAuto": 2250,
+      "avgHome": 1850
+    },
+    {
+      "slug": "state-hawaii-insurance",
+      "name": "Hawaii",
+      "code": "HI",
+      "region": "West",
+      "avgAuto": 1420,
+      "avgHome": 1200
+    },
+    {
+      "slug": "state-idaho-insurance",
+      "name": "Idaho",
+      "code": "ID",
+      "region": "West",
+      "avgAuto": 1350,
+      "avgHome": 1100
+    },
+    {
+      "slug": "state-illinois-insurance",
+      "name": "Illinois",
+      "code": "IL",
+      "region": "Midwest",
+      "avgAuto": 1850,
+      "avgHome": 1750
+    },
+    {
+      "slug": "state-indiana-insurance",
+      "name": "Indiana",
+      "code": "IN",
+      "region": "Midwest",
+      "avgAuto": 1450,
+      "avgHome": 1520
+    },
+    {
+      "slug": "state-iowa-insurance",
+      "name": "Iowa",
+      "code": "IA",
+      "region": "Midwest",
+      "avgAuto": 1380,
+      "avgHome": 1680
+    },
+    {
+      "slug": "state-kansas-insurance",
+      "name": "Kansas",
+      "code": "KS",
+      "region": "Midwest",
+      "avgAuto": 1820,
+      "avgHome": 2650
+    },
+    {
+      "slug": "state-kentucky-insurance",
+      "name": "Kentucky",
+      "code": "KY",
+      "region": "South",
+      "avgAuto": 2280,
+      "avgHome": 2100
+    },
+    {
+      "slug": "state-louisiana-insurance",
+      "name": "Louisiana",
+      "code": "LA",
+      "region": "South",
+      "avgAuto": 3100,
+      "avgHome": 3250
+    },
+    {
+      "slug": "state-maine-insurance",
+      "name": "Maine",
+      "code": "ME",
+      "region": "Northeast",
+      "avgAuto": 1220,
+      "avgHome": 1050
+    },
+    {
+      "slug": "state-maryland-insurance",
+      "name": "Maryland",
+      "code": "MD",
+      "region": "Northeast",
+      "avgAuto": 2100,
+      "avgHome": 1450
+    },
+    {
+      "slug": "state-massachusetts-insurance",
+      "name": "Massachusetts",
+      "code": "MA",
+      "region": "Northeast",
+      "avgAuto": 1680,
+      "avgHome": 1650
+    },
+    {
+      "slug": "state-michigan-insurance",
+      "name": "Michigan",
+      "code": "MI",
+      "region": "Midwest",
+      "avgAuto": 2850,
+      "avgHome": 1550
+    },
+    {
+      "slug": "state-minnesota-insurance",
+      "name": "Minnesota",
+      "code": "MN",
+      "region": "Midwest",
+      "avgAuto": 1720,
+      "avgHome": 2150
+    },
+    {
+      "slug": "state-mississippi-insurance",
+      "name": "Mississippi",
+      "code": "MS",
+      "region": "South",
+      "avgAuto": 1950,
+      "avgHome": 2400
+    },
+    {
+      "slug": "state-missouri-insurance",
+      "name": "Missouri",
+      "code": "MO",
+      "region": "Midwest",
+      "avgAuto": 1980,
+      "avgHome": 2100
+    },
+    {
+      "slug": "state-montana-insurance",
+      "name": "Montana",
+      "code": "MT",
+      "region": "West",
+      "avgAuto": 1890,
+      "avgHome": 1920
+    },
+    {
+      "slug": "state-nebraska-insurance",
+      "name": "Nebraska",
+      "code": "NE",
+      "region": "Midwest",
+      "avgAuto": 1740,
+      "avgHome": 2800
+    },
+    {
+      "slug": "state-nevada-insurance",
+      "name": "Nevada",
+      "code": "NV",
+      "region": "West",
+      "avgAuto": 2450,
+      "avgHome": 1250
+    },
+    {
+      "slug": "state-new-hampshire-insurance",
+      "name": "New Hampshire",
+      "code": "NH",
+      "region": "Northeast",
+      "avgAuto": 1390,
+      "avgHome": 1150
+    },
+    {
+      "slug": "state-new-jersey-insurance",
+      "name": "New Jersey",
+      "code": "NJ",
+      "region": "Northeast",
+      "avgAuto": 2200,
+      "avgHome": 1350
+    },
+    {
+      "slug": "state-new-mexico-insurance",
+      "name": "New Mexico",
+      "code": "NM",
+      "region": "West",
+      "avgAuto": 1790,
+      "avgHome": 1550
+    },
+    {
+      "slug": "state-new-york-insurance",
+      "name": "New York",
+      "code": "NY",
+      "region": "Northeast",
+      "avgAuto": 2600,
+      "avgHome": 1650
+    },
+    {
+      "slug": "state-north-carolina-insurance",
+      "name": "North Carolina",
+      "code": "NC",
+      "region": "South",
+      "avgAuto": 1480,
+      "avgHome": 1820
+    },
+    {
+      "slug": "state-north-dakota-insurance",
+      "name": "North Dakota",
+      "code": "ND",
+      "region": "Midwest",
+      "avgAuto": 1420,
+      "avgHome": 1750
+    },
+    {
+      "slug": "state-ohio-insurance",
+      "name": "Ohio",
+      "code": "OH",
+      "region": "Midwest",
+      "avgAuto": 1320,
+      "avgHome": 1250
+    },
+    {
+      "slug": "state-oklahoma-insurance",
+      "name": "Oklahoma",
+      "code": "OK",
+      "region": "South",
+      "avgAuto": 2150,
+      "avgHome": 3950
+    },
+    {
+      "slug": "state-oregon-insurance",
+      "name": "Oregon",
+      "code": "OR",
+      "region": "West",
+      "avgAuto": 1750,
+      "avgHome": 1100
+    },
+    {
+      "slug": "state-pennsylvania-insurance",
+      "name": "Pennsylvania",
+      "code": "PA",
+      "region": "Northeast",
+      "avgAuto": 1880,
+      "avgHome": 1320
+    },
+    {
+      "slug": "state-rhode-island-insurance",
+      "name": "Rhode Island",
+      "code": "RI",
+      "region": "Northeast",
+      "avgAuto": 2180,
+      "avgHome": 1780
+    },
+    {
+      "slug": "state-south-carolina-insurance",
+      "name": "South Carolina",
+      "code": "SC",
+      "region": "South",
+      "avgAuto": 1980,
+      "avgHome": 1950
+    },
+    {
+      "slug": "state-south-dakota-insurance",
+      "name": "South Dakota",
+      "code": "SD",
+      "region": "Midwest",
+      "avgAuto": 1560,
+      "avgHome": 2150
+    },
+    {
+      "slug": "state-tennessee-insurance",
+      "name": "Tennessee",
+      "code": "TN",
+      "region": "South",
+      "avgAuto": 1720,
+      "avgHome": 1920
+    },
+    {
+      "slug": "state-texas-insurance",
+      "name": "Texas",
+      "code": "TX",
+      "region": "South",
+      "avgAuto": 2320,
+      "avgHome": 3450
+    },
+    {
+      "slug": "state-utah-insurance",
+      "name": "Utah",
+      "code": "UT",
+      "region": "West",
+      "avgAuto": 1620,
+      "avgHome": 1180
+    },
+    {
+      "slug": "state-vermont-insurance",
+      "name": "Vermont",
+      "code": "VT",
+      "region": "Northeast",
+      "avgAuto": 1250,
+      "avgHome": 1080
+    },
+    {
+      "slug": "state-virginia-insurance",
+      "name": "Virginia",
+      "code": "VA",
+      "region": "South",
+      "avgAuto": 1580,
+      "avgHome": 1380
+    },
+    {
+      "slug": "state-washington-insurance",
+      "name": "Washington",
+      "code": "WA",
+      "region": "West",
+      "avgAuto": 1780,
+      "avgHome": 1280
+    },
+    {
+      "slug": "state-west-virginia-insurance",
+      "name": "West Virginia",
+      "code": "WV",
+      "region": "South",
+      "avgAuto": 1880,
+      "avgHome": 1350
+    },
+    {
+      "slug": "state-wisconsin-insurance",
+      "name": "Wisconsin",
+      "code": "WI",
+      "region": "Midwest",
+      "avgAuto": 1410,
+      "avgHome": 1280
+    },
+    {
+      "slug": "state-wyoming-insurance",
+      "name": "Wyoming",
+      "code": "WY",
+      "region": "West",
+      "avgAuto": 1550,
+      "avgHome": 1480
+    }
+  ],
+  "cities": [
+    {
+      "slug": "city-los-angeles-insurance",
+      "id": "los-angeles",
+      "name": "Los Angeles",
+      "stateCode": "CA",
+      "avgAuto": "$2,640",
+      "avgHome": "$1,890"
+    },
+    {
+      "slug": "city-miami-insurance",
+      "id": "miami",
+      "name": "Miami",
+      "stateCode": "FL",
+      "avgAuto": "$3,420",
+      "avgHome": "$5,150"
+    },
+    {
+      "slug": "city-houston-insurance",
+      "id": "houston",
+      "name": "Houston",
+      "stateCode": "TX",
+      "avgAuto": "$2,480",
+      "avgHome": "$3,620"
+    },
+    {
+      "slug": "city-new-york-insurance",
+      "id": "new-york",
+      "name": "New York City",
+      "stateCode": "NY",
+      "avgAuto": "$3,680",
+      "avgHome": "$1,620"
+    },
+    {
+      "slug": "city-chicago-insurance",
+      "id": "chicago",
+      "name": "Chicago",
+      "stateCode": "IL",
+      "avgAuto": "$2,240",
+      "avgHome": "$1,780"
+    },
+    {
+      "slug": "city-dallas-insurance",
+      "id": "dallas",
+      "name": "Dallas",
+      "stateCode": "TX",
+      "avgAuto": "$2,390",
+      "avgHome": "$3,840"
+    },
+    {
+      "slug": "city-phoenix-insurance",
+      "id": "phoenix",
+      "name": "Phoenix",
+      "stateCode": "AZ",
+      "avgAuto": "$2,060",
+      "avgHome": "$1,680"
+    },
+    {
+      "slug": "city-atlanta-insurance",
+      "id": "atlanta",
+      "name": "Atlanta",
+      "stateCode": "GA",
+      "avgAuto": "$2,490",
+      "avgHome": "$2,040"
+    },
+    {
+      "slug": "city-philadelphia-insurance",
+      "id": "philadelphia",
+      "name": "Philadelphia",
+      "stateCode": "PA",
+      "avgAuto": "$2,540",
+      "avgHome": "$1,640"
+    },
+    {
+      "slug": "city-seattle-insurance",
+      "id": "seattle",
+      "name": "Seattle",
+      "stateCode": "WA",
+      "avgAuto": "$2,040",
+      "avgHome": "$1,460"
+    },
+    {
+      "slug": "city-denver-insurance",
+      "id": "denver",
+      "name": "Denver",
+      "stateCode": "CO",
+      "avgAuto": "$2,290",
+      "avgHome": "$2,680"
+    },
+    {
+      "slug": "city-boston-insurance",
+      "id": "boston",
+      "name": "Boston",
+      "stateCode": "MA",
+      "avgAuto": "$1,890",
+      "avgHome": "$1,790"
+    },
+    {
+      "slug": "city-detroit-insurance",
+      "id": "detroit",
+      "name": "Detroit",
+      "stateCode": "MI",
+      "avgAuto": "$3,450",
+      "avgHome": "$1,820"
+    },
+    {
+      "slug": "city-charlotte-insurance",
+      "id": "charlotte",
+      "name": "Charlotte",
+      "stateCode": "NC",
+      "avgAuto": "$1,540",
+      "avgHome": "$1,760"
+    },
+    {
+      "slug": "city-austin-insurance",
+      "id": "austin",
+      "name": "Austin",
+      "stateCode": "TX",
+      "avgAuto": "$2,210",
+      "avgHome": "$3,150"
+    }
+  ],
+  "vehicles": [
+    {
+      "slug": "vehicle-tesla-model-y-insurance",
+      "name": "Tesla Model Y",
+      "category": "Electric SUV",
+      "avgAnnual": 2890,
+      "monthly": 241
+    },
+    {
+      "slug": "vehicle-tesla-model-3-insurance",
+      "name": "Tesla Model 3",
+      "category": "Electric Sedan",
+      "avgAnnual": 2740,
+      "monthly": 228
+    },
+    {
+      "slug": "vehicle-ford-f150-insurance",
+      "name": "Ford F-150",
+      "category": "Full-Size Pickup Truck",
+      "avgAnnual": 2040,
+      "monthly": 170
+    },
+    {
+      "slug": "vehicle-toyota-rav4-insurance",
+      "name": "Toyota RAV4",
+      "category": "Compact Crossover SUV",
+      "avgAnnual": 1780,
+      "monthly": 148
+    },
+    {
+      "slug": "vehicle-toyota-camry-insurance",
+      "name": "Toyota Camry",
+      "category": "Mid-Size Sedan",
+      "avgAnnual": 1840,
+      "monthly": 153
+    },
+    {
+      "slug": "vehicle-honda-crv-insurance",
+      "name": "Honda CR-V",
+      "category": "Compact Crossover SUV",
+      "avgAnnual": 1740,
+      "monthly": 145
+    },
+    {
+      "slug": "vehicle-honda-civic-insurance",
+      "name": "Honda Civic",
+      "category": "Compact Sedan",
+      "avgAnnual": 1960,
+      "monthly": 163
+    },
+    {
+      "slug": "vehicle-chevrolet-silverado-insurance",
+      "name": "Chevrolet Silverado 1500",
+      "category": "Full-Size Pickup Truck",
+      "avgAnnual": 2010,
+      "monthly": 168
+    },
+    {
+      "slug": "vehicle-subaru-outback-insurance",
+      "name": "Subaru Outback",
+      "category": "All-Wheel-Drive Wagon",
+      "avgAnnual": 1680,
+      "monthly": 140
+    },
+    {
+      "slug": "vehicle-jeep-wrangler-insurance",
+      "name": "Jeep Wrangler",
+      "category": "Off-Road SUV",
+      "avgAnnual": 1920,
+      "monthly": 160
+    },
+    {
+      "slug": "vehicle-hyundai-elantra-insurance",
+      "name": "Hyundai Elantra",
+      "category": "Compact Sedan",
+      "avgAnnual": 2140,
+      "monthly": 178
+    },
+    {
+      "slug": "vehicle-kia-sportage-insurance",
+      "name": "Kia Sportage",
+      "category": "Compact SUV",
+      "avgAnnual": 1980,
+      "monthly": 165
+    },
+    {
+      "slug": "vehicle-toyota-tacoma-insurance",
+      "name": "Toyota Tacoma",
+      "category": "Mid-Size Pickup Truck",
+      "avgAnnual": 1890,
+      "monthly": 158
+    },
+    {
+      "slug": "vehicle-nissan-altima-insurance",
+      "name": "Nissan Altima",
+      "category": "Mid-Size Sedan",
+      "avgAnnual": 2090,
+      "monthly": 174
+    },
+    {
+      "slug": "vehicle-bmw-3-series-insurance",
+      "name": "BMW 3 Series",
+      "category": "Luxury Sports Sedan",
+      "avgAnnual": 2790,
+      "monthly": 233
+    }
+  ]
+}
