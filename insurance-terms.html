@@ -36,6 +36,7 @@
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 
   <link rel="stylesheet" href="css/main.css?v=20260914d">
+  <link rel="stylesheet" href="css/pc-academy.css?v=20261216a">
   <style>
     /* Critical Nav Dropdown Fallback */
     .nav-dropdown { position: relative; display: inline-flex; align-items: center; }
@@ -687,8 +688,8 @@
           <div class="stat-pill-label">Primary Lines<br>of Business</div>
         </div>
         <div class="stat-pill">
-          <div class="stat-pill-num">12+</div>
-          <div class="stat-pill-label">Sub-Lines &amp;<br>Policy Forms</div>
+          <div class="stat-pill-num">16</div>
+          <div class="stat-pill-label">Dedicated LOB<br>Deep-Dive Guides</div>
         </div>
         <div class="stat-pill">
           <div class="stat-pill-num">35+</div>
@@ -701,7 +702,170 @@
       </div>
     </section>
 
-    <!-- Interactive Visual Hierarchy Tree (Based on Slide 8) -->
+    <!-- 3D P&C Interactive Learning Academy & Beginner Path -->
+    <section class="academy-3d-stage" id="academy-3d-hub">
+      <div class="academy-path-banner">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;">
+          <div>
+            <span class="badge badge-primary" style="margin-bottom: 0.4rem;">New to P&amp;C? Start Here</span>
+            <h2 style="font-size: 1.4rem; font-weight: 800; color: var(--color-text-main); margin: 0;">
+              How to Learn Property &amp; Casualty Insurance Step-by-Step
+            </h2>
+          </div>
+          <span style="font-size: 0.85rem; color: var(--color-text-muted);">Follow the 4-layer learning path from fundamentals to policy rating</span>
+        </div>
+
+        <div class="learning-steps-grid">
+          <div class="learning-step-card">
+            <div class="step-num-badge">1</div>
+            <h3 style="font-size: 1rem; font-weight: 800; margin-bottom: 0.35rem;">Core Legal Divide</h3>
+            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 0.5rem;">Understand <strong>First-Party Property</strong> (your assets) vs. <strong>Third-Party Casualty</strong> (damage you owe others).</p>
+            <a href="#level0-fundamentals" style="font-size: 0.82rem; font-weight: 700; color: var(--color-accent);">Read Level 0 Below &darr;</a>
+          </div>
+          <div class="learning-step-card">
+            <div class="step-num-badge">2</div>
+            <h3 style="font-size: 1rem; font-weight: 800; margin-bottom: 0.35rem;">Personal vs. Commercial</h3>
+            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 0.5rem;">Learn why household policies (PAP, HO-3) exclude business risk and require commercial forms (BAP, BPP, CGL).</p>
+            <a href="/pc-motor-insurance" style="font-size: 0.82rem; font-weight: 700; color: var(--color-accent);">See Motor Split Example &rarr;</a>
+          </div>
+          <div class="learning-step-card">
+            <div class="step-num-badge">3</div>
+            <h3 style="font-size: 1rem; font-weight: 800; margin-bottom: 0.35rem;">Policy Wording &amp; Coverages</h3>
+            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 0.5rem;">Master ISO clauses: Split Limits, PIP, UM/UIM, RCV vs. ACV, Coinsurance, Occurrence vs. Claims-Made.</p>
+            <a href="/underwriting-glossary-iso-forms" style="font-size: 0.82rem; font-weight: 700; color: var(--color-accent);">ISO Forms Matrix &rarr;</a>
+          </div>
+          <div class="learning-step-card">
+            <div class="step-num-badge">4</div>
+            <h3 style="font-size: 1rem; font-weight: 800; margin-bottom: 0.35rem;">Rating &amp; Location Factors</h3>
+            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 0.5rem;">See how garaging ZIP, ISO PPC 1–10 fire class, CAT hail/wind zones, COPE, and MVR set actual premiums.</p>
+            <a href="/pc-motor-personal-auto#rating-factors" style="font-size: 0.82rem; font-weight: 700; color: var(--color-accent);">Explore Rating Drivers &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 3D Isometric P&C Stack -->
+      <div class="iso-explorer-wrapper">
+        <div class="iso-stage-3d" aria-label="Interactive 3D P&C Insurance Layers">
+          <div class="iso-stack">
+            <div class="iso-layer iso-layer-1 active" data-layer="1" onclick="selectIsoLayer(1)">
+              Layer 1: Legal Doctrine
+              <span class="iso-layer-sub">Indemnity, Negligence, Peril &amp; Hazard</span>
+            </div>
+            <div class="iso-layer iso-layer-2" data-layer="2" onclick="selectIsoLayer(2)">
+              Layer 2: Line Classification
+              <span class="iso-layer-sub">Motor &bull; Property &bull; Liability &bull; Specialty</span>
+            </div>
+            <div class="iso-layer iso-layer-3" data-layer="3" onclick="selectIsoLayer(3)">
+              Layer 3: Policy Architecture
+              <span class="iso-layer-sub">Personal Lines (PAP/HO) vs Commercial (BAP/CGL)</span>
+            </div>
+            <div class="iso-layer iso-layer-4" data-layer="4" onclick="selectIsoLayer(4)">
+              Layer 4: Location &amp; Rating
+              <span class="iso-layer-sub">ZIP Territory, COPE, PPC 1–10, Limits &amp; Deductibles</span>
+            </div>
+          </div>
+          <div style="font-size: 0.78rem; color: var(--color-text-dim); margin-top: 1.75rem;">
+            Hover or click any 3D layer to inspect how P&amp;C policies are built
+          </div>
+        </div>
+
+        <div class="iso-detail-panel" id="iso-detail-panel">
+          <span class="badge badge-primary" id="iso-panel-badge">Layer 1 of 4 &bull; Foundation</span>
+          <h3 id="iso-panel-title" style="font-size: 1.3rem; font-weight: 800; margin: 0.65rem 0 0.5rem;">Legal Doctrine &amp; Risk Principles</h3>
+          <p id="iso-panel-desc" style="font-size: 0.92rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1rem;">
+            Every Property &amp; Casualty contract starts with common-law principles: <strong>Insurable Interest</strong> (you must face financial loss), <strong>Indemnity</strong> (restoring you without profit), <strong>Peril</strong> (cause of loss), and <strong>Subrogation</strong> (recovering from at-fault parties).
+          </p>
+          <div id="iso-panel-links" style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+            <a href="#sec-doctrine" class="btn btn-primary btn-sm">Jump to Doctrine Terms &darr;</a>
+            <a href="/pc-liability-insurance" class="btn btn-outline btn-sm">Learn Tort &amp; Negligence &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Interactive 3D Pillar Curriculum Cards -->
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.5rem;">
+        <div>
+          <h2 style="font-size: 1.5rem; font-weight: 800; margin: 0;">Explore P&amp;C by Line of Business (Deep-Dive Curriculum)</h2>
+          <p style="font-size: 0.92rem; color: var(--color-text-muted); margin: 0.25rem 0 0;">Choose a pillar or jump straight into any Personal, Commercial, or Specialty sub-line.</p>
+        </div>
+      </div>
+
+      <div class="pillar-3d-grid">
+        <!-- Pillar 1: Motor -->
+        <div class="pillar-3d-card">
+          <div>
+            <div class="pillar-3d-icon">🚗</div>
+            <span class="badge badge-motor" style="margin-bottom: 0.5rem;">Branch 1 &bull; Motor</span>
+            <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 0.45rem;">Motor / Auto Insurance</h3>
+            <p style="font-size: 0.87rem; color: var(--color-text-muted); line-height: 1.55;">
+              Covers vehicles, drivers, and road liability. Explore covered vehicle types, Parts A–D coverages, garaging ZIP dependencies, and commercial fleets.
+            </p>
+            <div class="sub-link-pills">
+              <a href="/pc-motor-personal-auto" class="sub-link-pill"><span>Personal Auto (PAP): Coverages, Vehicles &amp; Factors</span><span>&rarr;</span></a>
+              <a href="/pc-motor-commercial-auto" class="sub-link-pill"><span>Commercial Auto (BAP): Symbols, HNOA &amp; DOT</span><span>&rarr;</span></a>
+            </div>
+          </div>
+          <a href="/pc-motor-insurance" class="btn btn-primary btn-sm" style="width: 100%; text-align: center;">Start Motor Track &rarr;</a>
+        </div>
+
+        <!-- Pillar 2: Property -->
+        <div class="pillar-3d-card">
+          <div>
+            <div class="pillar-3d-icon">🏡</div>
+            <span class="badge badge-property" style="margin-bottom: 0.5rem;">Branch 2 &bull; Property</span>
+            <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 0.45rem;">Property Insurance</h3>
+            <p style="font-size: 0.87rem; color: var(--color-text-muted); line-height: 1.55;">
+              First-party protection for homes, condos, rentals, and commercial buildings. Master RCV vs. ACV, HO-3/HO-5 forms, COPE, and 80% coinsurance.
+            </p>
+            <div class="sub-link-pills">
+              <a href="/pc-property-personal" class="sub-link-pill"><span>Personal Property: HO-3/4/5/6, Perils &amp; PPC</span><span>&rarr;</span></a>
+              <a href="/pc-property-commercial" class="sub-link-pill"><span>Commercial Property: BPP, BOP &amp; Coinsurance</span><span>&rarr;</span></a>
+            </div>
+          </div>
+          <a href="/pc-property-insurance" class="btn btn-primary btn-sm" style="width: 100%; text-align: center;">Start Property Track &rarr;</a>
+        </div>
+
+        <!-- Pillar 3: Liability -->
+        <div class="pillar-3d-card">
+          <div>
+            <div class="pillar-3d-icon">⚖️</div>
+            <span class="badge badge-liability" style="margin-bottom: 0.5rem;">Branch 3 &bull; Casualty</span>
+            <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 0.45rem;">Liability &amp; Casualty</h3>
+            <p style="font-size: 0.87rem; color: var(--color-text-muted); line-height: 1.55;">
+              Third-party lawsuit defense &amp; settlements. Covers negligence law, Occurrence vs. Claims-Made triggers, CGL endorsements, E&amp;O, Product, and Workers' Comp.
+            </p>
+            <div class="sub-link-pills">
+              <a href="/pc-liability-cgl" class="sub-link-pill"><span>Commercial General Liability (CGL CG 00 01)</span><span>&rarr;</span></a>
+              <a href="/pc-liability-professional-eo" class="sub-link-pill"><span>Professional Liability (E&amp;O / Malpractice)</span><span>&rarr;</span></a>
+              <a href="/pc-liability-product" class="sub-link-pill"><span>Product Liability &amp; Strict Liability</span><span>&rarr;</span></a>
+              <a href="/pc-liability-employers-workers-comp" class="sub-link-pill"><span>Employer's Liability &amp; Workers' Comp</span><span>&rarr;</span></a>
+            </div>
+          </div>
+          <a href="/pc-liability-insurance" class="btn btn-primary btn-sm" style="width: 100%; text-align: center;">Start Liability Track &rarr;</a>
+        </div>
+
+        <!-- Pillar 4: Specialty -->
+        <div class="pillar-3d-card">
+          <div>
+            <div class="pillar-3d-icon">🌐</div>
+            <span class="badge badge-specialty" style="margin-bottom: 0.5rem;">Branch 4 &bull; Specialty</span>
+            <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 0.45rem;">Specialty &amp; Other Lines</h3>
+            <p style="font-size: 0.87rem; color: var(--color-text-muted); line-height: 1.55;">
+              Mobile, high-severity, and time-element risks: Ocean &amp; Inland Marine, Aviation Hull/Liability, Business Interruption, Travel, Cyber, and Umbrella.
+            </p>
+            <div class="sub-link-pills">
+              <a href="/pc-specialty-marine" class="sub-link-pill"><span>Marine Insurance (Ocean &amp; Inland Floaters)</span><span>&rarr;</span></a>
+              <a href="/pc-specialty-aviation" class="sub-link-pill"><span>Aircraft &amp; Aviation Hull / Liability</span><span>&rarr;</span></a>
+              <a href="/pc-specialty-business-interruption" class="sub-link-pill"><span>Business Interruption &amp; Extra Expense</span><span>&rarr;</span></a>
+              <a href="/pc-specialty-travel-cyber" class="sub-link-pill"><span>Travel, Cyber &amp; Excess Umbrella</span><span>&rarr;</span></a>
+            </div>
+          </div>
+          <a href="/pc-specialty-insurance" class="btn btn-primary btn-sm" style="width: 100%; text-align: center;">Start Specialty Track &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Visual Hierarchy Tree -->
     <section class="tree-card" id="hierarchy-explorer">
       <div class="tree-header">
         <div>
@@ -709,11 +873,11 @@
             <span>🌲</span> P&amp;C Visual Hierarchy Tree
           </div>
           <div style="font-size: 0.88rem; color: var(--color-text-muted); margin-top: 0.25rem;">
-            Click on any branch or sub-line to instantly filter and jump to its deep-dive section.
+            Click any branch to open its full curriculum page, or use the search &amp; filters below for quick term lookups.
           </div>
         </div>
         <div class="tree-instruction">
-          ⚡ Interactive Navigator: Click Any Box Below
+          ⚡ Interactive Navigator: Click Any Box to Open Curriculum
         </div>
       </div>
 
@@ -730,52 +894,52 @@
           <!-- Column 1: Motor -->
           <div class="tree-column">
             <div class="tree-connector-drop"></div>
-            <div class="tree-lob-header" onclick="filterTerms('motor')" title="Filter to Motor Insurance">
-              🚗 Motor
-            </div>
+            <a href="/pc-motor-insurance" class="tree-lob-header" style="text-decoration:none;" title="Open Motor Insurance Track">
+              🚗 Motor &rarr;
+            </a>
             <div class="tree-sub-list">
-              <div class="tree-sub-node" onclick="filterTerms('motor')">Personal (PAP)</div>
-              <div class="tree-sub-node" onclick="filterTerms('motor')">Commercial (BAP)</div>
+              <a href="/pc-motor-personal-auto" class="tree-sub-node" style="text-decoration:none; display:block;">Personal (PAP) &rarr;</a>
+              <a href="/pc-motor-commercial-auto" class="tree-sub-node" style="text-decoration:none; display:block;">Commercial (BAP) &rarr;</a>
             </div>
           </div>
 
           <!-- Column 2: Property -->
           <div class="tree-column">
             <div class="tree-connector-drop"></div>
-            <div class="tree-lob-header" onclick="filterTerms('property')" title="Filter to Property Insurance">
-              🏡 Property
-            </div>
+            <a href="/pc-property-insurance" class="tree-lob-header" style="text-decoration:none;" title="Open Property Insurance Track">
+              🏡 Property &rarr;
+            </a>
             <div class="tree-sub-list">
-              <div class="tree-sub-node" onclick="filterTerms('property')">Personal (Home/Renters)</div>
-              <div class="tree-sub-node" onclick="filterTerms('property')">Commercial (BPP)</div>
+              <a href="/pc-property-personal" class="tree-sub-node" style="text-decoration:none; display:block;">Personal (Home/Renters) &rarr;</a>
+              <a href="/pc-property-commercial" class="tree-sub-node" style="text-decoration:none; display:block;">Commercial (BPP/BOP) &rarr;</a>
             </div>
           </div>
 
           <!-- Column 3: Liability -->
           <div class="tree-column">
             <div class="tree-connector-drop"></div>
-            <div class="tree-lob-header" onclick="filterTerms('liability')" title="Filter to Liability & Casualty">
-              ⚖️ Liability
-            </div>
+            <a href="/pc-liability-insurance" class="tree-lob-header" style="text-decoration:none;" title="Open Liability & Casualty Track">
+              ⚖️ Liability &rarr;
+            </a>
             <div class="tree-sub-list">
-              <div class="tree-sub-node" onclick="filterTerms('liability')">Employer's Liability</div>
-              <div class="tree-sub-node" onclick="filterTerms('liability')">Professional (E&amp;O)</div>
-              <div class="tree-sub-node" onclick="filterTerms('liability')">Product Liability</div>
-              <div class="tree-sub-node" onclick="filterTerms('liability')">Commercial General L (CGL)</div>
+              <a href="/pc-liability-employers-workers-comp" class="tree-sub-node" style="text-decoration:none; display:block;">Employer's Liability / WC &rarr;</a>
+              <a href="/pc-liability-professional-eo" class="tree-sub-node" style="text-decoration:none; display:block;">Professional (E&amp;O) &rarr;</a>
+              <a href="/pc-liability-product" class="tree-sub-node" style="text-decoration:none; display:block;">Product Liability &rarr;</a>
+              <a href="/pc-liability-cgl" class="tree-sub-node" style="text-decoration:none; display:block;">Commercial General (CGL) &rarr;</a>
             </div>
           </div>
 
           <!-- Column 4: Others -->
           <div class="tree-column">
             <div class="tree-connector-drop"></div>
-            <div class="tree-lob-header" onclick="filterTerms('specialty')" title="Filter to Specialty Lines">
-              🌐 Others (Specialty)
-            </div>
+            <a href="/pc-specialty-insurance" class="tree-lob-header" style="text-decoration:none;" title="Open Specialty Lines Track">
+              🌐 Others (Specialty) &rarr;
+            </a>
             <div class="tree-sub-list">
-              <div class="tree-sub-node" onclick="filterTerms('specialty')">Marine (Ocean/Inland)</div>
-              <div class="tree-sub-node" onclick="filterTerms('specialty')">Aircraft / Aviation</div>
-              <div class="tree-sub-node" onclick="filterTerms('specialty')">Travel Insurance</div>
-              <div class="tree-sub-node" onclick="filterTerms('specialty')">Business Interruption</div>
+              <a href="/pc-specialty-marine" class="tree-sub-node" style="text-decoration:none; display:block;">Marine (Ocean/Inland) &rarr;</a>
+              <a href="/pc-specialty-aviation" class="tree-sub-node" style="text-decoration:none; display:block;">Aircraft / Aviation &rarr;</a>
+              <a href="/pc-specialty-travel-cyber" class="tree-sub-node" style="text-decoration:none; display:block;">Travel, Cyber &amp; Excess &rarr;</a>
+              <a href="/pc-specialty-business-interruption" class="tree-sub-node" style="text-decoration:none; display:block;">Business Interruption &rarr;</a>
             </div>
           </div>
         </div>
@@ -1032,7 +1196,11 @@
           <h2 class="lob-category-title">
             <span>🚗</span> Motor Insurance (Personal &amp; Commercial)
           </h2>
-          <span class="badge badge-primary">Slide 8 - Branch 1</span>
+          <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">
+            <a href="/pc-motor-insurance" class="btn btn-primary btn-sm">Motor Curriculum &rarr;</a>
+            <a href="/pc-motor-personal-auto" class="btn btn-outline btn-sm">Personal (PAP)</a>
+            <a href="/pc-motor-commercial-auto" class="btn btn-outline btn-sm">Commercial (BAP)</a>
+          </div>
         </div>
         <p class="lob-category-desc">
           Motor lines protect passenger vehicles, rideshare drivers, and commercial fleets against vehicular collisions, comprehensive physical perils, and multi-state statutory liability mandates.
@@ -1171,7 +1339,11 @@
           <h2 class="lob-category-title">
             <span>🏡</span> Property Insurance (Personal &amp; Commercial)
           </h2>
-          <span class="badge badge-primary">Slide 8 - Branch 2</span>
+          <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">
+            <a href="/pc-property-insurance" class="btn btn-primary btn-sm">Property Curriculum &rarr;</a>
+            <a href="/pc-property-personal" class="btn btn-outline btn-sm">Personal (HO-3/5)</a>
+            <a href="/pc-property-commercial" class="btn btn-outline btn-sm">Commercial (BPP)</a>
+          </div>
         </div>
         <p class="lob-category-desc">
           Property lines insure physical buildings, roofs, personal belongings, inventory, and equipment against direct perils such as fire, lightning, wind, and hail.
@@ -1303,7 +1475,12 @@
           <h2 class="lob-category-title">
             <span>⚖️</span> Liability &amp; Casualty Insurance
           </h2>
-          <span class="badge badge-primary">Slide 8 - Branch 3</span>
+          <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">
+            <a href="/pc-liability-insurance" class="btn btn-primary btn-sm">Liability Curriculum &rarr;</a>
+            <a href="/pc-liability-cgl" class="btn btn-outline btn-sm">CGL</a>
+            <a href="/pc-liability-professional-eo" class="btn btn-outline btn-sm">E&amp;O</a>
+            <a href="/pc-liability-employers-workers-comp" class="btn btn-outline btn-sm">Workers' Comp</a>
+          </div>
         </div>
         <p class="lob-category-desc">
           Casualty lines protect individuals and commercial enterprises against third-party lawsuits alleging negligence, bodily injury, workplace accidents, professional malpractice, and defective products.
@@ -1426,7 +1603,12 @@
           <h2 class="lob-category-title">
             <span>🌐</span> Specialty &amp; Financial Lines ("Others")
           </h2>
-          <span class="badge badge-primary">Slide 8 - Branch 4</span>
+          <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">
+            <a href="/pc-specialty-insurance" class="btn btn-primary btn-sm">Specialty Curriculum &rarr;</a>
+            <a href="/pc-specialty-marine" class="btn btn-outline btn-sm">Marine</a>
+            <a href="/pc-specialty-aviation" class="btn btn-outline btn-sm">Aviation</a>
+            <a href="/pc-specialty-business-interruption" class="btn btn-outline btn-sm">Business Interruption</a>
+          </div>
         </div>
         <p class="lob-category-desc">
           Encompasses unique, high-severity, or mobile risks that fall outside standard static property and liability forms: marine cargo, aviation, international travel, and business revenue protection.
@@ -1987,6 +2169,45 @@
       input.value = '';
       handleSearch('');
       input.focus();
+    }
+
+    const isoLayersData = {
+      1: {
+        badge: 'Layer 1 of 4 • Foundation',
+        title: 'Legal Doctrine & Risk Principles',
+        desc: 'Every Property & Casualty contract starts with common-law principles: <strong>Insurable Interest</strong> (you must face financial loss), <strong>Indemnity</strong> (restoring you without profit), <strong>Peril</strong> (cause of loss), and <strong>Subrogation</strong> (recovering from at-fault parties).',
+        links: '<a href="#sec-doctrine" class="btn btn-primary btn-sm">Jump to Doctrine Terms &darr;</a><a href="/pc-liability-insurance" class="btn btn-outline btn-sm">Learn Tort &amp; Negligence &rarr;</a>'
+      },
+      2: {
+        badge: 'Layer 2 of 4 • Taxonomy',
+        title: 'The 4 Primary P&C Lines of Business',
+        desc: 'P&C divides into <strong>Motor</strong> (road vehicles &amp; statutory liability), <strong>Property</strong> (buildings &amp; contents), <strong>Liability</strong> (third-party lawsuits &amp; employee injury), and <strong>Specialty</strong> (Marine, Aviation, Time-Element, Cyber).',
+        links: '<a href="/pc-motor-insurance" class="btn btn-primary btn-sm">Motor &rarr;</a><a href="/pc-property-insurance" class="btn btn-outline btn-sm">Property &rarr;</a><a href="/pc-liability-insurance" class="btn btn-outline btn-sm">Liability &rarr;</a><a href="/pc-specialty-insurance" class="btn btn-outline btn-sm">Specialty &rarr;</a>'
+      },
+      3: {
+        badge: 'Layer 3 of 4 • Policy Forms',
+        title: 'Personal Lines vs. Commercial Lines Architecture',
+        desc: 'Household risks use standardized consumer forms (Personal Auto <code>PP 00 01</code>, Homeowners <code>HO-3</code>/<code>HO-5</code>). Business risks require Commercial forms (Business Auto <code>CA 00 01</code>, Commercial Property <code>CP 00 10</code>, CGL <code>CG 00 01</code>) with symbols, coinsurance, and endorsements.',
+        links: '<a href="/pc-motor-personal-auto" class="btn btn-primary btn-sm">Personal Auto (PAP) &rarr;</a><a href="/pc-motor-commercial-auto" class="btn btn-outline btn-sm">Commercial Auto (BAP) &rarr;</a><a href="/underwriting-glossary-iso-forms" class="btn btn-outline btn-sm">ISO Forms Reference &rarr;</a>'
+      },
+      4: {
+        badge: 'Layer 4 of 4 • Actuarial Pricing',
+        title: 'Location Dependencies & Premium Rating Factors',
+        desc: 'Underwriters price every policy around geography and risk exposure: <strong>Garaging ZIP</strong> &amp; state tort/no-fault laws in Motor; <strong>COPE</strong>, <strong>ISO PPC 1–10</strong> fire protection, and CAT hail/wind zones in Property; and <strong>Payroll / Sales / NCCI Class Codes</strong> in Commercial.',
+        links: '<a href="/pc-motor-personal-auto#rating-factors" class="btn btn-primary btn-sm">Auto Rating &amp; ZIP Factors &rarr;</a><a href="/pc-property-personal#location-factors" class="btn btn-outline btn-sm">Home PPC &amp; CAT Factors &rarr;</a>'
+      }
+    };
+
+    function selectIsoLayer(num) {
+      document.querySelectorAll('.iso-layer').forEach(el => {
+        el.classList.toggle('active', Number(el.dataset.layer) === num);
+      });
+      const d = isoLayersData[num];
+      if (!d) return;
+      document.getElementById('iso-panel-badge').textContent = d.badge;
+      document.getElementById('iso-panel-title').innerHTML = d.title;
+      document.getElementById('iso-panel-desc').innerHTML = d.desc;
+      document.getElementById('iso-panel-links').innerHTML = d.links;
     }
 
     // Modal & Theme Controls

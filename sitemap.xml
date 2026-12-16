@@ -10,40 +10,30 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
-
-  <!-- 50-State Statutory Guides -->
   <url>
     <loc>https://policyguideusa.com/state-guide</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-
-  <!-- Metro & City Insurance Guides -->
   <url>
     <loc>https://policyguideusa.com/city-guide</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-
-  <!-- Head-to-Head Carrier Comparison -->
   <url>
     <loc>https://policyguideusa.com/carrier-comparison</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-
-  <!-- P&C Insurance Hierarchy & Terminology Knowledge Hub -->
   <url>
     <loc>https://policyguideusa.com/insurance-terms</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-
-  <!-- 2026 Carrier In-Depth Audits & Reviews -->
   <url>
     <loc>https://policyguideusa.com/carrier-progressive-insurance-review</loc>
     <lastmod>2026-10-10</lastmod>
@@ -74,8 +64,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-
-  <!-- Calculators & Interactive Audit Checklists -->
   <url>
     <loc>https://policyguideusa.com/calculators</loc>
     <lastmod>2026-10-04</lastmod>
@@ -136,24 +124,18 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-
-  <!-- Educational Blog & Knowledge Base -->
   <url>
     <loc>https://policyguideusa.com/blog</loc>
     <lastmod>2026-09-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <!-- In-Depth Regulatory Article -->
   <url>
     <loc>https://policyguideusa.com/article</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
-
-  <!-- 10 Comprehensive 2026 Insurance Pillar Guides -->
   <url>
     <loc>https://policyguideusa.com/guide-how-much-car-insurance-do-i-need</loc>
     <lastmod>2026-09-18</lastmod>
@@ -214,8 +196,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-
-  <!-- 20 In-Depth 2026 Insurance Authority Pillar Guides -->
   <url>
     <loc>https://policyguideusa.com/guide-ev-electric-vehicle-insurance</loc>
     <lastmod>2026-09-24</lastmod>
@@ -396,49 +376,36 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-
-  <!-- About Us -->
   <url>
     <loc>https://policyguideusa.com/about</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <!-- Editorial Standards & Methodology -->
   <url>
     <loc>https://policyguideusa.com/editorial-standards</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <!-- Privacy Policy -->
   <url>
     <loc>https://policyguideusa.com/privacy</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-
-  <!-- Terms of Use -->
   <url>
     <loc>https://policyguideusa.com/terms</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-
-  <!-- Contact Us -->
   <url>
     <loc>https://policyguideusa.com/contact</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
-
-  <!-- 2026 Carrier In-Depth Audits & Matchups (Batch 2) -->
   <url>
     <loc>https://policyguideusa.com/carrier-travelers-insurance-review</loc>
     <lastmod>2026-10-10</lastmod>
@@ -529,54 +496,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-
-  <!-- Calculators Hub -->
-  <url>
-    <loc>https://policyguideusa.com/calculators</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-  </url>
-
-  <!-- Company, Legal & Trust Pages -->
-  <url>
-    <loc>https://policyguideusa.com/about</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
   <url>
     <loc>https://policyguideusa.com/disclaimer</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://policyguideusa.com/privacy</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://policyguideusa.com/terms</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://policyguideusa.com/contact</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://policyguideusa.com/editorial-standards</loc>
-    <lastmod>2026-10-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Programmatic SEO (pSEO) 50-State, 15-Metro & 15-Vehicle Pages -->
   <url>
     <loc>https://policyguideusa.com/state-alabama-insurance</loc>
     <lastmod>2026-11-28</lastmod>
@@ -1056,5 +981,155 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/calculator-boat</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/calculator-compliance-audit</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/calculator-discounts</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/calculator-rv</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/calculator-underinsured</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/calculator-vehicle-rate</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/carrier-solvency-naic-ratings</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/underwriting-glossary-iso-forms</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/commercial-insurance-class-codes</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-motor-insurance</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-motor-personal-auto</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-motor-commercial-auto</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-property-insurance</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-property-personal</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-property-commercial</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-liability-insurance</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-liability-cgl</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-liability-professional-eo</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-liability-product</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-liability-employers-workers-comp</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-specialty-insurance</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-specialty-marine</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-specialty-aviation</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-specialty-business-interruption</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://policyguideusa.com/pc-specialty-travel-cyber</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
 </urlset>

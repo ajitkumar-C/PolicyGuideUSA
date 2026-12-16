@@ -1,0 +1,440 @@
+/* ==========================================================================
+   PolicyGuide USA - 3D P&C Interactive Learning Academy Styles
+   ========================================================================== */
+
+/* 3D Perspective Stage & Beginner Learning Path */
+.academy-3d-stage {
+  perspective: 1400px;
+  margin: 2rem 0 2.75rem;
+}
+
+.academy-path-banner {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(56, 189, 248, 0.1) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.learning-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin-top: 1.15rem;
+}
+
+.learning-step-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.1rem;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.35s ease;
+}
+
+.learning-step-card:hover {
+  transform: translateY(-6px) rotateX(4deg) rotateY(-3deg);
+  border-color: var(--color-accent);
+  box-shadow: 0 18px 36px rgba(2, 132, 199, 0.2);
+}
+
+.step-num-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.85rem;
+  margin-bottom: 0.55rem;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+/* Interactive 3D Isometric P&C Layer Stack */
+.iso-explorer-wrapper {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 900px) {
+  .iso-explorer-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+.iso-stage-3d {
+  perspective: 1100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 310px;
+  padding: 1.25rem 0;
+}
+
+.iso-stack {
+  transform: rotateX(48deg) rotateZ(-28deg);
+  transform-style: preserve-3d;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.iso-explorer-wrapper:hover .iso-stack {
+  transform: rotateX(44deg) rotateZ(-22deg);
+}
+
+.iso-layer {
+  width: 250px;
+  padding: 0.85rem 1.15rem;
+  border-radius: 12px;
+  cursor: pointer;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 0.92rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: -8px 12px 24px rgba(0, 0, 0, 0.45);
+}
+
+.iso-layer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  transform: translateZ(-10px);
+  background: rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+
+.iso-layer:hover,
+.iso-layer.active {
+  transform: translateZ(22px) translateX(8px);
+  box-shadow: -14px 20px 32px rgba(2, 132, 199, 0.45);
+  filter: brightness(1.08);
+}
+
+.iso-layer-1 { background: linear-gradient(135deg, #0F766E, #10B981); }
+.iso-layer-2 { background: linear-gradient(135deg, #0369A1, #38BDF8); }
+.iso-layer-3 { background: linear-gradient(135deg, #4338CA, #6366F1); }
+.iso-layer-4 { background: linear-gradient(135deg, #B45309, #F59E0B); }
+
+.iso-layer-sub {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 500;
+  opacity: 0.9;
+  margin-top: 2px;
+}
+
+.iso-detail-panel {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+[data-theme="light"] .iso-detail-panel {
+  background: #F8FAFC;
+}
+
+/* 3D Depth Pillar Cards (4 Main P&C Branches) */
+.pillar-3d-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+  gap: 1.35rem;
+  perspective: 1400px;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.pillar-3d-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.pillar-3d-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+}
+
+.pillar-3d-card:hover {
+  transform: translateY(-8px) rotateX(5deg) rotateY(-4deg);
+  border-color: var(--color-primary);
+  box-shadow: 0 22px 44px rgba(16, 185, 129, 0.18);
+}
+
+.pillar-3d-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.16), rgba(56, 189, 248, 0.16));
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  transform: translateZ(18px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.sub-link-pills {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin: 1rem 0 1.15rem;
+}
+
+.sub-link-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.52rem 0.78rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-main);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+[data-theme="light"] .sub-link-pill {
+  background: #F1F5F9;
+}
+
+.sub-link-pill:hover {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  transform: translateX(4px);
+}
+
+/* Curriculum Sub-Page Layout Components */
+.academy-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.86rem;
+  color: var(--color-text-muted);
+  margin: 1.5rem 0 1rem;
+}
+
+.academy-breadcrumb a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.academy-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.curriculum-hero {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(2, 132, 199, 0.14));
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+[data-theme="light"] .curriculum-hero {
+  background: linear-gradient(135deg, #FFFFFF, #EFF6FF);
+}
+
+@media (max-width: 860px) {
+  .curriculum-hero {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+}
+
+.hero-3d-visual {
+  perspective: 900px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-3d-scene {
+  width: 100%;
+  max-width: 340px;
+  background: var(--color-surface);
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  border-radius: 18px;
+  padding: 1.25rem;
+  transform: rotateY(-8deg) rotateX(6deg);
+  box-shadow: 18px 24px 45px rgba(0, 0, 0, 0.35);
+  transition: transform 0.35s ease;
+}
+
+.curriculum-hero:hover .hero-3d-scene {
+  transform: rotateY(-2deg) rotateX(2deg) translateY(-4px);
+}
+
+/* Insurance Wording vs Plain English Dual Box */
+.wording-translate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.25rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.wording-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  border-top: 3px solid var(--color-accent);
+}
+
+.wording-quote {
+  background: rgba(56, 189, 248, 0.08);
+  border-left: 3px solid var(--color-accent);
+  padding: 0.7rem 0.9rem;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.87rem;
+  font-style: italic;
+  color: var(--color-text-main);
+  margin: 0.65rem 0;
+}
+
+.wording-plain {
+  background: rgba(16, 185, 129, 0.08);
+  border-left: 3px solid var(--color-primary);
+  padding: 0.7rem 0.9rem;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}
+
+/* Rating Factors & Location Dependency Matrix */
+.factor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.15rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.factor-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.impact-meter {
+  height: 7px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 0.55rem 0 0.75rem;
+}
+
+[data-theme="light"] .impact-meter {
+  background: #E2E8F0;
+}
+
+.impact-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+}
+
+.impact-high { width: 90%; background: linear-gradient(90deg, #F59E0B, #EF4444); }
+.impact-med  { width: 65%; }
+.impact-low  { width: 40%; background: var(--color-primary); }
+
+/* Sub-LOB Switcher Bar */
+.lob-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1.25rem 0 2rem;
+  padding: 0.85rem 1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.lob-switch-btn {
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.lob-switch-btn:hover,
+.lob-switch-btn.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+/* Tables inside curriculum pages */
+.data-table-wrapper {
+  overflow-x: auto;
+  margin: 1.25rem 0 2rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.data-table th {
+  background: rgba(56, 189, 248, 0.12);
+  padding: 0.85rem 1rem;
+  border-bottom: 2px solid var(--color-border);
+  font-weight: 700;
+  color: var(--color-text-main);
+}
+
+.data-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
+}

@@ -1,0 +1,46 @@
+# PolicyGuide USA — America's Independent Insurance Authority
+> Independent US Property & Casualty insurance research, 50-state statutory rate benchmarks, 15 interactive calculators, and carrier solvency audits.
+
+## Core Interactive Calculators
+- [Auto Insurance Calculator](https://policyguideusa.com/calculator-auto): Personalized 2026 car insurance rate estimator by vehicle class, driver age, annual mileage, and deductibles.
+- [Home Insurance Calculator](https://policyguideusa.com/calculator-home): Dwelling Coverage A–F estimator ($150k–$1M homes), roof age surcharges, and the 80% coinsurance rule.
+- [Life Insurance Calculator](https://policyguideusa.com/calculator-life): Level term vs. whole life estimator using the DIME formula.
+- [Health & ACA Subsidy Calculator](https://policyguideusa.com/calculator-health): 2026 Obamacare / ACA Marketplace subsidy and Bronze/Silver/Gold tier estimator.
+- [Vehicle & Driver Rate Estimator](https://policyguideusa.com/calculator-vehicle-rate): Model-specific car insurance costs across sedans, SUVs, trucks, and EVs.
+- [Deductible Break-Even Simulator](https://policyguideusa.com/calculator-deductible): Payback period math for $500 vs. $1,000 vs. $2,500 deductibles.
+
+## Top Carrier Ratings & Matchups
+- [GEICO Ratings & Review (4.4/5)](https://policyguideusa.com/carrier-geico-insurance-review): AM Best A++, 0.81 NAIC complaint index, DriveEasy, and Mechanical Breakdown Insurance.
+- [State Farm Review & Ratings (4.6/5)](https://policyguideusa.com/carrier-state-farm-insurance-review): 19,000+ local captive agents, Drive Safe & Save guarantee, and multi-line bundling.
+- [USAA Military Insurance Review (4.9/5)](https://policyguideusa.com/carrier-usaa-insurance-review): Lowest national auto ($1,280/yr) and home rates for active military, veterans, and families.
+- [Erie Insurance Ratings & Review (4.8/5)](https://policyguideusa.com/carrier-erie-insurance-review): Erie Rate Lock price freeze across 12 states.
+- [AAA Auto Club Prices & Review (4.4/5)](https://policyguideusa.com/carrier-aaa-auto-club-insurance-review): Membership fees, regional motor clubs (CSAA, ACG, ACE), and roadside tiers.
+- [10 Cheapest P&C Insurers Ranked](https://policyguideusa.com/carrier-cheapest-property-casualty-insurance): 2026 national rate benchmark ranking.
+
+## 50-State, Metro & Vehicle Rate Directories
+- [50-State Statutory Insurance Laws & Rates](https://policyguideusa.com/state-guide): Minimum liability limits, tort vs. no-fault laws, and average auto/home costs for all 50 US states.
+- [15 US Metro Insurance Guides](https://policyguideusa.com/city-guide): City-specific benchmarks for Los Angeles, Miami, Houston, New York City, Chicago, Dallas, Phoenix, Atlanta, Philadelphia, Seattle, Denver, Boston, Detroit, Charlotte, and Austin.
+- [P&C Insurance Hierarchy & Terms Glossary](https://policyguideusa.com/insurance-terms): Complete line-of-business breakdown and definitions.
+
+## Institutional Underwriting & Actuarial References
+- [Carrier Financial Strength, AM Best & NAIC Complaint Matrix](https://policyguideusa.com/carrier-solvency-naic-ratings): Solvency grades, NAIC complaint index benchmarks, and combined ratio context for underwriters and risk managers.
+- [ISO Policy Forms & Underwriting Glossary](https://policyguideusa.com/underwriting-glossary-iso-forms): Standardized ISO form reference (PAP, HO-3, HO-5, CG 00 01, CP 00 10), coinsurance, and actuarial terms.
+- [Commercial Insurance GL & NCCI Class Code Directory](https://policyguideusa.com/commercial-insurance-class-codes): Common ISO General Liability and NCCI Workers Compensation class code classifications and hazard tiers.
+
+## P&C Interactive Learning Academy (4 Pillars & 12 Sub-Lines)
+- [Motor Insurance Overview](https://policyguideusa.com/pc-motor-insurance): Personal Auto (PAP PP 00 01) vs. Commercial Auto (BAP CA 00 01) split, covered vehicles, and rating factors.
+- [Personal Auto Policy (PAP) Curriculum](https://policyguideusa.com/pc-motor-personal-auto): Covered vehicles, Parts A–D coverages, plain-English wording, and garaging ZIP dependencies.
+- [Commercial Auto Policy (BAP) Curriculum](https://policyguideusa.com/pc-motor-commercial-auto): Covered Auto Symbols 1–9, HNOA, federal MCS-90 DOT filings, and GVW/radius factors.
+- [Property Insurance Overview](https://policyguideusa.com/pc-property-insurance): First-party property rules, COPE framework, and Personal vs. Commercial split.
+- [Personal Property (HO-3/HO-5/HO-4/HO-6)](https://policyguideusa.com/pc-property-personal): Homeowners policy forms, Coverages A–F, RCV vs. ACV, and ISO PPC 1–10 fire-class location rating.
+- [Commercial Property (BPP & BOP)](https://policyguideusa.com/pc-property-commercial): CP 00 10, CP 10 30 Special Causes, 80% coinsurance math, and ISO Construction Classes 1–6.
+- [Liability & Casualty Overview](https://policyguideusa.com/pc-liability-insurance): 4 elements of negligence, Duty to Defend, and Occurrence vs. Claims-Made triggers.
+- [Commercial General Liability (CGL CG 00 01)](https://policyguideusa.com/pc-liability-cgl): Coverages A–C, Premises vs. Completed Ops, CG 20 10/20 37 endorsements, and sales/payroll rating.
+- [Professional Liability (E&O & Malpractice)](https://policyguideusa.com/pc-liability-professional-eo): Claims-Made mechanics, Retroactive Dates, Tail ERP, Hammer Clause, and Burning Limits.
+- [Product Liability Curriculum](https://policyguideusa.com/pc-liability-product): Strict Liability, Manufacturing/Design/Warning defect theories, Vendors CG 20 15, and Recall gaps.
+- [Employer's Liability & Workers' Comp](https://policyguideusa.com/pc-liability-employers-workers-comp): Exclusive Remedy, Part 1 Statutory vs. Part 2 Employer's Liability, Monopolistic Stop-Gap states, and EMR.
+- [Specialty P&C Lines Overview](https://policyguideusa.com/pc-specialty-insurance): Admitted vs. E&S Surplus markets, manuscript policies, and specialty lines architecture.
+- [Marine Insurance (Ocean & Inland)](https://policyguideusa.com/pc-specialty-marine): Ocean Hull, Cargo Clauses A/B/C, General Average, Incoterms FOB/CIF, and Inland Marine floaters.
+- [Aircraft & Aviation Insurance](https://policyguideusa.com/pc-specialty-aviation): Agreed Value Hull, Smooth vs. per-passenger sublimits, Open Pilot Warranty, and FAA Part 91/135.
+- [Business Interruption (Time Element CP 00 30)](https://policyguideusa.com/pc-specialty-business-interruption): Net Income + Continuing Expense formula, Period of Restoration, Extra Expense, and CBI supply chain.
+- [Travel, Cyber & Excess Umbrella Specialty](https://policyguideusa.com/pc-specialty-travel-cyber): Trip cancellation/CFAR, First/Third-Party Cyber + MFA/EDR controls, and Umbrella SIR mechanics.
