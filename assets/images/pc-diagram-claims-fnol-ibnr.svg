@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470">
+  <rect width="1200" height="470" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="70" y="36" width="240" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="86" y="57" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#047857" letter-spacing="0.8">LEVEL 4 • CLAIMS</text>
+  <text x="70" y="106" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="32" font-weight="800" fill="#0F172A">Claims Lifecycle: FNOL to Case Reserves &amp; IBNR</text>
+  <text x="70" y="138" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="17" font-weight="500" fill="#475569">Tracking a claim from initial loss report through adjuster investigation, reserve booking, and subrogation close</text>
+  
+      <rect x="70" y="175" width="245" height="235" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect x="70" y="175" width="245" height="6" rx="3" fill="#38BDF8"/>
+      <rect x="88" y="201" width="175" height="28" rx="14" fill="#F1F5F9"/>
+      <text x="98" y="220" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0F172A">STAGE 1</text>
+      <text x="90" y="263" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="21" font-weight="800" fill="#0F172A">FNOL Notice</text>
+      <text x="90" y="297" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">First Notice of Loss</text><text x="90" y="321" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">Policy dates &amp;</text><text x="90" y="345" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">coverage checked</text>
+      
+      <g transform="translate(317, 280.5)">
+        <path d="M2 12 L18 12 M13 6 L19 12 L13 18" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    
+
+      <rect x="341" y="175" width="245" height="235" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect x="341" y="175" width="245" height="6" rx="3" fill="#F59E0B"/>
+      <rect x="359" y="201" width="175" height="28" rx="14" fill="#F1F5F9"/>
+      <text x="369" y="220" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0F172A">STAGE 2</text>
+      <text x="361" y="263" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="21" font-weight="800" fill="#0F172A">Adjuster Audit</text>
+      <text x="361" y="297" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">Staff / IA / Public</text><text x="361" y="321" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">ROR if disputed</text><text x="361" y="345" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">Damage appraised</text>
+      
+      <g transform="translate(588, 280.5)">
+        <path d="M2 12 L18 12 M13 6 L19 12 L13 18" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    
+
+      <rect x="612" y="175" width="245" height="235" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect x="612" y="175" width="245" height="6" rx="3" fill="#A855F7"/>
+      <rect x="630" y="201" width="175" height="28" rx="14" fill="#F1F5F9"/>
+      <text x="640" y="220" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0F172A">STAGE 3</text>
+      <text x="632" y="263" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="21" font-weight="800" fill="#0F172A">Reserves &amp; IBNR</text>
+      <text x="632" y="297" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">Case Reserve booked</text><text x="632" y="321" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">+ Actuarial IBNR</text><text x="632" y="345" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">for late reports</text>
+      
+      <g transform="translate(859, 280.5)">
+        <path d="M2 12 L18 12 M13 6 L19 12 L13 18" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    
+
+      <rect x="883" y="175" width="245" height="235" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect x="883" y="175" width="245" height="6" rx="3" fill="#10B981"/>
+      <rect x="901" y="201" width="175" height="28" rx="14" fill="#F1F5F9"/>
+      <text x="911" y="220" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0F172A">STAGE 4</text>
+      <text x="903" y="263" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="21" font-weight="800" fill="#0F172A">Pay &amp; Subrogate</text>
+      <text x="903" y="297" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">Claim settled</text><text x="903" y="321" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">Salvage &amp; subro</text><text x="903" y="345" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#475569">close claim file</text>
+      
+    
+</svg>

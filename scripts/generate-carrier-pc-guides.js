@@ -616,7 +616,7 @@ function generateHtml(guide) {
   const tocHtml = guide.sections.map(s => `<li><a href="#${s.id}">${s.h2}</a></li>`).join('\n            ');
 
   return `<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">

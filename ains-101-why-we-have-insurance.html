@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AINS 101 Assignment 1: Why Do We Have Insurance?</title>
+  <meta name="description" content="Master AINS 101 Assignment 1: Risk pooling, Pure vs Speculative Risk, Law of Large Numbers, Perils, Physical/Moral/Morale Hazards &amp; Indemnity.">
+  <link rel="canonical" href="https://policyguideusa.com/ains-101-why-we-have-insurance">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="google-site-verification" content="8K1eK9v8vRXnL_ZOdPvflRd18u8ICmdG-o7E-CMSFTg">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K343SHL2MW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K343SHL2MW');
+  </script>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://policyguideusa.com/ains-101-why-we-have-insurance">
+  <meta property="og:title" content="AINS 101 Assignment 1: Why Do We Have Insurance?">
+  <meta property="og:description" content="Master AINS 101 Assignment 1: Risk pooling, Pure vs Speculative Risk, Law of Large Numbers, Perils, Physical/Moral/Morale Hazards &amp; Indemnity.">
+  <meta property="og:site_name" content="PolicyGuide USA">
+  <meta property="og:image" content="https://policyguideusa.com/assets/images/policyguide-logo.svg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AINS 101 Assignment 1: Why Do We Have Insurance?">
+  <meta name="twitter:description" content="Master AINS 101 Assignment 1: Risk pooling, Pure vs Speculative Risk, Law of Large Numbers, Perils, Physical/Moral/Morale Hazards &amp; Indemnity.">
+  <meta name="twitter:image" content="https://policyguideusa.com/assets/images/policyguide-logo.svg">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://policyguideusa.com/ains-101-why-we-have-insurance#article",
+      "headline": "AINS 101 Assignment 1: Why Do We Have Insurance?",
+      "description": "Master AINS 101 Assignment 1: Risk pooling, Pure vs Speculative Risk, Law of Large Numbers, Perils, Physical/Moral/Morale Hazards & Indemnity.",
+      "image": "https://policyguideusa.com/assets/images/policyguide-logo.svg",
+      "datePublished": "2026-12-17T08:00:00+00:00",
+      "dateModified": "2026-12-17T08:00:00+00:00",
+      "author": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA AINS Curriculum Desk"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://policyguideusa.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AINS Portal",
+          "item": "https://policyguideusa.com/insurance-terms"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AINS 101",
+          "item": "https://policyguideusa.com/ains-101"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Assignment 1",
+          "item": "https://policyguideusa.com/ains-101-why-we-have-insurance"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://policyguideusa.com/ains-101-why-we-have-insurance#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between First-Party Property and Third-Party Casualty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Property insurance covers damage to assets you own/lease and pays you directly. Casualty (Liability) protects against legal claims when you injure another person or damage their property."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between Loss Prevention and Loss Reduction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Loss Prevention lowers the frequency of losses occurring (e.g., defensive driving courses); Loss Reduction lowers the severity once a loss occurs (e.g., fire sprinklers or airbags)."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="stylesheet" href="css/main.css?v=20260914d">
+  <link rel="stylesheet" href="css/pc-academy.css?v=20261217b">
+  <style>
+    .nav-dropdown { position: relative; display: inline-flex; align-items: center; }
+    .nav-dropdown-menu { display: none !important; position: absolute; top: calc(100% + 0.35rem); left: 50%; transform: translateX(-50%); background: #0F172A !important; min-width: 255px; padding: 0.5rem 0; border-radius: 12px; box-shadow: 0 20px 48px rgba(0,0,0,0.65); border: 1px solid rgba(255,255,255,0.15) !important; list-style: none !important; margin: 0; z-index: 9999; }
+    .nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu, .nav-dropdown.open .nav-dropdown-menu { display: block !important; }
+    .nav-dropdown-menu li { list-style: none !important; margin: 0; padding: 0; }
+    .nav-dropdown-menu li a { display: block !important; padding: 0.55rem 1.15rem; color: #F1F5F9 !important; font-size: 0.9rem; font-weight: 600; text-decoration: none !important; white-space: nowrap; }
+    .nav-dropdown-menu li a:hover { background: #1E293B !important; color: #38BDF8 !important; }
+    [data-theme="light"] .nav-dropdown-menu { background: #FFFFFF !important; border-color: rgba(226,232,240,0.95) !important; box-shadow: 0 16px 42px rgba(10,25,47,0.2) !important; }
+    [data-theme="light"] .nav-dropdown-menu li a { color: #1E293B !important; }
+    [data-theme="light"] .nav-dropdown-menu li a:hover { background: #F1F5F9 !important; color: #0284C7 !important; }
+    @media (max-width: 768px) {
+      .nav-dropdown { width: 100%; flex-direction: column; align-items: flex-start; }
+      .nav-dropdown-toggle { width: 100%; justify-content: space-between; }
+      .nav-dropdown-menu { position: static !important; transform: none !important; width: 100% !important; background: rgba(255,255,255,0.08) !important; box-shadow: none !important; border: none !important; margin-top: 0.35rem !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner container">
+      <a href="/" class="logo">
+        <div class="logo-crest">
+          <svg class="logo-crest-svg" viewBox="0 0 48 48" width="44" height="44" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="crestGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00C48C"/>
+                <stop offset="50%" stop-color="#00A86B"/>
+                <stop offset="100%" stop-color="#0284C7"/>
+              </linearGradient>
+              <linearGradient id="crestStroke" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#6EE7B7"/>
+                <stop offset="100%" stop-color="#38BDF8"/>
+              </linearGradient>
+            </defs>
+            <path d="M24 3 C35 3 43 7 45 16 C45 30 32 41 24 45 C16 41 3 30 3 16 C5 7 13 3 24 3 Z" fill="url(#crestGrad)" stroke="url(#crestStroke)" stroke-width="2"/>
+            <path d="M24 7 C32 7 38 10 40 17 C40 27 30 36 24 39 C18 36 8 27 8 17 C10 10 16 7 24 7 Z" fill="#0B132B" fill-opacity="0.45"/>
+            <polygon points="24,10 25.5,14.5 30.2,14.5 26.4,17.2 27.9,21.7 24,19 20.1,21.7 21.6,17.2 17.8,14.5 22.5,14.5" fill="#FCD34D"/>
+            <path d="M16 25 L21 30 L32 19" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="logo-text-group">
+          <div class="logo-title-row">
+            <span class="logo-brand-policy">POLICY</span><span class="logo-brand-guide">GUIDE</span>
+            <span class="logo-badge-us">US</span>
+          </div>
+          <div class="logo-tagline">AMERICA'S INDEPENDENT INSURANCE AUTHORITY</div>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="/calculators" class="nav-link nav-dropdown-toggle">Calculators <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="/calculator-auto">🚗 Auto Insurance Calculator</a></li>
+              <li><a href="/calculator-home">🏡 Home Insurance Calculator</a></li>
+              <li><a href="/calculator-business">💼 Business Insurance (BOP/CGL)</a></li>
+              <li><a href="/calculator-deductible">📈 Deductible Break-Even Simulator</a></li>
+              <li><a href="/calculator-underinsured">⚖️ "Am I Underinsured?" Advisor</a></li>
+              <li><a href="/calculators">Explore All 15 Calculators &rarr;</a></li>
+            </ul>
+          </li>
+          <li><a href="/state-guide" class="nav-link">State Rates</a></li>
+          <li><a href="/city-guide" class="nav-link">City Rates</a></li>
+          <li><a href="/carrier-comparison" class="nav-link">Carriers</a></li>
+          <li><a href="/insurance-terms" class="nav-link active">AINS &amp; Terms</a></li>
+          <li><a href="/blog" class="nav-link">Guides</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Theme"><span id="theme-icon">🌙</span></button>
+        <button class="btn btn-primary btn-sm open-quote-modal">Compare Quotes</button>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="academy-shell">
+      
+  <button class="sidebar-mobile-toggle" id="sidebar-mobile-toggle" type="button">
+    <span>🎓 AINS Certification Menu (24 Modules)</span>
+    <span id="sidebar-toggle-caret">▼</span>
+  </button>
+  <aside class="academy-sidebar" id="academy-sidebar" aria-label="AINS Curriculum Navigation">
+    <div class="sidebar-header-row">
+      <strong style="font-size: 0.92rem; color: var(--color-text-main);">🎓 AINS Study Track</strong>
+      <span class="badge badge-primary" style="font-size:0.7rem;">24 Modules</span>
+    </div>
+    <div class="sidebar-search-box">
+      <input type="text" id="sidebar-filter-input" class="sidebar-search-input" placeholder="Search AINS modules (e.g. IBNR, PAP, CGL)..." aria-label="Filter AINS curriculum">
+    </div>
+    <nav id="sidebar-nav-tree">
+      
+      <div class="sidebar-group">
+        <div class="sidebar-group-title">Certification Portal</div>
+        <ul class="sidebar-nav-list">
+          
+          <li data-search="ains & p&c study home ains institutes certification roadmap start" data-slug="insurance-terms">
+            <a href="/insurance-terms" class="sidebar-link">
+              <span>AINS & P&C Study Home</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <div class="sidebar-group-title">AINS 101 • Increasing Your Insurance IQ</div>
+        <ul class="sidebar-nav-list">
+          
+          <li data-search="ains 101 overview & syllabus ains 101 syllabus 50 questions core exam" data-slug="ains-101">
+            <a href="/ains-101" class="sidebar-link">
+              <span>AINS 101 Overview & Syllabus</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="1. why we have insurance risk pooling transfer peril physical moral morale hazard indemnity insurable interest" data-slug="ains-101-why-we-have-insurance">
+            <a href="/ains-101-why-we-have-insurance" class="sidebar-link sidebar-sub-link active">
+              <span>1. Why We Have Insurance</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);">&bull;</span>
+            </a>
+          </li>
+          <li data-search="2. how insurers succeed stock mutual reciprocal surplus gwp upr earned premium float loss expense combined ratio" data-slug="ains-101-how-insurers-succeed">
+            <a href="/ains-101-how-insurers-succeed" class="sidebar-link sidebar-sub-link">
+              <span>2. How Insurers Succeed</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="3. how underwriting works underwriting selection adverse selection classification rate manual cope rules engine" data-slug="ains-101-how-underwriting-works">
+            <a href="/ains-101-how-underwriting-works" class="sidebar-link sidebar-sub-link">
+              <span>3. How Underwriting Works</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="4. how insurers handle claims claims fnol adjuster staff independent public ror case reserves ibnr subrogation salvage" data-slug="ains-101-how-insurers-handle-claims">
+            <a href="/ains-101-how-insurers-handle-claims" class="sidebar-link sidebar-sub-link">
+              <span>4. How Insurers Handle Claims</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="5. reaching customers & channels distribution independent broker captive exclusive direct writer mga binding authority" data-slug="ains-101-how-insurers-reach-customers">
+            <a href="/ains-101-how-insurers-reach-customers" class="sidebar-link sidebar-sub-link">
+              <span>5. Reaching Customers & Channels</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="6. policy anatomy (dice & forms) policy anatomy modular self contained iso manuscript dice dec page endorsements binder coi" data-slug="ains-101-insurance-policy-anatomy">
+            <a href="/ains-101-insurance-policy-anatomy" class="sidebar-link sidebar-sub-link">
+              <span>6. Policy Anatomy (DICE & Forms)</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="ains 101 practice exam (15 qs) ains 101 mock test practice quiz questions" data-slug="ains-101-practice-quiz">
+            <a href="/ains-101-practice-quiz" class="sidebar-link sidebar-sub-link">
+              <span>AINS 101 Practice Exam (15 Qs)</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <div class="sidebar-group-title">AINS 102 • Personal Insurance</div>
+        <ul class="sidebar-nav-list">
+          
+          <li data-search="ains 102 overview & focus ains 102 personal lines overview" data-slug="ains-102">
+            <a href="/ains-102" class="sidebar-link">
+              <span>AINS 102 Overview & Focus</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="1. personal risk & pap part a personal auto vehicles excluded tort no-fault split limits csl permissive use" data-slug="ains-102-personal-risk-and-auto-liability">
+            <a href="/ains-102-personal-risk-and-auto-liability" class="sidebar-link sidebar-sub-link">
+              <span>1. Personal Risk & PAP Part A</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="2. pap parts b–d & zip rating medpay pip um uim collision comprehensive otc gap sr22 garaging zip mvr iso symbol credit" data-slug="ains-102-personal-auto-coverages-and-rating">
+            <a href="/ains-102-personal-auto-coverages-and-rating" class="sidebar-link sidebar-sub-link">
+              <span>2. PAP Parts B–D & ZIP Rating</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="3. homeowners iso forms (ho-2–8) ho-2 ho-3 ho-4 ho-5 ho-6 ho-8 dp-3 renters condo coverage a b c d e f rcv acv jewelry" data-slug="ains-102-homeowners-iso-forms">
+            <a href="/ains-102-homeowners-iso-forms" class="sidebar-link sidebar-sub-link">
+              <span>3. Homeowners ISO Forms (HO-2–8)</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="4. umbrella, flood, quake & rv personal umbrella sir nfip flood water backup earthquake boat watercraft motorcycle rv" data-slug="ains-102-personal-umbrella-flood-specialty">
+            <a href="/ains-102-personal-umbrella-flood-specialty" class="sidebar-link sidebar-sub-link">
+              <span>4. Umbrella, Flood, Quake & RV</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="5. personal uw, telematics & claims clue report ppc 1-10 hydrant wildfire hail roof depreciation telematics ubi appraisal" data-slug="ains-102-personal-underwriting-claims">
+            <a href="/ains-102-personal-underwriting-claims" class="sidebar-link sidebar-sub-link">
+              <span>5. Personal UW, Telematics & Claims</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="ains 102 practice exam (15 qs) ains 102 mock test practice quiz questions" data-slug="ains-102-practice-quiz">
+            <a href="/ains-102-practice-quiz" class="sidebar-link sidebar-sub-link">
+              <span>AINS 102 Practice Exam (15 Qs)</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <div class="sidebar-group-title">AINS 103 • Commercial Insurance</div>
+        <ul class="sidebar-nav-list">
+          
+          <li data-search="ains 103 overview & cpp ains 103 commercial lines cpp overview" data-slug="ains-103">
+            <a href="/ains-103" class="sidebar-link">
+              <span>AINS 103 Overview & CPP</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="1. business risk landscape commercial property net income personnel tort strict liability exposures" data-slug="ains-103-commercial-risk-landscape">
+            <a href="/ains-103-commercial-risk-landscape" class="sidebar-link sidebar-sub-link">
+              <span>1. Business Risk Landscape</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="2. commercial property & bi cp 00 10 bpp cp 10 30 coinsurance 80% agreed value ordinance law equipment breakdown cp 00 30 bi cbi" data-slug="ains-103-commercial-property">
+            <a href="/ains-103-commercial-property" class="sidebar-link sidebar-sub-link">
+              <span>2. Commercial Property & BI</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="3. commercial liability (cgl/e&o) cgl cg 00 01 occurrence claims-made cg 20 10 20 37 product cg 20 15 eo tail hammer cyber mfa" data-slug="ains-103-commercial-liability-cgl">
+            <a href="/ains-103-commercial-liability-cgl" class="sidebar-link sidebar-sub-link">
+              <span>3. Commercial Liability (CGL/E&O)</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="4. commercial auto, wc & marine bap ca 00 01 symbols hnoa mcs-90 workers comp employers liability stop-gap emr ocean inland marine aviation" data-slug="ains-103-other-commercial-policies">
+            <a href="/ains-103-other-commercial-policies" class="sidebar-link sidebar-sub-link">
+              <span>4. Commercial Auto, WC & Marine</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="5. small business bop & cpp bop bp 00 03 cpp commercial package eligibility class codes payroll sales audit" data-slug="ains-103-small-business-bop-cpp">
+            <a href="/ains-103-small-business-bop-cpp" class="sidebar-link sidebar-sub-link">
+              <span>5. Small Business BOP & CPP</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="6. insurtech, ai & dev/ba map automated underwriting predictive analytics iot drone policycenter claimcenter developer ba schema" data-slug="ains-103-evolving-commercial-roles">
+            <a href="/ains-103-evolving-commercial-roles" class="sidebar-link sidebar-sub-link">
+              <span>6. InsurTech, AI & Dev/BA Map</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+          <li data-search="ains 103 practice exam (15 qs) ains 103 mock test practice quiz questions" data-slug="ains-103-practice-quiz">
+            <a href="/ains-103-practice-quiz" class="sidebar-link sidebar-sub-link">
+              <span>AINS 103 Practice Exam (15 Qs)</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <div class="sidebar-group-title">Ethics & Career Prep</div>
+        <ul class="sidebar-nav-list">
+          
+          <li data-search="ethics 311 study guide ethics 311 institutes mandatory dilemmas underwriting claims sales" data-slug="ains-ethics-311-guide">
+            <a href="/ains-ethics-311-guide" class="sidebar-link">
+              <span>Ethics 311 Study Guide</span>
+              <span class="sidebar-done-mark" style="font-size:0.75rem; color:var(--color-primary);"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </aside>
+      <div class="academy-main">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem; margin-bottom:0.75rem;">
+          <nav class="academy-breadcrumb" aria-label="Breadcrumb" style="margin:0;">
+            <a href="/">Home</a> <span>&rsaquo;</span> <a href="/insurance-terms">AINS Portal</a> <span>&rsaquo;</span> <a href="/ains-101">AINS 101</a> <span>&rsaquo;</span> <span>Assignment 1</span>
+          </nav>
+          <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+            <span class="lesson-progress-pill">Module 2 of 24</span>
+            <button type="button" class="complete-toggle-btn" id="complete-toggle-btn" data-slug="ains-101-why-we-have-insurance">Mark Module Complete</button>
+          </div>
+        </div>
+
+        <!-- Clean Reader-First Header -->
+        <section class="curriculum-hero">
+          <span class="badge badge-primary" style="margin-bottom:0.65rem;">AINS 101 • Assignment 1 of 6 • Core Risk Theory</span>
+          <h1 style="font-size: clamp(1.7rem, 2.9vw, 2.35rem); font-weight: 800; line-height: 1.2; margin-bottom: 0.75rem;">
+            AINS 101 Assignment 1: Why Do We Have Insurance?
+          </h1>
+          <p style="font-size: 0.98rem; color: var(--color-text-muted); line-height: 1.65; margin-bottom: 1.15rem;">
+            Insurance exists to convert devastating, uncertain financial shocks into predictable, pooled premiums. Learn how Risk, Peril, Hazard, the Law of Large Numbers, Property vs. Casualty, and Indemnity form the bedrock of the entire AINS curriculum.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+            <a href="/insurance-terms" class="btn btn-outline btn-sm">&larr; AINS Study Portal</a>
+            <a href="/ains-101-how-insurers-succeed" class="btn btn-primary btn-sm">Next: Assignment 2 &rarr;</a>
+          </div>
+        </section>
+
+        
+  <section style="margin-bottom: 2.25rem;">
+    <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 0.85rem;">Comprehensive Study Guide &amp; Core Concepts</h2>
+    
+    <div class="deep-chapter-card">
+      <h3>Chapter 1: What Insurance Actually Does (Transferring Pure Risk Through Pooling)</h3>
+      <p>In everyday conversation, "risk" means danger. In AINS 101, <strong>Risk</strong> means uncertainty about financial outcomes—and insurers separate all risks in life into two strict categories: <strong>Pure Risk</strong> and <strong>Speculative Risk</strong>. A Pure Risk holds only two possible outcomes: either a loss occurs, or no loss occurs (never a financial profit). Your house catching fire, a delivery van rear-ending a sedan, or a customer slipping on a wet grocery aisle are Pure Risks. By contrast, a Speculative Risk offers three possibilities: loss, break-even, OR gain—buying tech stocks, launching a restaurant menu, or holding cryptocurrency. Private P&amp;C insurers will NOT insure Speculative Risk because doing so would allow buyers to gamble risk-free with the insurer's capital.</p><p>Transferring Pure Risk works financially through <strong>Risk Pooling</strong> backed by the <strong>Law of Large Numbers</strong>. Suppose one small business owns a $500,000 warehouse. Whether that warehouse burns this year is nearly impossible to predict on an individual basis (0% loss or 100% loss). Yet when an insurer pools 200,000 similar commercial warehouses across the country, statistical law kicks in: as independent homogeneous exposure units grow larger, actual annual fire losses closely converge toward historical probability (for instance, ~0.2% per year). Every member pays a modest, predictable premium instead of facing unpredictable ruin.</p>
+      <ul><li><strong>Why Insurance Is Not the Only Tool:</strong> Before buying coverage, risk managers weigh four techniques: <em>Avoidance</em> (never offering high-dive boards), <em>Loss Control</em> (Prevention lowers how often losses happen; Reduction lowers how bad a loss gets once started), <em>Retention</em> (self-funding small, predictable wear-and-tear via a $2,500 deductible), and <em>Transfer</em> (buying insurance for catastrophic severity).</li><li><strong>Law of Large Numbers Caveat:</strong> Pooling fails if risks are correlated rather than independent (like 50,000 homes sitting in the exact same flood plain)—which is why carriers rely on geography spread and reinsurance for hurricanes and earthquakes.</li></ul>
+    </div>
+    <div class="deep-chapter-card">
+      <h3>Chapter 2: Perils vs. Hazards &mdash; Why AINS Exams Focus Heavily on Cause vs. Condition</h3>
+      <p>Beginners frequently mix up "Peril" and "Hazard," yet claim denials and underwriting decisions hinge completely on telling them apart. A <strong>Peril</strong> is the immediate, direct event that physically causes the loss: Fire, Windstorm, Hail, Theft, Collision, Burst Pipe, or Explosion. Property policies either cover a closed list of specific Named Perils or cover all Open Perils unless excluded.</p><p>A <strong>Hazard</strong> does not burn a building or crash a truck by itself—rather, it is any condition that increases the frequency (chance) or severity (dollar size) of a peril striking. AINS 101 tests three distinct hazard categories: (1) <strong>Physical Hazards</strong> (tangible structural or environmental flaws—frayed electrical cords, icy loading docks, wooden roofs near dry brush, or unmaintained brakes), (2) <strong>Moral Hazards</strong> (deliberate dishonesty or fraud—intentionally setting fire to failing inventory, staging an injury, or inflating theft receipts), and (3) <strong>Morale / Attitudinal Hazards</strong> (honest carelessness or indifference triggered by knowing insurance will pay—leaving keys inside an unlocked truck or ignoring roof leaks because "the policy covers it").</p>
+      <ul><li><strong>Quick Exam Memory Cue:</strong> Physical = <em>Property defect</em>; Moral = <em>Malicious lie / Crime</em> ("intentional"); Morale = <em>Mindset laziness / Carelessness</em> ("insurance will handle it").</li><li><strong>Why Underwriters Price Hazards Differently:</strong> Deductibles directly combat Morale Hazard by forcing the policyholder to keep skin in the game on small losses, while strict verification audits and Special Investigations Units (SIU) deter Moral Hazard.</li></ul>
+    </div>
+    <div class="deep-chapter-card">
+      <h3>Chapter 3: Property vs. Casualty, Principle of Indemnity &amp; Insurable Interest</h3>
+      <p>Every US insurance contract enforces two foundational legal guardrails designed to keep pooling honest and prevent insurance from turning into a lottery ticket: <strong>Insurable Interest</strong> and the <strong>Principle of Indemnity</strong>. Under Insurable Interest, you must suffer a genuine financial loss if the covered property is damaged or destroyed—meaning you own the asset, hold a mortgage/lien on it, or have legal custody over it. Crucially for AINS 101: in P&amp;C insurance, Insurable Interest must exist <em>at the time of loss</em> (whereas in Life insurance it only needs to exist when the policy is first purchased).</p><p>Under the <strong>Principle of Indemnity</strong>, insurance exists purely to restore you to roughly the same financial position you occupied the moment before the loss—no better, no worse. If a tornado destroys a 10-year-old fence worth $6,000, indemnity prevents collecting $25,000 or collecting twice from two separate insurers for the identical damage. Clauses such as Subrogation, Actual Cash Value (ACV), and Other Insurance ("pro-rata contribution") all exist inside policy wording solely to uphold the Principle of Indemnity.</p>
+      <ul><li><strong>Property (First-Party) vs. Casualty (Third-Party):</strong> Property coverage pays the insured directly for damaged buildings, vehicles, inventory, or lost business income. Casualty (Liability) defends the insured against lawsuits and pays injured third parties (pedestrians, customers, or drivers you hit).</li><li><strong>Two Important Indemnity Variations:</strong> <em>Replacement Cost (RC)</em> pays new-for-old repair cost without depreciation (still preventing cash windfalls because full RC is withheld until repairs are actually completed), whereas <em>Agreed Value</em> waives depreciation up front on fine art or classic cars.</li></ul>
+    </div>
+  </section>
+        
+
+        <!-- Lightweight Concept Diagram SVG -->
+        
+        <figure class="card" style="padding: 1rem; margin: 0 0 2rem; border: 1px solid var(--color-border);">
+          <img src="assets/images/pc-diagram-risk-peril-hazard.svg" alt="Concept diagram for AINS 101 Assignment 1: Why Do We Have Insurance?" width="1200" height="470" loading="lazy" style="width:100%; height:auto; border-radius:10px; display:block;">
+          <figcaption style="font-size:0.82rem; color:var(--color-text-muted); margin-top:0.65rem; text-align:center;">
+            Concept Diagram: Risk Transfer & Pooling Chain &mdash; PolicyGuide USA AINS Study Portal
+          </figcaption>
+        </figure>
+
+        
+        
+  <section style="margin-bottom: 2.25rem;">
+    <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 0.35rem;">1. Pure Risk vs. Speculative Risk &amp; Risk Management Techniques</h2>
+    <p style="font-size: 0.92rem; color: var(--color-text-muted); margin-bottom: 0.85rem;">On AINS 101 exams, scenarios test which risks can be transferred to an insurer and which risk-management techniques fit best.</p>
+    <div class="data-table-wrapper">
+      <table class="data-table">
+        <thead>
+          <tr><th>Concept</th><th>Definition</th><th>Exam &amp; Real-World Example</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Pure Risk (Insurable)</strong></td><td>Chance of loss OR no loss—never a financial gain.</td><td>Home fire, auto crash, slip-and-fall lawsuit, windstorm.</td></tr><tr><td><strong>Speculative Risk (Uninsurable)</strong></td><td>Chance of loss, break-even, OR profit.</td><td>Stock investing, cryptocurrency, opening a new retail store.</td></tr><tr><td><strong>Risk Transfer (Insurance)</strong></td><td>Paying a known premium to shift catastrophic loss to a carrier.</td><td>Buying a $1M CGL or $400k HO-3 dwelling policy.</td></tr><tr><td><strong>Risk Retention vs. Avoidance</strong></td><td>Retaining small predictable losses (deductible) or avoiding hazard outright.</td><td>Choosing a $2,500 deductible (retention) or refusing to sell fireworks (avoidance).</td></tr><tr><td><strong>Loss Prevention vs. Reduction</strong></td><td>Prevention cuts frequency; Reduction cuts severity after an event starts.</td><td>Driver safety cameras (prevention) vs. automatic building sprinklers (reduction).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section style="margin-bottom: 2.25rem;">
+    <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 0.35rem;">2. Perils vs. The 3 Types of Hazard (Heavy Exam Topic)</h2>
+    <p style="font-size: 0.92rem; color: var(--color-text-muted); margin-bottom: 0.85rem;">A Peril is the direct cause of loss; a Hazard is the condition that increases the probability or severity of loss.</p>
+    <div class="data-table-wrapper">
+      <table class="data-table">
+        <thead>
+          <tr><th>Term</th><th>Meaning</th><th>Exam Recognition Cue</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Peril</strong></td><td>Direct proximate cause of damage.</td><td>Fire, Lightning, Hail, Theft, Collision, Windstorm.</td></tr><tr><td><strong>Physical Hazard</strong></td><td>Tangible property or geographic defect.</td><td>Knob-and-tube wiring, icy steps, balding tires, wildfire brush.</td></tr><tr><td><strong>Moral Hazard</strong></td><td>Intentional dishonesty / fraud to collect insurance money.</td><td>Arson for profit, staged car crash, padded inventory receipts.</td></tr><tr><td><strong>Morale (Attitudinal) Hazard</strong></td><td>Carelessness because "insurance will pay anyway."</td><td>Leaving keys in an unlocked truck or skipping roof maintenance.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+        
+  <section style="margin-bottom: 2.25rem;">
+    <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 0.35rem;">Practical Worked Examples &amp; Calculations</h2>
+    <p style="font-size: 0.92rem; color: var(--color-text-muted); margin-bottom: 1rem;">Step-by-step claim and underwriting numbers showing exactly how rules operate in practice.</p>
+    <div class="worked-grid">
+      
+      <div class="worked-case-card">
+        <span class="badge badge-primary" style="margin-bottom:0.45rem;">Insurable Interest Timing</span>
+        <h3 style="font-size:1.05rem; font-weight:800; margin:0 0 0.45rem;">Selling a House Before a Storm Hits</h3>
+        <p style="font-size:0.87rem; color:var(--color-text-muted); line-height:1.6; margin:0 0 0.6rem;"><strong>Facts:</strong> Elena bought a $350,000 Homeowners policy on Jan 1. On June 15 she sold the home outright at closing and handed the deed to the buyer, forgetting to cancel her insurance until July 1. On June 22 hail destroys the roof.</p>
+        <p style="font-size:0.87rem; color:var(--color-text-main); line-height:1.6; margin:0;"><strong>Resolution:</strong> Carrier pays <strong>$0</strong> to Elena. Although Elena had Insurable Interest when the policy began on Jan 1, in P&amp;C insurance Insurable Interest must exist <strong>at the time of loss (June 22)</strong>. Her unearned premium from June 15 onward is simply refunded.</p>
+      </div>
+      <div class="worked-case-card">
+        <span class="badge badge-primary" style="margin-bottom:0.45rem;">Indemnity vs. Loss Control</span>
+        <h3 style="font-size:1.05rem; font-weight:800; margin:0 0 0.45rem;">Duplicate Policies &amp; Warehouse Sprinklers</h3>
+        <p style="font-size:0.87rem; color:var(--color-text-muted); line-height:1.6; margin:0 0 0.6rem;"><strong>Facts:</strong> A logistics owner carries two overlapping $500k policies from Carrier A and Carrier B on one $400k cargo stock, and also installs both automated ceiling sprinklers and mandatory forklift certification.</p>
+        <p style="font-size:0.87rem; color:var(--color-text-main); line-height:1.6; margin:0;"><strong>Resolution:</strong> Forklift training = <strong>Loss Prevention</strong> (lowers crash frequency). Ceiling sprinklers = <strong>Loss Reduction</strong> (caps severity if fire starts). If fire ruins $100k of cargo, <strong>Indemnity</strong> (via Other Insurance pro-rata clauses) caps total combined recovery at <strong>$100,000 total ($50k each)</strong>—never $200,000.</p>
+      </div>
+    </div>
+  </section>
+        
+  <section style="margin-bottom: 2.25rem;">
+    <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 0.35rem;">Policy Wording vs. Plain-English Translation</h2>
+    <p style="font-size: 0.92rem; color: var(--color-text-muted); margin-bottom: 1rem;">Compare exact contract language against plain-English meaning tested on AINS exams.</p>
+    <div class="wording-translate-grid">
+      
+      <div class="wording-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+          <h3 style="font-size: 1.05rem; font-weight: 800; margin: 0;">Principle of Indemnity &amp; Insurable Interest</h3>
+          <span class="badge badge-primary">Contract Guardrail</span>
+        </div>
+        <div class="wording-quote"><strong>Contract Wording:</strong> "Settlement shall restore the insured to pre-loss financial condition, limited to the insured's financial interest at the time of loss."</div>
+        <div class="wording-plain"><strong>Plain English:</strong> In P&C insurance you cannot insure a stranger's house (no Insurable Interest at time of loss), and you cannot collect $500,000 for a $300,000 fire (Indemnity caps profit).</div>
+      </div>
+      <div class="wording-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+          <h3 style="font-size: 1.05rem; font-weight: 800; margin: 0;">Law of Large Numbers</h3>
+          <span class="badge badge-primary">Risk Pooling Math</span>
+        </div>
+        <div class="wording-quote"><strong>Contract Wording:</strong> "As independent homogeneous exposure units increase, actual loss experience converges toward mathematical expectation."</div>
+        <div class="wording-plain"><strong>Plain English:</strong> Predicting one car crash is impossible; pooling 500,000 cars lets actuaries forecast annual losses accurately enough to price premiums reliably.</div>
+      </div>
+    </div>
+  </section>
+        
+        
+  <section style="margin-bottom: 2.25rem;">
+    <h2 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.35rem;">How This Applies on the Job (By Insurance Role)</h2>
+    <p style="font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: 0.85rem;">Connect this AINS module directly to daily responsibilities across underwriting, claims, agency distribution, and InsurTech software engineering.</p>
+    <div class="role-grid">
+      <div class="role-card"><div class="role-title">🔎 Underwriter</div><p style="font-size:0.85rem; color:var(--color-text-muted); margin:0; line-height:1.55;">Screens applications and physical inspections to uncover undisclosed Physical Hazards (knob-and-tube wiring, aging roofs), verify genuine Insurable Interest (owner vs. LLC vs. tenant), and price deductibles high enough to curb Morale Hazard.</p></div>
+      <div class="role-card role-claims"><div class="role-title">🛠️ Claims Adjuster</div><p style="font-size:0.85rem; color:var(--color-text-muted); margin:0; line-height:1.55;">Confirms Insurable Interest existed on the exact Date of Loss, identifies the proximate Peril against policy terms, escalates Moral Hazard red flags to SIU, and enforces ACV/RC limits strictly under Indemnity.</p></div>
+      <div class="role-card role-prod"><div class="role-title">🤝 Producer / PA</div><p style="font-size:0.85rem; color:var(--color-text-muted); margin:0; line-height:1.55;">Guides clients through Risk Management trade-offs—recommending affordable higher retentions/deductibles for routine losses so families and businesses can afford broad catastrophe limits.</p></div>
+      <div class="role-card role-dev"><div class="role-title">💻 Software Dev / BA</div><p style="font-size:0.85rem; color:var(--color-text-muted); margin:0; line-height:1.55;">Models <code>InsuredPartyRole</code> (Owner, Mortgagee, LossPayee) with effective-date timestamps alongside <code>Peril</code>, <code>CoverageLimit</code>, and <code>Deductible</code> retention constraints in policy schemas.</p></div>
+    </div>
+  </section>
+        
+  <section class="exam-traps-box">
+    <h2 style="font-size: 1.25rem; font-weight: 800; color: #B45309; margin: 0 0 0.65rem;">High-Yield AINS Exam Traps &amp; Memory Checklist</h2>
+    <ul style="padding-left: 1.25rem; margin: 0; font-size: 0.9rem; line-height: 1.65; color: var(--color-text-main);">
+      <li style="margin-bottom:0.35rem;"><strong>Timing Trap:</strong> P&amp;C Insurable Interest is tested at the <em>time of loss</em>; Life insurance tests Insurable Interest only at <em>policy inception</em>.</li><li style="margin-bottom:0.35rem;"><strong>Moral vs. Morale Trap:</strong> Read carefully for <em>intent</em>. Deliberately leaving inventory in a flood zone hoping to collect cash is <strong>Moral</strong> (fraud); carelessly forgetting to lock doors out of laziness is <strong>Morale</strong>.</li><li style="margin-bottom:0.35rem;"><strong>Prevention vs. Reduction Trap:</strong> Installing smoke alarms or sprinklers does <em>not</em> prevent fire ignition—on AINS exams, sprinklers are classic <strong>Loss Reduction</strong> (lowering severity), whereas electrical safety audits are <strong>Loss Prevention</strong>.</li>
+    </ul>
+  </section>
+
+        
+        <section class="card" style="padding: 1.75rem; margin-bottom: 2.25rem; border-left: 4px solid var(--color-primary);">
+          <h2 style="font-size: 1.3rem; font-weight: 800; color: var(--color-primary); margin-top: 0; margin-bottom: 0.65rem;">
+            AINS 101 Exam Scenario: Property vs. Casualty + Hazard Identification
+          </h2>
+          <p style="font-size: 0.94rem; color: var(--color-text-muted); line-height: 1.65; margin-bottom: 0.75rem;">A bakery ignores grease buildup in its exhaust hood (because "we carry full property insurance"). An electrical spark ignites the grease, burning the bakery's ovens ($120k) and spreading smoke into a neighboring dress shop ($80k).</p>
+          <div style="background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px; padding: 1rem; font-size: 0.92rem; line-height: 1.6;">
+            <strong>Exam &amp; Real-World Takeaway:</strong> Ignoring hood cleaning out of indifference is a <strong>Morale Hazard</strong>; grease + exposed wiring is a <strong>Physical Hazard</strong>; Fire is the <strong>Peril</strong>. Paying for the bakery's ovens is <strong>First-Party Property</strong>; defending/paying the dress shop's smoke damage is <strong>Third-Party Casualty (Liability)</strong>.
+          </div>
+        </section>
+
+        
+  <section id="ains-quiz-root" style="margin-bottom: 2.25rem;">
+    <div class="quiz-score-banner">
+      <div>
+        <div style="font-size:0.8rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:var(--color-primary);">End-of-Module Knowledge Check</div>
+        <div style="font-size:1.1rem; font-weight:800;">Score: <span id="quiz-score-num">0</span> / <span id="quiz-answered-num">0</span> Answered (3 Quick Check Questions)</div>
+      </div>
+      <button type="button" class="btn btn-outline btn-sm" id="quiz-reset-btn">Reset Check</button>
+    </div>
+    
+    <div class="quiz-box" data-qidx="0" data-ans="1">
+      <div class="quiz-q-header">
+        <span class="badge badge-primary">Check 1 of 3</span>
+        <span class="quiz-status-tag" style="font-size:0.82rem; font-weight:700;"></span>
+      </div>
+      <div style="font-weight:700; font-size:0.98rem; line-height:1.5; margin-bottom:0.4rem;">An entrepreneur asks an insurer to write a policy guaranteeing that a new restaurant will turn a profit in Year 1. Why will an insurer decline this?</div>
+      <div class="quiz-options">
+        
+        <button type="button" class="quiz-option-btn" data-opt="0">
+          <strong>A.</strong> The restaurant lacks an exposure unit
+        </button>
+        <button type="button" class="quiz-option-btn" data-opt="1">
+          <strong>B.</strong> Profitability is a Speculative Risk, not a Pure Risk
+        </button>
+        <button type="button" class="quiz-option-btn" data-opt="2">
+          <strong>C.</strong> It is a Moral Hazard
+        </button>
+        <button type="button" class="quiz-option-btn" data-opt="3">
+          <strong>D.</strong> Indemnity only applies to residential buildings
+        </button>
+      </div>
+      <div class="quiz-explanation">
+        <strong>Explanation:</strong> Business profitability carries a chance of gain, break-even, or loss (Speculative Risk). Insurance only covers Pure Risk (loss or no loss).
+      </div>
+    </div>
+    <div class="quiz-box" data-qidx="1" data-ans="1">
+      <div class="quiz-q-header">
+        <span class="badge badge-primary">Check 2 of 3</span>
+        <span class="quiz-status-tag" style="font-size:0.82rem; font-weight:700;"></span>
+      </div>
+      <div style="font-weight:700; font-size:0.98rem; line-height:1.5; margin-bottom:0.4rem;">Installing automatic ceiling fire sprinklers inside a warehouse is best classified as which risk control technique?</div>
+      <div class="quiz-options">
+        
+        <button type="button" class="quiz-option-btn" data-opt="0">
+          <strong>A.</strong> Loss Prevention
+        </button>
+        <button type="button" class="quiz-option-btn" data-opt="1">
+          <strong>B.</strong> Loss Reduction
+        </button>
+        <button type="button" class="quiz-option-btn" data-opt="2">
+          <strong>C.</strong> Risk Avoidance
+        </button>
+        <button type="button" class="quiz-option-btn" data-opt="3">
+          <strong>D.</strong> Risk Transfer
+        </button>
+      </div>
+      <div class="quiz-explanation">
+        <strong>Explanation:</strong> Sprinklers do not stop a fire from starting (prevention); instead, they limit fire spread and dollar damage once fire begins (Loss Reduction).
+      </div>
+    </div>
+    <div class="quiz-box" data-qidx="2" data-ans="2">
+      <div class="quiz-q-header">
+        <span class="badge badge-primary">Check 3 of 3</span>
+        <span class="quiz-status-tag" style="font-size:0.82rem; font-weight:700;"></span>
+      </div>
+      <div style="font-weight:700; font-size:0.98rem; line-height:1.5; margin-bottom:0.4rem;">Leaving an expensive company tablet sitting visible in an unlocked car overnight because "company insurance replaces stolen electronics anyway" illustrates:</div>
+      <div class="quiz-options">
+        
+        <button type="button" class="quiz-option-btn" data-opt="0">
+          <strong>A.</strong> Physical Hazard
+        </button>
+        <button type="button" class="quiz-option-btn" data-opt="1">
+          <strong>B.</strong> Moral Hazard
+        </button>
+        <button type="button" class="quiz-option-btn" data-opt="2">
+          <strong>C.</strong> Morale (Attitudinal) Hazard
+        </button>
+        <button type="button" class="quiz-option-btn" data-opt="3">
+          <strong>D.</strong> Proximate Peril
+        </button>
+      </div>
+      <div class="quiz-explanation">
+        <strong>Explanation:</strong> Carelessness or indifference caused by having insurance protection—without malicious intent to cause a loss—is Morale Hazard.
+      </div>
+    </div>
+  </section>
+
+        <!-- FAQ Section -->
+        <section style="margin-bottom: 2.25rem;">
+          <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">Frequently Asked Questions</h2>
+          <div style="display:grid; gap:0.85rem;">
+            
+            <div class="card" style="padding: 1.25rem;">
+              <h3 style="font-size: 1.05rem; font-weight: 800; margin: 0 0 0.45rem;">What is the difference between First-Party Property and Third-Party Casualty?</h3>
+              <p style="font-size: 0.91rem; color: var(--color-text-muted); margin: 0; line-height: 1.6;">Property insurance covers damage to assets you own/lease and pays you directly. Casualty (Liability) protects against legal claims when you injure another person or damage their property.</p>
+            </div>
+            <div class="card" style="padding: 1.25rem;">
+              <h3 style="font-size: 1.05rem; font-weight: 800; margin: 0 0 0.45rem;">What is the difference between Loss Prevention and Loss Reduction?</h3>
+              <p style="font-size: 0.91rem; color: var(--color-text-muted); margin: 0; line-height: 1.6;">Loss Prevention lowers the frequency of losses occurring (e.g., defensive driving courses); Loss Reduction lowers the severity once a loss occurs (e.g., fire sprinklers or airbags).</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Previous / Next Sequential Module Navigation -->
+        <nav class="lesson-pagination" aria-label="Module sequence">
+          
+          <a href="/ains-101" class="lesson-nav-card prev">
+            <span class="lesson-nav-dir">&larr; Previous Module</span>
+            <span class="lesson-nav-title">AINS 101 Overview & Syllabus</span>
+          </a>
+          
+          <a href="/ains-101-how-insurers-succeed" class="lesson-nav-card next">
+            <span class="lesson-nav-dir">Next Module &rarr;</span>
+            <span class="lesson-nav-title">2. How Insurers Succeed</span>
+          </a>
+        </nav>
+
+        <section class="card" style="padding: 1.75rem; text-align: center; margin-bottom: 1rem;">
+          <h2 style="font-size: 1.3rem; font-weight: 800; margin-top: 0; margin-bottom: 0.5rem;">Apply Your AINS Knowledge</h2>
+          <p style="color: var(--color-text-muted); max-width: 660px; margin: 0 auto 1.15rem; font-size: 0.92rem;">
+            Reinforce exam concepts with PolicyGuide USA's ISO Forms matrix, NAIC carrier financials, state minimum tables, and interactive calculators.
+          </p>
+          <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:0.75rem;">
+            <a href="/underwriting-glossary-iso-forms" class="btn btn-outline btn-sm">ISO Forms &amp; COPE</a>
+            <a href="/carrier-solvency-naic-ratings" class="btn btn-outline btn-sm">NAIC &amp; AM Best Matrix</a>
+            <a href="/commercial-insurance-class-codes" class="btn btn-outline btn-sm">CGL Class Codes</a>
+            <a href="/calculators" class="btn btn-primary btn-sm">Launch Risk Calculators &rarr;</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal" id="quote-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h4 style="margin: 0; font-size: 1.25rem;">Compare Independent Insurance Rates</h4>
+        <button class="modal-close" id="quote-modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p style="color: var(--color-text-muted); font-size: 0.92rem; margin-bottom: 1.25rem;">
+          Select your insurance line to model coverages and benchmark premiums.
+        </p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+          <a href="/calculator-auto" class="btn btn-outline btn-block">🚗 Auto Insurance</a>
+          <a href="/calculator-home" class="btn btn-outline btn-block">🏡 Home Insurance</a>
+          <a href="/calculator-business" class="btn btn-outline btn-block">💼 Business / CGL</a>
+          <a href="/calculator-underinsured" class="btn btn-outline btn-block">⚖️ Coverage Audit</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h5>Free AINS Study Portal</h5>
+          <ul class="footer-links">
+            <li><a href="/insurance-terms">AINS &amp; P&amp;C Portal Home</a></li>
+            <li><a href="/ains-101">AINS 101: Increasing Insurance IQ</a></li>
+            <li><a href="/ains-102">AINS 102: Personal Insurance</a></li>
+            <li><a href="/ains-103">AINS 103: Commercial Insurance</a></li>
+            <li><a href="/ains-ethics-311-guide">Ethics 311 Study Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Underwriting &amp; Practice</h5>
+          <ul class="footer-links">
+            <li><a href="/ains-101-practice-quiz">AINS 101 Practice Exam</a></li>
+            <li><a href="/ains-102-practice-quiz">AINS 102 Practice Exam</a></li>
+            <li><a href="/ains-103-practice-quiz">AINS 103 Practice Exam</a></li>
+            <li><a href="/underwriting-glossary-iso-forms">ISO Policy Forms &amp; COPE</a></li>
+            <li><a href="/carrier-solvency-naic-ratings">Carrier Solvency &amp; NAIC Matrix</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Company &amp; Legal</h5>
+          <ul class="footer-links">
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/editorial-standards">Editorial Standards</a></li>
+            <li><a href="/disclaimer">Legal Disclaimer</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <strong>Independent Educational Resource:</strong> PolicyGuide USA is an independent insurance education publisher and is not affiliated with or endorsed by The Institutes. Our free AINS-aligned study guides, terminology references, and practice quizzes are provided for educational preparation only.
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 PolicyGuide USA. America's Independent Insurance Authority.</div>
+        <div><a href="/about">About</a> | <a href="/editorial-standards">Methodology</a> | <a href="/disclaimer">Disclaimer</a> | <a href="/privacy">Privacy</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeToggle = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      const html = document.documentElement;
+      const savedTheme = localStorage.getItem('policyguide_theme') || 'light';
+      html.setAttribute('data-theme', savedTheme);
+      if (themeIcon) themeIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+      if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+          const current = html.getAttribute('data-theme') || 'light';
+          const next = current === 'dark' ? 'light' : 'dark';
+          html.setAttribute('data-theme', next);
+          localStorage.setItem('policyguide_theme', next);
+          if (themeIcon) themeIcon.textContent = next === 'dark' ? '☀️' : '🌙';
+        });
+      }
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const navLinks = document.getElementById('nav-links');
+      if (mobileBtn && navLinks) {
+        mobileBtn.addEventListener('click', () => {
+          navLinks.classList.toggle('open');
+          mobileBtn.textContent = navLinks.classList.contains('open') ? '✕' : '☰';
+        });
+      }
+      const modal = document.getElementById('quote-modal');
+      const modalClose = document.getElementById('quote-modal-close');
+      document.querySelectorAll('.open-quote-modal').forEach(btn => {
+        btn.addEventListener('click', () => { if (modal) { modal.classList.add('active'); modal.setAttribute('aria-hidden', 'false'); } });
+      });
+      if (modalClose) modalClose.addEventListener('click', () => { modal.classList.remove('active'); modal.setAttribute('aria-hidden', 'true'); });
+      if (modal) modal.addEventListener('click', (e) => { if (e.target === modal) { modal.classList.remove('active'); modal.setAttribute('aria-hidden', 'true'); } });
+      
+  const sbInput = document.getElementById('sidebar-filter-input');
+  if (sbInput) {
+    sbInput.addEventListener('input', () => {
+      const q = sbInput.value.trim().toLowerCase();
+      document.querySelectorAll('#sidebar-nav-tree .sidebar-group').forEach(grp => {
+        let vis = 0;
+        grp.querySelectorAll('li').forEach(li => {
+          const ok = !q || (li.dataset.search || '').includes(q);
+          li.style.display = ok ? '' : 'none';
+          if (ok) vis++;
+        });
+        grp.style.display = vis > 0 ? '' : 'none';
+      });
+    });
+  }
+  const sbBtn = document.getElementById('sidebar-mobile-toggle');
+  const sbEl = document.getElementById('academy-sidebar');
+  if (sbBtn && sbEl) {
+    sbBtn.addEventListener('click', () => {
+      sbEl.classList.toggle('open');
+      const caret = document.getElementById('sidebar-toggle-caret');
+      if (caret) caret.textContent = sbEl.classList.contains('open') ? '▲' : '▼';
+    });
+  }
+  const doneKey = 'ains_completed_modules';
+  function getDoneSet() {
+    try { return new Set(JSON.parse(localStorage.getItem(doneKey) || '[]')); } catch (_) { return new Set(); }
+  }
+  function paintDoneMarks() {
+    const done = getDoneSet();
+    document.querySelectorAll('#sidebar-nav-tree li[data-slug]').forEach(li => {
+      const mk = li.querySelector('.sidebar-done-mark');
+      if (mk && done.has(li.dataset.slug)) mk.textContent = '✓';
+    });
+    const compBtn = document.getElementById('complete-toggle-btn');
+    if (compBtn) {
+      const isDone = done.has(compBtn.dataset.slug);
+      compBtn.classList.toggle('done', isDone);
+      compBtn.textContent = isDone ? 'Completed ✓' : 'Mark Module Complete';
+    }
+  }
+  paintDoneMarks();
+  const compBtn = document.getElementById('complete-toggle-btn');
+  if (compBtn) {
+    compBtn.addEventListener('click', () => {
+      const done = getDoneSet();
+      const s = compBtn.dataset.slug;
+      if (done.has(s)) done.delete(s); else done.add(s);
+      localStorage.setItem(doneKey, JSON.stringify([...done]));
+      paintDoneMarks();
+    });
+  }
+
+      
+  const quizRoot = document.getElementById('ains-quiz-root');
+  if (quizRoot) {
+    let score = 0, answered = 0;
+    const scoreEl = document.getElementById('quiz-score-num');
+    const ansEl = document.getElementById('quiz-answered-num');
+    quizRoot.querySelectorAll('.quiz-box').forEach(box => {
+      const correctIdx = Number(box.dataset.ans);
+      const btns = box.querySelectorAll('.quiz-option-btn');
+      const exp = box.querySelector('.quiz-explanation');
+      const tag = box.querySelector('.quiz-status-tag');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (box.dataset.done === '1') return;
+          box.dataset.done = '1';
+          answered++;
+          const picked = Number(btn.dataset.opt);
+          btns.forEach(b => {
+            b.disabled = true;
+            if (Number(b.dataset.opt) === correctIdx) b.classList.add('correct');
+          });
+          if (picked === correctIdx) {
+            score++;
+            tag.textContent = 'Correct ✓';
+            tag.style.color = '#059669';
+          } else {
+            btn.classList.add('wrong');
+            tag.textContent = 'Incorrect ✕';
+            tag.style.color = '#DC2626';
+          }
+          if (exp) exp.style.display = 'block';
+          if (scoreEl) scoreEl.textContent = String(score);
+          if (ansEl) ansEl.textContent = String(answered);
+        });
+      });
+    });
+    const resetBtn = document.getElementById('quiz-reset-btn');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        score = 0; answered = 0;
+        if (scoreEl) scoreEl.textContent = '0';
+        if (ansEl) ansEl.textContent = '0';
+        quizRoot.querySelectorAll('.quiz-box').forEach(box => {
+          delete box.dataset.done;
+          const tag = box.querySelector('.quiz-status-tag');
+          const exp = box.querySelector('.quiz-explanation');
+          if (tag) tag.textContent = '';
+          if (exp) exp.style.display = 'none';
+          box.querySelectorAll('.quiz-option-btn').forEach(b => {
+            b.disabled = false;
+            b.classList.remove('correct', 'wrong');
+          });
+        });
+      });
+    }
+  }
+
+    });
+  </script>
+</body>
+</html>

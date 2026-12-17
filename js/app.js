@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // 1. Theme Management (Dark / Light)
 function initTheme() {
   const toggleBtn = document.getElementById('theme-toggle');
-  const savedTheme = localStorage.getItem('policyguide_theme') || 'dark';
+  const savedTheme = localStorage.getItem('policyguide_theme') || 'light';
   document.documentElement.setAttribute('data-theme', savedTheme);
   updateThemeIcon(savedTheme);
 

@@ -27,20 +27,28 @@
 - [ISO Policy Forms & Underwriting Glossary](https://policyguideusa.com/underwriting-glossary-iso-forms): Standardized ISO form reference (PAP, HO-3, HO-5, CG 00 01, CP 00 10), coinsurance, and actuarial terms.
 - [Commercial Insurance GL & NCCI Class Code Directory](https://policyguideusa.com/commercial-insurance-class-codes): Common ISO General Liability and NCCI Workers Compensation class code classifications and hazard tiers.
 
-## P&C Interactive Learning Academy (4 Pillars & 12 Sub-Lines)
-- [Motor Insurance Overview](https://policyguideusa.com/pc-motor-insurance): Personal Auto (PAP PP 00 01) vs. Commercial Auto (BAP CA 00 01) split, covered vehicles, and rating factors.
-- [Personal Auto Policy (PAP) Curriculum](https://policyguideusa.com/pc-motor-personal-auto): Covered vehicles, Parts A–D coverages, plain-English wording, and garaging ZIP dependencies.
-- [Commercial Auto Policy (BAP) Curriculum](https://policyguideusa.com/pc-motor-commercial-auto): Covered Auto Symbols 1–9, HNOA, federal MCS-90 DOT filings, and GVW/radius factors.
-- [Property Insurance Overview](https://policyguideusa.com/pc-property-insurance): First-party property rules, COPE framework, and Personal vs. Commercial split.
-- [Personal Property (HO-3/HO-5/HO-4/HO-6)](https://policyguideusa.com/pc-property-personal): Homeowners policy forms, Coverages A–F, RCV vs. ACV, and ISO PPC 1–10 fire-class location rating.
-- [Commercial Property (BPP & BOP)](https://policyguideusa.com/pc-property-commercial): CP 00 10, CP 10 30 Special Causes, 80% coinsurance math, and ISO Construction Classes 1–6.
-- [Liability & Casualty Overview](https://policyguideusa.com/pc-liability-insurance): 4 elements of negligence, Duty to Defend, and Occurrence vs. Claims-Made triggers.
-- [Commercial General Liability (CGL CG 00 01)](https://policyguideusa.com/pc-liability-cgl): Coverages A–C, Premises vs. Completed Ops, CG 20 10/20 37 endorsements, and sales/payroll rating.
-- [Professional Liability (E&O & Malpractice)](https://policyguideusa.com/pc-liability-professional-eo): Claims-Made mechanics, Retroactive Dates, Tail ERP, Hammer Clause, and Burning Limits.
-- [Product Liability Curriculum](https://policyguideusa.com/pc-liability-product): Strict Liability, Manufacturing/Design/Warning defect theories, Vendors CG 20 15, and Recall gaps.
-- [Employer's Liability & Workers' Comp](https://policyguideusa.com/pc-liability-employers-workers-comp): Exclusive Remedy, Part 1 Statutory vs. Part 2 Employer's Liability, Monopolistic Stop-Gap states, and EMR.
-- [Specialty P&C Lines Overview](https://policyguideusa.com/pc-specialty-insurance): Admitted vs. E&S Surplus markets, manuscript policies, and specialty lines architecture.
-- [Marine Insurance (Ocean & Inland)](https://policyguideusa.com/pc-specialty-marine): Ocean Hull, Cargo Clauses A/B/C, General Average, Incoterms FOB/CIF, and Inland Marine floaters.
-- [Aircraft & Aviation Insurance](https://policyguideusa.com/pc-specialty-aviation): Agreed Value Hull, Smooth vs. per-passenger sublimits, Open Pilot Warranty, and FAA Part 91/135.
-- [Business Interruption (Time Element CP 00 30)](https://policyguideusa.com/pc-specialty-business-interruption): Net Income + Continuing Expense formula, Period of Restoration, Extra Expense, and CBI supply chain.
-- [Travel, Cyber & Excess Umbrella Specialty](https://policyguideusa.com/pc-specialty-travel-cyber): Trip cancellation/CFAR, First/Third-Party Cyber + MFA/EDR controls, and Umbrella SIR mechanics.
+## Free AINS Certification Study Portal (24 Pages: AINS 101, 102, 103 & Ethics 311)
+- [AINS 101 Overview: Increasing Your Insurance IQ](https://policyguideusa.com/ains-101): Core exam blueprint, syllabus, and vocabulary guide.
+- [AINS 101 Asgn 1: Why We Have Insurance?](https://policyguideusa.com/ains-101-why-we-have-insurance): Pure vs. Speculative risk, Peril, Hazard, Indemnity & Insurable Interest.
+- [AINS 101 Asgn 2: How Do Insurers Succeed?](https://policyguideusa.com/ains-101-how-insurers-succeed): Stock/Mutual/E&S, GWP/UPR, Investment Float, Loss & Combined Ratio.
+- [AINS 101 Asgn 3: How Does Underwriting Work?](https://policyguideusa.com/ains-101-how-underwriting-works): Field vs. Corporate underwriting, Adverse Selection, Exposure Units & COPE.
+- [AINS 101 Asgn 4: How Do Insurers Handle Claims?](https://policyguideusa.com/ains-101-how-insurers-handle-claims): FNOL to Close lifecycle, Adjusters, ROR, Case Reserves, IBNR & Subrogation.
+- [AINS 101 Asgn 5: How Do Insurers Reach Customers?](https://policyguideusa.com/ains-101-how-insurers-reach-customers): Independent vs. Captive agents, Direct Writers, MGAs & Binding Authority.
+- [AINS 101 Asgn 6: Policy Anatomy (DICE & Forms)](https://policyguideusa.com/ains-101-insurance-policy-anatomy): Modular vs. Self-Contained forms, DICE sections, Endorsements & Binders.
+- [AINS 101 Practice Exam (15 Free Questions)](https://policyguideusa.com/ains-101-practice-quiz): Interactive scenario quiz with instant explanations.
+- [AINS 102 Overview: Understanding Personal Insurance](https://policyguideusa.com/ains-102): Personal Auto, Homeowners, Excess Umbrella & Catastrophe track.
+- [AINS 102 Mod 1: Personal Risk & PAP Part A Liability](https://policyguideusa.com/ains-102-personal-risk-and-auto-liability): Covered/Excluded vehicles, Split Limits vs. CSL, Tort vs. No-Fault & Permissive Use.
+- [AINS 102 Mod 2: PAP Parts B–D & Location Rating](https://policyguideusa.com/ains-102-personal-auto-coverages-and-rating): MedPay, PIP, UM/UIM, Collision vs. Comprehensive & Garaging ZIP/MVR rating.
+- [AINS 102 Mod 3: Homeowners ISO Forms (HO-2 to HO-8)](https://policyguideusa.com/ains-102-homeowners-iso-forms): HO-3 vs. HO-5, HO-4 Renters, HO-6 Condo, Coverages A–F & RCV vs. ACV.
+- [AINS 102 Mod 4: Personal Umbrella, Flood & Quake](https://policyguideusa.com/ains-102-personal-umbrella-flood-specialty): Underlying corridors, SIR drop-downs, NFIP Flood, Water Backup & Boats/RVs.
+- [AINS 102 Mod 5: Personal UW, Telematics & Claims](https://policyguideusa.com/ains-102-personal-underwriting-claims): CLUE reports, ISO PPC 1–10, CAT Wind deductibles, ACV roofs & UBI telematics.
+- [AINS 102 Practice Exam (15 Free Questions)](https://policyguideusa.com/ains-102-practice-quiz): Interactive Personal Lines exam simulator.
+- [AINS 103 Overview: Exploring Commercial Insurance](https://policyguideusa.com/ains-103): Commercial Property, Liability, Workers' Comp, BOP/CPP & InsurTech.
+- [AINS 103 Asgn 1: Why Businesses Need Insurance](https://policyguideusa.com/ains-103-commercial-risk-landscape): 4 commercial loss exposure quadrants & legal liability sources.
+- [AINS 103 Asgn 2: Commercial Property & Business Income](https://policyguideusa.com/ains-103-commercial-property): CP 00 10 BPP, CP 10 30, 80% Coinsurance math, Ordinance/Law & BI/CBI.
+- [AINS 103 Asgn 3: Commercial Liability (CGL, E&O & Cyber)](https://policyguideusa.com/ains-103-commercial-liability-cgl): CG 00 01, Occurrence vs. Claims-Made, CG 20 10/20 37, Product & Cyber MFA.
+- [AINS 103 Asgn 4: Business Auto, Workers' Comp & Marine](https://policyguideusa.com/ains-103-other-commercial-policies): BAP Symbols 1–9, HNOA, MCS-90, Stop-Gap WC, EMR, Marine & Aviation.
+- [AINS 103 Asgn 5: Small Business BOP vs. CPP](https://policyguideusa.com/ains-103-small-business-bop-cpp): Businessowners Policy eligibility, ISO class codes & premium audits.
+- [AINS 103 Asgn 6: Evolving Commercial Tech & Dev Map](https://policyguideusa.com/ains-103-evolving-commercial-roles): Automated UW, IoT/drones & Policy/Billing/Claims software entities.
+- [AINS 103 Practice Exam (15 Free Questions)](https://policyguideusa.com/ains-103-practice-quiz): Interactive Commercial Lines exam simulator.
+- [Ethics 311 Study Guide](https://policyguideusa.com/ains-ethics-311-guide): Mandatory Institutes ethics scenarios across underwriting, claims, sales & AI.

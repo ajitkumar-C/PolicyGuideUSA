@@ -350,7 +350,7 @@ const TOP_VEHICLES_DATA = [
 // Shared HTML Head & Nav Shell matching existing site design
 function renderShell({ title, description, canonicalUrl, schemaJson, activeNav, bodyHtml, extraScripts = '' }) {
   return `<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
