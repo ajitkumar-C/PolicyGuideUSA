@@ -929,17 +929,18 @@ function initMobileMenu() {
     });
   }
 
-  // Mobile / Touch support for Tools dropdown
-  const dropdownToggle = document.querySelector('.nav-dropdown-toggle');
-  const navDropdown = document.querySelector('.nav-dropdown');
-  if (dropdownToggle && navDropdown) {
-    dropdownToggle.addEventListener('click', (e) => {
-      if (window.innerWidth <= 768) {
-        e.preventDefault();
-        navDropdown.classList.toggle('open');
-      }
-    });
-  }
+  // Mobile / Touch support for all nav dropdowns
+  document.querySelectorAll('.nav-dropdown').forEach(navDropdown => {
+    const dropdownToggle = navDropdown.querySelector('.nav-dropdown-toggle');
+    if (dropdownToggle) {
+      dropdownToggle.addEventListener('click', (e) => {
+        if (window.innerWidth <= 768) {
+          e.preventDefault();
+          navDropdown.classList.toggle('open');
+        }
+      });
+    }
+  });
 }
 
 // 8. Tool Directory Category Filter & Live Search

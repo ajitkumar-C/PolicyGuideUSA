@@ -97,6 +97,14 @@ function renderSidebarHtml(activeSlug) {
           </li>`).join('')}
         </ul>
       </div>`).join('')}
+      <div class="sidebar-group" style="margin-top:0.85rem; padding-top:0.75rem; border-top:1px solid var(--color-border);">
+        <div class="sidebar-group-title">Official Institutes Portal</div>
+        <ul class="sidebar-nav-list">
+          <li><a href="https://web.theinstitutes.org/designations/associate-insurance" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span>AINS Official Hub</span><span>&nearr;</span></a></li>
+          <li><a href="https://web.theinstitutes.org/sites/default/files/2026-02/2026-pricelist-020326.pdf" target="_blank" rel="noopener noreferrer" class="sidebar-link sidebar-sub-link"><span>2026 Price List (PDF)</span><span>&nearr;</span></a></li>
+          <li><a href="https://theinstitutes.freshdesk.com/support/solutions/articles/158000437646-understanding-course-exam-pricing" target="_blank" rel="noopener noreferrer" class="sidebar-link sidebar-sub-link"><span>Exam Pricing &amp; Cart</span><span>&nearr;</span></a></li>
+        </ul>
+      </div>
     </nav>
   </aside>`;
 }

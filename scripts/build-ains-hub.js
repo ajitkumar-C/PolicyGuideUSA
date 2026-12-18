@@ -157,13 +157,39 @@ function buildAinsHub() {
             <span class="logo-brand-policy">POLICY</span><span class="logo-brand-guide">GUIDE</span>
             <span class="logo-badge-us">US</span>
           </div>
-          <div class="logo-tagline">AMERICA'S INDEPENDENT INSURANCE AUTHORITY</div>
+          <div class="logo-tagline">FREE AINS PREP &amp; P&amp;C INTELLIGENCE</div>
         </div>
       </a>
 
       <nav>
         <ul class="nav-links" id="nav-links">
           <li><a href="/" class="nav-link">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="/insurance-terms" class="nav-link active nav-dropdown-toggle">AINS Study <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li class="nav-dropdown-header">Certification Tracks</li>
+              <li><a href="/insurance-terms">🎓 Free AINS Study Portal</a></li>
+              <li><a href="/ains-101">📘 AINS 101: Increasing Insurance IQ</a></li>
+              <li><a href="/ains-102">🏡 AINS 102: Personal Insurance</a></li>
+              <li><a href="/ains-103">🏭 AINS 103: Commercial Insurance</a></li>
+              <li><a href="/ains-ethics-311-guide">🧭 Ethics 311: Ethical Decisions</a></li>
+              <li class="nav-dropdown-divider"></li>
+              <li class="nav-dropdown-header">Practice Exams (45 Qs)</li>
+              <li><a href="/ains-101-practice-quiz">📝 AINS 101 Practice Exam (15 Qs)</a></li>
+              <li><a href="/ains-102-practice-quiz">📝 AINS 102 Practice Exam (15 Qs)</a></li>
+              <li><a href="/ains-103-practice-quiz">📝 AINS 103 Practice Exam (15 Qs)</a></li>
+            </ul>
+          </li>
+          <li class="nav-dropdown">
+            <a href="/underwriting-glossary-iso-forms" class="nav-link nav-dropdown-toggle">P&amp;C Reference <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li class="nav-dropdown-header">Underwriting &amp; Data Hubs</li>
+              <li><a href="/underwriting-glossary-iso-forms">📑 ISO Forms &amp; COPE Guide</a></li>
+              <li><a href="/commercial-insurance-class-codes">🏢 CGL Class Codes Directory</a></li>
+              <li><a href="/carrier-solvency-naic-ratings">📊 Carrier Solvency &amp; NAIC Matrix</a></li>
+              <li><a href="/insurance-terms#terms-directory">📖 Complete AINS &amp; P&amp;C Glossary</a></li>
+            </ul>
+          </li>
           <li class="nav-dropdown">
             <a href="/calculators" class="nav-link nav-dropdown-toggle">Calculators <span class="nav-dropdown-arrow">▼</span></a>
             <ul class="nav-dropdown-menu">
@@ -175,17 +201,22 @@ function buildAinsHub() {
               <li><a href="/calculators">Explore All 15 Calculators &rarr;</a></li>
             </ul>
           </li>
-          <li><a href="/state-guide" class="nav-link">State Rates</a></li>
-          <li><a href="/city-guide" class="nav-link">City Rates</a></li>
-          <li><a href="/carrier-comparison" class="nav-link">Carriers</a></li>
-          <li><a href="/insurance-terms" class="nav-link active">AINS &amp; Terms</a></li>
+          <li class="nav-dropdown">
+            <a href="/state-guide" class="nav-link nav-dropdown-toggle">Rates &amp; Carriers <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="/state-guide">🗺️ 50-State Minimums &amp; Rates</a></li>
+              <li><a href="/city-guide">🏙️ 15 US Metro City Rates</a></li>
+              <li><a href="/carrier-comparison">🏛️ Top US Carriers Compared</a></li>
+              <li><a href="/calculator-vehicle-rate">🚘 Vehicle Model Rate Index</a></li>
+            </ul>
+          </li>
           <li><a href="/blog" class="nav-link">Guides</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
         <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Theme"><span id="theme-icon">🌙</span></button>
-        <button class="btn btn-primary btn-sm open-quote-modal">Compare Quotes</button>
+        <a href="/ains-101" class="btn btn-primary btn-sm" style="white-space: nowrap;">Start AINS 101 &rarr;</a>
         <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
       </div>
     </div>
@@ -278,6 +309,66 @@ function buildAinsHub() {
             <div class="role-card role-claims"><div class="role-title">🛠️ Claims Adjusters</div><p style="font-size:0.84rem; color:var(--color-text-muted); margin:0; line-height:1.5;">Practice FNOL verification, ROR letters, Case Reserves vs. IBNR, ACV/RCV &amp; Subrogation.</p></div>
             <div class="role-card role-prod"><div class="role-title">🤝 Producers &amp; PAs</div><p style="font-size:0.84rem; color:var(--color-text-muted); margin:0; line-height:1.5;">Spot coverage gaps cleanly: HNOA, CG 20 10/20 37, Umbrella corridors, Flood &amp; Sublimits.</p></div>
             <div class="role-card role-dev"><div class="role-title">💻 Software Devs &amp; BAs</div><p style="font-size:0.84rem; color:var(--color-text-muted); margin:0; line-height:1.5;">Learn the exact Policy, Billing (UPR/Audits), and Claims data models powering modern core systems.</p></div>
+          </div>
+        </section>
+
+        <!-- Official Institutes Portal & Live 2026 Pricing Links -->
+        <section class="card" style="margin-bottom: 2rem; padding: 1.5rem; border: 1px solid var(--color-border);">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.75rem; margin-bottom:1rem;">
+            <div>
+              <span class="badge badge-primary" style="margin-bottom:0.35rem;">Official Registration &amp; Pricing Verification</span>
+              <h2 style="font-size: 1.3rem; font-weight: 800; margin: 0 0 0.25rem;">Official Institutes AINS Portal &amp; 2026 Pricing</h2>
+              <p style="font-size: 0.88rem; color: var(--color-text-muted); margin: 0;">Study everything here for free, then click any official portal link below to verify live 2026 package prices, testing windows, and exam registration fees.</p>
+            </div>
+            <a href="https://web.theinstitutes.org/designations/associate-insurance" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Official AINS Hub &nearr;</a>
+          </div>
+          <div class="data-table-wrapper" style="margin: 0 0 0.85rem;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Course / Exam Step</th>
+                  <th>Official 2026 Price &amp; Format</th>
+                  <th>Direct Official Portal Link</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>AINS 101</strong> (Core)</td>
+                  <td>$359 Online Learning Package (Item <code>101OA</code>); exam bought separately</td>
+                  <td><a href="https://web.theinstitutes.org/course/associate-insurance/increasing-your-insurance-iq" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary); font-weight:700;">AINS 101 Official Page &nearr;</a></td>
+                </tr>
+                <tr>
+                  <td><strong>AINS 102</strong> (Personal)</td>
+                  <td>$359 Online Learning Package (Item <code>102OA</code>); exam bought separately</td>
+                  <td><a href="https://web.theinstitutes.org/course/associate-insurance/understanding-personal-insurance" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary); font-weight:700;">AINS 102 Official Page &nearr;</a></td>
+                </tr>
+                <tr>
+                  <td><strong>AINS 103</strong> (Commercial)</td>
+                  <td>$359 Online Learning Package (Item <code>103OA</code>); exam bought separately</td>
+                  <td><a href="https://web.theinstitutes.org/course/associate-insurance/exploring-commercial-insurance" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary); font-weight:700;">AINS 103 Official Page &nearr;</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Ethics 311</strong> (Mandatory)</td>
+                  <td><strong>$0.00 (Free)</strong> — Self-paced online module + built-in exam</td>
+                  <td><a href="https://web.theinstitutes.org/ethical-decision-making-risk-and-insurance" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary); font-weight:700;">Ethics 311 Free Enrollment &nearr;</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Exam Registration &amp; Windows</strong></td>
+                  <td>4 quarterly windows; <strong>$80 off</strong> early registration before window opens</td>
+                  <td>
+                    <a href="https://theinstitutes.freshdesk.com/support/solutions/articles/158000437646-understanding-course-exam-pricing" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary); font-weight:700;">Course &amp; Exam Pricing &nearr;</a> &bull;
+                    <a href="https://theinstitutes.freshdesk.com/support/solutions/articles/158000437670-understanding-exam-testing-windows" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary); font-weight:700;">Testing Windows &nearr;</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.85rem; justify-content:space-between; font-size:0.82rem; color:var(--color-text-muted);">
+            <span>Course materials &amp; exam seats are purchased separately in The Institutes dashboard (<strong>My Courses &amp; Exams &rarr; Buy Exam</strong>).</span>
+            <div style="display:flex; gap:0.85rem; font-weight:700;">
+              <a href="https://web.theinstitutes.org/sites/default/files/2026-02/2026-pricelist-020326.pdf" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);">2026 Official Price List PDF &nearr;</a>
+              <a href="https://web.theinstitutes.org/faq" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);">Institutes FAQs &nearr;</a>
+            </div>
           </div>
         </section>
 
@@ -467,10 +558,16 @@ function buildAinsHub() {
       const navLinks = document.getElementById('nav-links');
       if (mobileBtn && navLinks) {
         mobileBtn.addEventListener('click', () => {
-          navLinks.classList.toggle('open');
-          mobileBtn.textContent = navLinks.classList.contains('open') ? '✕' : '☰';
+          navLinks.classList.toggle('nav-open');
+          mobileBtn.textContent = navLinks.classList.contains('nav-open') ? '✕' : '☰';
         });
       }
+      document.querySelectorAll('.nav-dropdown').forEach(dd => {
+        const tg = dd.querySelector('.nav-dropdown-toggle');
+        if (tg) tg.addEventListener('click', (e) => {
+          if (window.innerWidth <= 768) { e.preventDefault(); dd.classList.toggle('open'); }
+        });
+      });
       const modal = document.getElementById('quote-modal');
       const modalClose = document.getElementById('quote-modal-close');
       document.querySelectorAll('.open-quote-modal').forEach(btn => {
