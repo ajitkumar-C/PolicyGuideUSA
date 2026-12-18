@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Five-Step Risk Management Process and Frequency Severity Technique Matrix">
+  <rect width="960" height="440" rx="16" fill="#F8FAFC"/>
+  <rect x="24" y="20" width="912" height="60" rx="10" fill="#0F172A"/>
+  <text x="480" y="57" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">The 5-Step Risk Management Process &amp; Frequency-Severity Matrix</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="34" y="102" width="168" height="92" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <text x="118" y="132" text-anchor="middle" fill="#0284C7" font-size="14" font-weight="700">Step 1: Identify</text>
+    <text x="118" y="154" text-anchor="middle" fill="#475569" font-size="12">Inspections, Surveys,</text>
+    <text x="118" y="170" text-anchor="middle" fill="#475569" font-size="12">Flowcharts &amp; Analyze</text>
+
+    <rect x="216" y="102" width="168" height="92" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <text x="300" y="132" text-anchor="middle" fill="#0284C7" font-size="14" font-weight="700">Step 2: Examine</text>
+    <text x="300" y="154" text-anchor="middle" fill="#475569" font-size="12">Avoid, Control, Retain,</text>
+    <text x="300" y="170" text-anchor="middle" fill="#475569" font-size="12">Contract or Insure</text>
+
+    <rect x="398" y="102" width="168" height="92" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <text x="482" y="132" text-anchor="middle" fill="#059669" font-size="14" font-weight="700">Step 3: Select</text>
+    <text x="482" y="154" text-anchor="middle" fill="#475569" font-size="12">Financial ROI &amp;</text>
+    <text x="482" y="170" text-anchor="middle" fill="#475569" font-size="12">Frequency/Severity Fit</text>
+
+    <rect x="580" y="102" width="168" height="92" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <text x="664" y="132" text-anchor="middle" fill="#059669" font-size="14" font-weight="700">Step 4: Implement</text>
+    <text x="664" y="154" text-anchor="middle" fill="#475569" font-size="12">Assign Owners, Policy</text>
+    <text x="664" y="170" text-anchor="middle" fill="#475569" font-size="12">Rollout &amp; Budget</text>
+
+    <rect x="762" y="102" width="164" height="92" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+    <text x="844" y="132" text-anchor="middle" fill="#7C3AED" font-size="14" font-weight="700">Step 5: Monitor</text>
+    <text x="844" y="154" text-anchor="middle" fill="#475569" font-size="12">Annual Audits &amp;</text>
+    <text x="844" y="170" text-anchor="middle" fill="#475569" font-size="12">Modify Coverage</text>
+
+    <rect x="34" y="218" width="438" height="94" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="54" y="246" fill="#991B1B" font-size="14.5" font-weight="700">High Frequency + High Severity &rarr; AVOIDANCE</text>
+    <text x="54" y="272" fill="#475569" font-size="12.5">Exit toxic operations or refuse high-hazard lines where</text>
+    <text x="54" y="290" fill="#475569" font-size="12.5">preventive engineering cannot lower loss probability to 0.</text>
+
+    <rect x="488" y="218" width="438" height="94" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+    <text x="508" y="246" fill="#B45309" font-size="14.5" font-weight="700">Low Frequency + High Severity &rarr; INSURANCE TRANSFER</text>
+    <text x="508" y="272" fill="#475569" font-size="12.5">Property fire, catastrophic liability verdicts, cyber ransomware:</text>
+    <text x="508" y="290" fill="#475569" font-size="12.5">insure rather than risking catastrophic balance-sheet ruin.</text>
+
+    <rect x="34" y="326" width="438" height="92" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+    <text x="54" y="354" fill="#065F46" font-size="14.5" font-weight="700">High Frequency + Low Severity &rarr; LOSS CONTROL + RETENTION</text>
+    <text x="54" y="380" fill="#475569" font-size="12.5">Small predictable losses: deploy safety training (prevention)</text>
+    <text x="54" y="398" fill="#475569" font-size="12.5">plus higher deductibles rather than trading dollars with insurers.</text>
+
+    <rect x="488" y="326" width="438" height="92" rx="10" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.5"/>
+    <text x="508" y="354" fill="#0369A1" font-size="14.5" font-weight="700">Contractual Hazards &rarr; NONINSURANCE TRANSFER</text>
+    <text x="508" y="380" fill="#475569" font-size="12.5">Commercial lease hold-harmless &amp; indemnity clauses shift</text>
+    <text x="508" y="398" fill="#475569" font-size="12.5">premises liability toward the party controlling daily operations.</text>
+  </g>
+</svg>

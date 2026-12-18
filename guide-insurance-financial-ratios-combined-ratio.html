@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insurance Financial Ratios: Combined & Operating Math</title>
+  <meta name="description" content="Master P&C insurance accounting: written vs earned premium, IBNR loss reserves, admitted vs nonadmitted assets, Combined Ratio, and Capacity Ratio math.">
+  <link rel="canonical" href="https://policyguideusa.com/guide-insurance-financial-ratios-combined-ratio">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://policyguideusa.com/guide-insurance-financial-ratios-combined-ratio">
+  <meta property="og:title" content="Insurance Financial Ratios: Combined & Operating Math">
+  <meta property="og:description" content="Master P&C insurance accounting: written vs earned premium, IBNR loss reserves, admitted vs nonadmitted assets, Combined Ratio, and Capacity Ratio math.">
+  <meta property="og:image" content="https://policyguideusa.com/assets/images/guide-financial-ratios.svg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Insurance Financial Ratios: Combined & Operating Math">
+  <meta name="twitter:description" content="Master P&C insurance accounting: written vs earned premium, IBNR loss reserves, admitted vs nonadmitted assets, Combined Ratio, and Capacity Ratio math.">
+  <meta name="twitter:image" content="https://policyguideusa.com/assets/images/guide-financial-ratios.svg">
+
+  <!-- Google tag (gtag.js) Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K343SHL2MW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K343SHL2MW');
+  </script>
+
+  <link rel="stylesheet" href="css/main.css?v=20260914d">
+  <style>
+    .nav-dropdown { position: relative; display: inline-flex; align-items: center; }
+    .nav-dropdown-menu { display: none !important; position: absolute; top: calc(100% + 0.35rem); left: 50%; transform: translateX(-50%); background: #0F172A !important; min-width: 265px; padding: 0.5rem 0; border-radius: 12px; box-shadow: 0 20px 48px rgba(0,0,0,0.65); border: 1px solid rgba(255,255,255,0.15) !important; list-style: none !important; margin: 0; z-index: 9999; }
+    .nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu, .nav-dropdown.open .nav-dropdown-menu { display: block !important; }
+    .nav-dropdown-menu li { list-style: none !important; margin: 0; padding: 0; }
+    .nav-dropdown-menu li a { display: block !important; padding: 0.55rem 1.15rem; color: #F1F5F9 !important; font-size: 0.9rem; font-weight: 600; text-decoration: none !important; white-space: nowrap; }
+    .nav-dropdown-menu li a:hover { background: #1E293B !important; color: #38BDF8 !important; }
+    [data-theme="light"] .nav-dropdown-menu { background: #FFFFFF !important; border-color: rgba(226,232,240,0.95) !important; box-shadow: 0 16px 42px rgba(10,25,47,0.2) !important; }
+    [data-theme="light"] .nav-dropdown-menu li a { color: #1E293B !important; }
+    [data-theme="light"] .nav-dropdown-menu li a:hover { background: #F1F5F9 !important; color: #0284C7 !important; }
+    @media (max-width: 768px) {
+      .nav-dropdown { width: 100%; flex-direction: column; align-items: flex-start; }
+      .nav-dropdown-toggle { width: 100%; justify-content: space-between; }
+      .nav-dropdown-menu { position: static !important; transform: none !important; width: 100% !important; background: rgba(255,255,255,0.08) !important; box-shadow: none !important; border: none !important; margin-top: 0.35rem !important; }
+    }
+    .article-content h2 { margin-top: 2.25rem; margin-bottom: 0.85rem; font-size: 1.6rem; color: var(--color-primary); }
+    .article-content h3 { margin-top: 1.5rem; margin-bottom: 0.5rem; font-size: 1.25rem; }
+    .article-content p { line-height: 1.8; margin-bottom: 1.15rem; font-size: 1.03rem; }
+    .article-content ul, .article-content ol { line-height: 1.75; margin-bottom: 1.25rem; padding-left: 1.4rem; }
+    .article-content li { margin-bottom: 0.5rem; }
+    .data-table-wrapper { overflow-x: auto; margin: 1.5rem 0 2rem; border-radius: 8px; border: 1px solid var(--color-border); }
+    .data-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.94rem; }
+    .data-table th { background: rgba(2, 132, 199, 0.1); padding: 0.85rem 1rem; border-bottom: 2px solid var(--color-border); font-weight: 700; color: var(--color-text-main); }
+    .data-table td { padding: 0.85rem 1rem; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+    .toc-box { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.5rem; margin: 2rem 0; }
+    .toc-box ul { list-style: none; padding-left: 0; margin: 0; }
+    .toc-box li { margin-bottom: 0.5rem; }
+    .toc-box a { color: var(--color-primary); text-decoration: none; font-weight: 600; }
+    .toc-box a:hover { text-decoration: underline; }
+    .hero-article-image-box { margin: 1.75rem 0 2.25rem; border-radius: 12px; overflow: hidden; border: 1px solid var(--color-border); box-shadow: var(--shadow-md); background: #F8FAFC; }
+    .hero-article-image-box img { width: 100%; height: auto; display: block; }
+    .hero-article-caption { font-size: 0.85rem; color: var(--color-text-dim); padding: 0.65rem 1rem; background: var(--color-surface); border-top: 1px solid var(--color-border); }
+  </style>
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://policyguideusa.com/guide-insurance-financial-ratios-combined-ratio#article",
+      "headline": "How Insurer Financial Performance Is Measured: Loss Ratio, Combined Ratio & Statutory Surplus",
+      "description": "Master P&C insurance accounting: written vs earned premium, IBNR loss reserves, admitted vs nonadmitted assets, Combined Ratio, and Capacity Ratio math.",
+      "image": "https://policyguideusa.com/assets/images/guide-financial-ratios.svg",
+      "datePublished": "2026-12-18T08:00:00+00:00",
+      "dateModified": "2026-12-18T08:00:00+00:00",
+      "author": {
+        "@type": "Organization",
+        "name": "PolicyGuide US Editorial & P&C Research Desk"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+        }
+      },
+      "mainEntityOfPage": "https://policyguideusa.com/guide-insurance-financial-ratios-combined-ratio"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://policyguideusa.com/guide-insurance-financial-ratios-combined-ratio#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does the Expense Ratio divide by Written Premium while Loss Ratio divides by Earned Premium?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Major underwriting acquisition costs—such as agent commissions, inspection reports, and policy issuance—occur immediately when a policy is written. Incurred claims, by contrast, accrue gradually across the active policy term, matching Earned Premium."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an insurer still earn a profit with a Combined Ratio of 103%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A 103% Combined Ratio indicates a 3% pure underwriting loss, but if the insurer earns a 6% Investment Income Ratio on its premium float and reserves, its Overall Operating Ratio becomes 97% (103% minus 6%), yielding a 3% total operating profit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are office desks and computer hardware classified as nonadmitted assets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "State regulators focus on whether an insurer can rapidly liquidate holdings to pay policyholder claims in an emergency. Used office equipment cannot quickly be sold near book value, so omitting it prevents overstated solvency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a Capacity Ratio above 3:1 signal to insurance regulators?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It indicates aggressive premium volume relative to the insurer’s surplus cushion. Regulators evaluate reserve adequacy, reinsurance protection, and pricing discipline closely to prevent potential insolvency."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://policyguideusa.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides & Research",
+          "item": "https://policyguideusa.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Insurance Financial Ratios: Combined & Operating Math",
+          "item": "https://policyguideusa.com/guide-insurance-financial-ratios-combined-ratio"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo" id="header-logo" aria-label="PolicyGuide US">
+        <div class="logo-crest">
+          <svg class="logo-crest-svg" viewBox="0 0 48 48" width="44" height="44" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="crestGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00C48C"/>
+                <stop offset="50%" stop-color="#00A86B"/>
+                <stop offset="100%" stop-color="#0284C7"/>
+              </linearGradient>
+              <linearGradient id="crestStroke" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#6EE7B7"/>
+                <stop offset="100%" stop-color="#38BDF8"/>
+              </linearGradient>
+            </defs>
+            <path d="M24 3 C35 3 43 7 45 16 C45 30 32 41 24 45 C16 41 3 30 3 16 C5 7 13 3 24 3 Z" fill="url(#crestGrad)" stroke="url(#crestStroke)" stroke-width="2"/>
+            <path d="M24 7 C32 7 38 10 40 17 C40 27 30 36 24 39 C18 36 8 27 8 17 C10 10 16 7 24 7 Z" fill="#0B132B" fill-opacity="0.45"/>
+            <polygon points="24,10 25.5,14.5 30.2,14.5 26.4,17.2 27.9,21.7 24,19 20.1,21.7 21.6,17.2 17.8,14.5 22.5,14.5" fill="#FCD34D"/>
+            <path d="M16 25 L21 30 L32 19" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="logo-text-group">
+          <div class="logo-title-row">
+            <span class="logo-brand-policy">POLICY</span><span class="logo-brand-guide">GUIDE</span>
+            <span class="logo-badge-us">US</span>
+          </div>
+          <div class="logo-tagline">FREE AINS PREP &amp; P&amp;C INTELLIGENCE</div>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="/insurance-terms" class="nav-link nav-dropdown-toggle">AINS Study <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li class="nav-dropdown-header">Certification Tracks</li>
+              <li><a href="/insurance-terms">🎓 Free AINS Study Portal</a></li>
+              <li><a href="/ains-101">📘 AINS 101: Increasing Insurance IQ</a></li>
+              <li><a href="/ains-102">🏡 AINS 102: Personal Insurance</a></li>
+              <li><a href="/ains-103">🏭 AINS 103: Commercial Insurance</a></li>
+              <li><a href="/ains-ethics-311-guide">🧭 Ethics 311: Ethical Decisions</a></li>
+              <li class="nav-dropdown-divider"></li>
+              <li class="nav-dropdown-header">Practice Exams (45 Qs)</li>
+              <li><a href="/ains-101-practice-quiz">📝 AINS 101 Practice Exam (15 Qs)</a></li>
+              <li><a href="/ains-102-practice-quiz">📝 AINS 102 Practice Exam (15 Qs)</a></li>
+              <li><a href="/ains-103-practice-quiz">📝 AINS 103 Practice Exam (15 Qs)</a></li>
+            </ul>
+          </li>
+          <li class="nav-dropdown">
+            <a href="/underwriting-glossary-iso-forms" class="nav-link nav-dropdown-toggle">P&amp;C Reference <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li class="nav-dropdown-header">Underwriting &amp; Data Hubs</li>
+              <li><a href="/underwriting-glossary-iso-forms">📑 ISO Forms &amp; COPE Guide</a></li>
+              <li><a href="/commercial-insurance-class-codes">🏢 CGL Class Codes Directory</a></li>
+              <li><a href="/carrier-solvency-naic-ratings">📊 Carrier Solvency &amp; NAIC Matrix</a></li>
+              <li><a href="/insurance-terms#terms-directory">📖 Complete AINS &amp; P&amp;C Glossary</a></li>
+            </ul>
+          </li>
+          <li class="nav-dropdown">
+            <a href="/calculators" class="nav-link nav-dropdown-toggle">Calculators <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="/calculator-auto">🚗 Auto Insurance Calculator</a></li>
+              <li><a href="/calculator-home">🏡 Home Insurance Calculator</a></li>
+              <li><a href="/calculator-business">💼 Business Insurance (BOP/CGL)</a></li>
+              <li><a href="/calculator-deductible">📈 Deductible Break-Even Simulator</a></li>
+              <li><a href="/calculator-underinsured">⚖️ "Am I Underinsured?" Advisor</a></li>
+              <li><a href="/calculators">Explore All 15 Calculators &rarr;</a></li>
+            </ul>
+          </li>
+          <li class="nav-dropdown">
+            <a href="/state-guide" class="nav-link nav-dropdown-toggle">Rates &amp; Carriers <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="/state-guide">🗺️ 50-State Minimums &amp; Rates</a></li>
+              <li><a href="/city-guide">🏙️ 15 US Metro City Rates</a></li>
+              <li><a href="/carrier-comparison">🏛️ Top US Carriers Compared</a></li>
+              <li><a href="/calculator-vehicle-rate">🚘 Vehicle Model Rate Index</a></li>
+            </ul>
+          </li>
+          <li><a href="/blog" class="nav-link active">Guides</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Theme"><span id="theme-icon">🌙</span></button>
+        <a href="/ains-101" class="btn btn-primary btn-sm" style="white-space: nowrap;">Start AINS 101 &rarr;</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Article Header & Breadcrumbs -->
+  <div class="article-page-header">
+    <div class="container">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo;
+        <a href="/blog">Guides &amp; Research</a> &rsaquo;
+        <span class="text-muted">Coverage Advice</span> &rsaquo;
+        <span style="color: var(--color-text-main); font-weight: 600;">Insurance Financial Ratios: Combined & Operating Math</span>
+      </nav>
+
+      <div style="margin-bottom: 0.75rem;">
+        <span class="badge badge-primary">Actuarial & Finance</span>
+      </div>
+
+      <h1 style="font-size: clamp(1.9rem, 3.4vw, 2.65rem); line-height: 1.25; margin-bottom: 1.25rem;">
+        How Insurer Financial Performance Is Measured: Loss Ratio, Combined Ratio & Statutory Surplus
+      </h1>
+
+      <div class="article-author-card">
+        <div class="author-avatar">📘🛡️</div>
+        <div>
+          <div style="font-weight: 700; color: var(--color-text-main);">
+            By PolicyGuide US P&amp;C Research &amp; Study Editorial Team
+          </div>
+          <div style="color: var(--color-text-dim); font-size: 0.8rem; margin-top: 0.2rem;">
+            Original Educational Synthesis &bull; Updated December 2026 &bull; 9 min read (1,210 words)
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Article Layout -->
+  <div class="container">
+    <div class="article-layout">
+      <article class="article-main-body article-content">
+
+        <!-- Independent Education & Trademark Notice -->
+        <div style="background: rgba(2, 132, 199, 0.06); border: 1px solid rgba(2, 132, 199, 0.25); border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 1.5rem; font-size: 0.88rem; color: var(--color-text-muted); line-height: 1.6;">
+          <strong style="color: var(--color-text-main);">Independent Study Resource &amp; Trademark Notice:</strong> This original guide was authored independently by PolicyGuide USA to explain standard property and casualty principles for students, underwriters, and consumers. PolicyGuide USA is not affiliated with, endorsed by, or sponsored by The Institutes®. <em>AINS®</em> and <em>Associate in Insurance®</em> are trademarks of their respective owner; visit <a href="https://web.theinstitutes.org/" target="_blank" rel="noopener noreferrer" style="color: var(--color-primary); font-weight: 600;">The Institutes Official Portal</a> for official textbooks and exam registration.
+        </div>
+
+        <!-- Key Takeaways Callout -->
+        <div class="key-takeaways-card">
+          <h4>Key Takeaways at a Glance</h4>
+          <ul>
+            <li><strong>Timing Rule (Written vs. Earned):</strong> Carriers log full policy dollars as Written Premium immediately upon issuance, but only recognize Earned Premium monthly as coverage time elapses; the remainder sits on the balance sheet as an Unearned Premium Reserve liability.</li>
+            <li><strong>Incurred Losses Formula:</strong> True claims cost for a period equals Paid Losses plus Ending Loss Reserves minus Beginning Loss Reserves—capturing open claims and Incurred But Not Reported (IBNR) estimates.</li>
+            <li><strong>Combined vs. Operating Ratio:</strong> A Combined Ratio below 100% signals pure underwriting profit; subtracting the Investment Income Ratio yields the Overall Operating Ratio, measuring total enterprise profitability.</li>
+            <li><strong>Solvency &amp; Capacity Ratio:</strong> Policyholders’ Surplus equals Admitted Assets minus Liabilities. Regulators watch Capacity Ratios (Written Premium &divide; Surplus) climbing past 3:1 as a warning flag.</li>
+          </ul>
+        </div>
+
+        <!-- Visual Concept Diagram -->
+        <div class="hero-article-image-box">
+          <img src="assets/images/guide-financial-ratios.svg" alt="Waterfall diagram showing Loss Ratio plus Expense Ratio equals Combined Ratio, minus Investment Ratio equals Operating Ratio" width="960" height="440" loading="eager">
+          <div class="hero-article-caption">
+            <strong>Concept Summary Diagram:</strong> Waterfall diagram showing Loss Ratio plus Expense Ratio equals Combined Ratio, minus Investment Ratio equals Operating Ratio &bull; Original educational visual by PolicyGuide USA.
+          </div>
+        </div>
+
+        <!-- Table of Contents -->
+        <div class="toc-box">
+          <strong style="font-size: 1.1rem; display: block; margin-bottom: 0.75rem;">Table of Contents</strong>
+          <ul>
+            <li><a href="#income-and-premium-timing">1. Written, Earned & Unearned Premium Accounting (Worked Math)</a></li>
+            <li><a href="#reserves-and-balance-sheet">2. Statutory Balance Sheet: Admitted Assets, Reserves & Surplus</a></li>
+            <li><a href="#five-profitability-ratios">3. Complete Worked Example: Calculating All 5 P&C Ratios</a></li>
+            <li><a href="#capacity-and-solvency-benchmarks">4. Capacity Ratio & Why Investment Float Matters</a></li>
+            <li><a href="#faqs">5. Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+
+
+      <section id="income-and-premium-timing">
+        <h2>1. Written, Earned &amp; Unearned Premium Accounting (Worked Math)</h2>
+        <p>Unlike retail stores that record revenue the day goods ship, property and casualty insurers collect premiums up front for protection delivered over the next 6 or 12 months. Statutory insurance accounting separates cash collected from revenue earned so carriers cannot prematurely spend funds needed for future claims or mid-term cancellations.</p>
+        <p>Suppose a commercial property policy with an annual premium of <strong>$1,200</strong> takes effect on <strong>October 1, Year 1</strong>:</p>
+        <ul>
+          <li><strong>Year 1 Written Premium:</strong> <strong>$1,200</strong> (100% of the policy contract put in force during Year 1).</li>
+          <li><strong>Year 1 Earned Premium (Oct–Dec = 3 months):</strong> (3 &divide; 12) &times; $1,200 = <strong>$300</strong> recognized on Year 1's income statement.</li>
+          <li><strong>Year 1 Ending Unearned Premium Reserve:</strong> (9 &divide; 12) &times; $1,200 = <strong>$900</strong> held as a balance-sheet liability in case of cancellation.</li>
+          <li><strong>Year 2 (Assuming no renewal on Oct 1):</strong> Written Premium = <strong>$0</strong>; Earned Premium = <strong>$900</strong> (Jan–Sep coverage delivered); Ending Unearned Premium = <strong>$0</strong>.</li>
+        </ul>
+        <p>Losses obey an analogous timing discipline. Because severe injury lawsuits can take years to settle, <strong>Paid Losses</strong> understate current-year claim exposure. Actuaries calculate <strong>Incurred Losses</strong> as: <em>Paid Losses + (Ending Loss Reserves &minus; Beginning Loss Reserves)</em>, incorporating both case reserves for known claims and <strong>IBNR</strong> (Incurred But Not Reported) reserves.</p>
+      </section>
+
+      <section id="reserves-and-balance-sheet">
+        <h2>2. Statutory Balance Sheet: Admitted Assets, Reserves &amp; Surplus</h2>
+        <p>Regulators require conservative Statutory Accounting Principles (SAP) rather than standard corporate GAAP so balance sheets reflect true liquidation capacity to pay claims during crises.</p>
+        <div class="data-table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Balance Sheet Component</th>
+                <th>Statutory Classification</th>
+                <th>Practical Meaning &amp; Examples</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Admitted Assets</strong></td>
+                <td>Included on solvency sheet</td>
+                <td>Liquid investments readily convertible to cash: investment-grade bonds, equities, cash, and premiums due &lt; 90 days.</td>
+              </tr>
+              <tr>
+                <td><strong>Nonadmitted Assets</strong></td>
+                <td>Excluded from solvency test</td>
+                <td>Illiquid items regulators disallow: office furniture, company vehicles, prepaid supplies, and agent balances &gt; 90 days overdue.</td>
+              </tr>
+              <tr>
+                <td><strong>Loss &amp; LAE Reserves</strong></td>
+                <td>Primary Liability</td>
+                <td>Actuarial estimate of unpaid claims plus Loss Adjustment Expenses (legal defense, adjusters) already incurred.</td>
+              </tr>
+              <tr>
+                <td><strong>Unearned Premium Reserve</strong></td>
+                <td>Primary Liability</td>
+                <td>Pro-rata prepaid premium owed back to policyholders for unexpired policy terms.</td>
+              </tr>
+              <tr>
+                <td><strong>Policyholders’ Surplus</strong></td>
+                <td>Admitted Assets &minus; Liabilities</td>
+                <td>The insurer’s financial cushion absorbing catastrophic storms, inflation shocks, or adverse reserve development.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="five-profitability-ratios">
+        <h2>3. Complete Worked Example: Calculating All 5 P&amp;C Ratios</h2>
+        <p>Consider a mid-sized regional insurer, <em>Crestline Mutual Insurance</em>, reporting the following annual figures:</p>
+        <ul>
+          <li><strong>Earned Premiums:</strong> $4,000,000</li>
+          <li><strong>Written Premiums:</strong> $4,400,000</li>
+          <li><strong>Incurred Losses + Loss Adjustment Expenses (LAE):</strong> $2,760,000</li>
+          <li><strong>Incurred Underwriting Expenses</strong> (commissions, staff, premium taxes): $1,320,000</li>
+          <li><strong>Net Investment Income</strong> (investment return minus investment staff/fees): $360,000</li>
+          <li><strong>Policyholders’ Surplus:</strong> $2,000,000</li>
+        </ul>
+        <p>Watch why each denominator uses either Earned or Written Premium:</p>
+        <ol>
+          <li><strong>Loss Ratio</strong> = (Incurred Losses + LAE) &divide; Earned Premiums = $2,760,000 &divide; $4,000,000 = <strong>69.0%</strong>. <em>(Matches claims incurred during coverage delivered against earned revenue.)</em></li>
+          <li><strong>Expense Ratio</strong> = Incurred Underwriting Expenses &divide; Written Premiums = $1,320,000 &divide; $4,400,000 = <strong>30.0%</strong>. <em>(Matches upfront agent commissions and policy acquisition expenses against policies written.)</em></li>
+          <li><strong>Combined Ratio</strong> = Loss Ratio + Expense Ratio = 69.0% + 30.0% = <strong>99.0%</strong>. <em>(Because 99.0% &lt; 100%, Crestline generated a 1% pure underwriting profit before investments.)</em></li>
+          <li><strong>Investment Income Ratio</strong> = Net Investment Income &divide; Earned Premiums = $360,000 &divide; $4,000,000 = <strong>9.0%</strong>.</li>
+          <li><strong>Overall Operating Ratio</strong> = Combined Ratio &minus; Investment Income Ratio = 99.0% &minus; 9.0% = <strong>90.0%</strong>. <em>(Crestline generated an overall 10% operating gain across underwriting and investment float combined.)</em></li>
+        </ol>
+      </section>
+
+      <section id="capacity-and-solvency-benchmarks">
+        <h2>4. Capacity Ratio &amp; Why Investment Float Matters</h2>
+        <p>Even profitable insurers can overextend themselves if premium growth outpaces surplus. Regulators measure underwriting leverage using the <strong>Capacity Ratio</strong> (also called the Premium-to-Surplus Ratio): <strong>Written Premiums &divide; Policyholders’ Surplus</strong>. For Crestline Mutual above, $4,400,000 &divide; $2,000,000 = <strong>2.2 : 1</strong>.</p>
+        <p>Property and casualty regulators commonly treat a capacity ratio near 2-to-1 as normal and begin closer IRIS financial surveillance when the ratio climbs past <strong>3-to-1</strong>, since a sudden hail season or stock downturn could rapidly erode thin surplus. Meanwhile, policyholders benefit directly from healthy investment income: when bond yields rise, investment float offsets tight underwriting margins, helping moderate personal auto and homeowners rate increases. Dive deeper into carrier financials on <a href="/ains-101-how-insurers-succeed">AINS 101 Assignment 2</a> or check live carrier grades on our <a href="/carrier-solvency-naic-ratings">Carrier Solvency Hub</a>.</p>
+      </section>
+    
+
+        <!-- Interactive Practice Quiz CTA -->
+        <div style="background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 2rem; margin: 2.75rem 0; text-align: center; box-shadow: var(--shadow-sm);">
+          <span class="badge badge-success" style="margin-bottom: 0.5rem;">Free Study Prep</span>
+          <h3 style="margin: 0.5rem 0 0.75rem;">Test Your Understanding With Free Interactive Modules</h3>
+          <p style="max-width: 560px; margin: 0 auto 1.35rem; font-size: 0.95rem; color: var(--color-text-muted);">
+            Apply these concepts across our free AINS study guides, 45 interactive practice exam questions, and live P&amp;C calculators.
+          </p>
+          <div style="display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
+            <a href="/ains-101-practice-quiz" class="btn btn-primary">Take AINS 101 Quiz (15 Qs) &rarr;</a>
+            <a href="/insurance-terms" class="btn btn-outline">Open Full Study Portal &rarr;</a>
+          </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div id="faqs" style="margin-top: 2.75rem; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 2rem;">
+          <h3 style="color: var(--color-primary); margin-bottom: 1.25rem; font-size: 1.45rem;">Frequently Asked Questions</h3>
+
+          <div style="margin-bottom: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--color-border);">
+            <h4 style="font-size: 1.12rem; color: var(--color-primary); margin-bottom: 0.45rem;">Q: Why does the Expense Ratio divide by Written Premium while Loss Ratio divides by Earned Premium?</h4>
+            <p style="margin-bottom: 0; line-height: 1.7; font-size: 0.98rem; color: var(--color-text-main);">Major underwriting acquisition costs—such as agent commissions, inspection reports, and policy issuance—occur immediately when a policy is written. Incurred claims, by contrast, accrue gradually across the active policy term, matching Earned Premium.</p>
+          </div>
+
+          <div style="margin-bottom: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--color-border);">
+            <h4 style="font-size: 1.12rem; color: var(--color-primary); margin-bottom: 0.45rem;">Q: Can an insurer still earn a profit with a Combined Ratio of 103%?</h4>
+            <p style="margin-bottom: 0; line-height: 1.7; font-size: 0.98rem; color: var(--color-text-main);">Yes. A 103% Combined Ratio indicates a 3% pure underwriting loss, but if the insurer earns a 6% Investment Income Ratio on its premium float and reserves, its Overall Operating Ratio becomes 97% (103% minus 6%), yielding a 3% total operating profit.</p>
+          </div>
+
+          <div style="margin-bottom: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--color-border);">
+            <h4 style="font-size: 1.12rem; color: var(--color-primary); margin-bottom: 0.45rem;">Q: Why are office desks and computer hardware classified as nonadmitted assets?</h4>
+            <p style="margin-bottom: 0; line-height: 1.7; font-size: 0.98rem; color: var(--color-text-main);">State regulators focus on whether an insurer can rapidly liquidate holdings to pay policyholder claims in an emergency. Used office equipment cannot quickly be sold near book value, so omitting it prevents overstated solvency.</p>
+          </div>
+
+          <div style="margin-bottom: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--color-border);">
+            <h4 style="font-size: 1.12rem; color: var(--color-primary); margin-bottom: 0.45rem;">Q: What does a Capacity Ratio above 3:1 signal to insurance regulators?</h4>
+            <p style="margin-bottom: 0; line-height: 1.7; font-size: 0.98rem; color: var(--color-text-main);">It indicates aggressive premium volume relative to the insurer’s surplus cushion. Regulators evaluate reserve adequacy, reinsurance protection, and pricing discipline closely to prevent potential insolvency.</p>
+          </div>
+        </div>
+
+        <!-- Related Guides Grid -->
+        <div style="margin-top: 3.25rem; padding-top: 2rem; border-top: 2px solid var(--color-border);">
+          <h3 style="margin-bottom: 1.25rem;">Related P&amp;C Study &amp; Reference Guides</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
+
+            <a href="/ains-101-how-insurers-succeed" style="text-decoration: none; color: inherit; background: var(--color-surface); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--color-border); display: block;">
+              <span class="badge badge-primary" style="font-size: 0.75rem;">AINS Financial Module</span>
+              <h4 style="margin: 0.5rem 0; font-size: 1.05rem;">AINS 101: How Insurers Succeed</h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 0;">Practice ratio scenarios, underwriting float, and insurer income statements.</p>
+            </a>
+
+            <a href="/carrier-solvency-naic-ratings" style="text-decoration: none; color: inherit; background: var(--color-surface); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--color-border); display: block;">
+              <span class="badge badge-primary" style="font-size: 0.75rem;">Carrier Ratings</span>
+              <h4 style="margin: 0.5rem 0; font-size: 1.05rem;">Carrier Solvency & AM Best Guide</h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 0;">Check financial strength tiers and NAIC complaint ratios across top US carriers.</p>
+            </a>
+
+            <a href="/guide-insurer-types-and-state-regulation" style="text-decoration: none; color: inherit; background: var(--color-surface); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--color-border); display: block;">
+              <span class="badge badge-primary" style="font-size: 0.75rem;">Risk Regulation</span>
+              <h4 style="margin: 0.5rem 0; font-size: 1.05rem;">Insurer Types & State Regulation</h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 0;">See how State DOIs and NAIC IRIS ratios police financial stability.</p>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Sidebar Column -->
+      <aside class="article-sidebar">
+        <div class="sidebar-card">
+          <h4>Related Calculators &amp; Quizzes</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 1rem;">Practice policy concepts interactively with zero sign-up required.</p>
+          <a href="/carrier-solvency-naic-ratings" class="btn btn-secondary btn-block" style="margin-bottom: 0.5rem; text-align: center; text-decoration: none;">NAIC & AM Best Matrix</a>
+          <a href="/ains-101-practice-quiz" class="btn btn-secondary btn-block" style="margin-bottom: 0.5rem; text-align: center; text-decoration: none;">AINS 101 Practice Exam</a>
+          <a href="/calculator-compliance-audit" class="btn btn-secondary btn-block" style="margin-bottom: 0.5rem; text-align: center; text-decoration: none;">Policy Compliance Checklist</a>
+        </div>
+
+        <div class="sidebar-card">
+          <h4>Explore Full AINS Curriculum</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 1rem;">Browse 24 free study modules across AINS 101, 102, 103, and Ethics 311.</p>
+          <a href="/ains-101" class="btn btn-primary btn-block" style="text-align: center; text-decoration: none;">Start AINS 101 Track &rarr;</a>
+        </div>
+
+        <div class="sidebar-card" style="font-size: 0.85rem; color: var(--color-text-muted);">
+          <strong style="color: var(--color-text-main); display: block; margin-bottom: 0.5rem;">Editorial Independence</strong>
+          PolicyGuide USA publishes independent property &amp; casualty guides and educational study tools. We are not an insurer, broker, or official certification vendor.
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="disclaimer-box" style="margin-bottom: 1.5rem; font-size: 0.78rem; line-height: 1.55; color: #94A3B8; background: rgba(15, 23, 42, 0.65); padding: 1.15rem; border-radius: var(--radius-sm); border: 1px solid rgba(255, 255, 255, 0.1);">
+        <strong>Advertising, Trademark &amp; Educational Disclosure:</strong> PolicyGuide USA is an independent informational and educational publisher. All AINS study explanations on this website are written originally from general insurance principles; PolicyGuide USA is not affiliated with or endorsed by The Institutes®. Review our full <a href="/disclaimer" style="color: var(--color-primary); font-weight: 700; text-decoration: underline;">Legal Disclaimer</a>.
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 PolicyGuide USA. America's Independent Insurance Authority. All rights reserved.</div>
+        <div>
+          <a href="/about">About Us</a> |
+          <a href="/disclaimer">Disclaimer</a> |
+          <a href="/privacy">Privacy Policy</a> |
+          <a href="/terms">Terms of Use</a> |
+          <a href="/contact">Contact Us</a> |
+          <a href="/editorial-standards">Editorial Standards</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

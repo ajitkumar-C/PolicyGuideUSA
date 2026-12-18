@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="P&amp;C Insurer Combined Ratio and Overall Operating Ratio Formula Flow">
+  <rect width="960" height="440" rx="16" fill="#F8FAFC"/>
+  <rect x="24" y="20" width="912" height="60" rx="10" fill="#0F172A"/>
+  <text x="480" y="57" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">P&amp;C Profitability Waterfall: Loss Ratio + Expense Ratio = Combined Ratio</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="44" y="112" width="260" height="125" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <text x="174" y="144" text-anchor="middle" fill="#0284C7" font-size="16" font-weight="700">Loss Ratio (69%)</text>
+    <text x="174" y="174" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="600">(Incurred Losses + LAE) / Earned Premium</text>
+    <text x="174" y="202" text-anchor="middle" fill="#64748B" font-size="12.5">Includes Paid + Reserve Changes (Case &amp; IBNR)</text>
+
+    <text x="326" y="182" text-anchor="middle" fill="#0F172A" font-size="28" font-weight="800">+</text>
+
+    <rect x="348" y="112" width="260" height="125" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <text x="478" y="144" text-anchor="middle" fill="#0284C7" font-size="16" font-weight="700">Expense Ratio (30%)</text>
+    <text x="478" y="174" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="600">Underwriting Expenses / Written Premium</text>
+    <text x="478" y="202" text-anchor="middle" fill="#64748B" font-size="12.5">Acquisition, General Admin &amp; Premium Taxes</text>
+
+    <text x="630" y="182" text-anchor="middle" fill="#0F172A" font-size="28" font-weight="800">=</text>
+
+    <rect x="654" y="112" width="262" height="125" rx="12" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2.5"/>
+    <text x="785" y="144" text-anchor="middle" fill="#1D4ED8" font-size="17" font-weight="700">Combined Ratio (99%)</text>
+    <text x="785" y="174" text-anchor="middle" fill="#0F172A" font-size="13.5" font-weight="600">Below 100% = Underwriting Profit</text>
+    <text x="785" y="202" text-anchor="middle" fill="#475569" font-size="12.5">Above 100% = Underwriting Loss</text>
+
+    <rect x="44" y="275" width="410" height="130" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <text x="249" y="308" text-anchor="middle" fill="#059669" font-size="16" font-weight="700">Overall Operating Ratio = Combined - Investment Ratio</text>
+    <text x="249" y="338" text-anchor="middle" fill="#0F172A" font-size="14">Example: 99% Combined - 9% Net Investment = 90% Operating Ratio</text>
+    <text x="249" y="366" text-anchor="middle" fill="#64748B" font-size="12.5">Shows total carrier profitability after bond/equity float returns</text>
+
+    <rect x="486" y="275" width="430" height="130" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <text x="701" y="308" text-anchor="middle" fill="#B45309" font-size="16" font-weight="700">Capacity Ratio = Written Premium / Surplus</text>
+    <text x="701" y="338" text-anchor="middle" fill="#0F172A" font-size="14">Example: $4.4M Written / $2.0M Surplus = 2.2 : 1 (Healthy Cushion)</text>
+    <text x="701" y="366" text-anchor="middle" fill="#64748B" font-size="12.5">Above 3.0 : 1 often triggers NAIC IRIS solvency scrutiny</text>
+  </g>
+</svg>

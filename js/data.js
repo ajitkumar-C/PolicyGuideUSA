@@ -569,6 +569,76 @@ const US_CARRIERS_DATA = [
 // 52 Trending, Google-Indexable P&C Insurance Articles & Guides
 const INSURANCE_BLOG_POSTS = [
   {
+  "id": "guide-ideally-insurable-loss-exposures",
+  "guideUrl": "guide-ideally-insurable-loss-exposures.html",
+  "image": "assets/images/guide-insurable-exposures.svg",
+  "title": "What Makes a Risk Insurable? The 6 Criteria of Ideally Insurable Loss Exposures",
+  "category": "Coverage Advice",
+  "readTime": "8 min read",
+  "publishDate": "December 2026",
+  "snippet": "Master pure vs. speculative risk, the Law of Large Numbers, and the 6 criteria underwriters use to separate insurable losses from uninsurable exposures.",
+  "faq": {
+    "q": "Why is speculative risk excluded from standard P&C insurance policies?",
+    "a": "Speculative risks offer a chance of financial gain as well as loss—such as investing in equities, launching a retail store, or pricing cryptocurrency. Because insureds could deliberately take reckless bets if downside losses were reimbursed, insurers limit coverage to pure risks."
+  }
+},
+  {
+  "id": "guide-insurer-types-and-state-regulation",
+  "guideUrl": "guide-insurer-types-and-state-regulation.html",
+  "image": "assets/images/guide-insurer-regulation.svg",
+  "title": "Types of Insurance Companies & How US State Regulation Works (Admitted vs. E&S)",
+  "category": "State Guides",
+  "readTime": "9 min read",
+  "publishDate": "December 2026",
+  "snippet": "Compare stock, mutual, reciprocal, and captive insurers—and learn how State DOI rate-filing laws, NAIC IRIS surveillance, and nonadmitted E&amp;S markets operate.",
+  "faq": {
+    "q": "What is the main risk for a policyholder buying from a nonadmitted E&S insurer?",
+    "a": "Because nonadmitted surplus lines carriers do not contribute to State Insurance Guaranty Funds, policyholders lose Guaranty Fund bailout protection if that insurer becomes insolvent—making AM Best financial strength verification critical."
+  }
+},
+  {
+  "id": "guide-insurance-financial-ratios-combined-ratio",
+  "guideUrl": "guide-insurance-financial-ratios-combined-ratio.html",
+  "image": "assets/images/guide-financial-ratios.svg",
+  "title": "How Insurer Financial Performance Is Measured: Loss Ratio, Combined Ratio & Statutory Surplus",
+  "category": "Coverage Advice",
+  "readTime": "9 min read",
+  "publishDate": "December 2026",
+  "snippet": "Step-by-step worked formulas for Loss Ratio, Expense Ratio, Combined Ratio, Overall Operating Ratio, Capacity Ratio, and Written vs. Earned Premium accounting.",
+  "faq": {
+    "q": "Why does the Expense Ratio divide by Written Premium while Loss Ratio divides by Earned Premium?",
+    "a": "Major underwriting acquisition costs—such as agent commissions, inspection reports, and policy issuance—occur immediately when a policy is written. Incurred claims, by contrast, accrue gradually across the active policy term, matching Earned Premium."
+  }
+},
+  {
+  "id": "guide-liability-negligence-claims-made-vs-occurrence",
+  "guideUrl": "guide-liability-negligence-claims-made-vs-occurrence.html",
+  "image": "assets/images/guide-liability-triggers.svg",
+  "title": "Legal Liability Exposures Explained: 4 Elements of Negligence, Damages & Claims-Made vs. Occurrence",
+  "category": "Coverage Advice",
+  "readTime": "9 min read",
+  "publishDate": "December 2026",
+  "snippet": "Complete P&amp;C guide to the 4 elements of negligence, strict and vicarious liability, defense costs inside vs. outside limits, and claims-made retroactive dates.",
+  "faq": {
+    "q": "Does the insurer still have to defend an insured if a covered lawsuit turns out to be groundless?",
+    "a": "Yes. Under the broad duty to defend, if the claimant’s allegations fall within potential policy coverage and no exclusion clearly bars them, the insurer must pay defense costs even for meritless claims."
+  }
+},
+  {
+  "id": "guide-risk-management-process-5-steps",
+  "guideUrl": "guide-risk-management-process-5-steps.html",
+  "image": "assets/images/guide-risk-management-cycle.svg",
+  "title": "The 5-Step Risk Management Process: Frequency, Severity, Retention & Noninsurance Transfer",
+  "category": "Money Saving",
+  "readTime": "8 min read",
+  "publishDate": "December 2026",
+  "snippet": "Learn the 5-step risk management lifecycle, physical inspections vs. flowcharts, and when to deploy avoidance, loss control, retention, or insurance.",
+  "faq": {
+    "q": "Can avoidance eliminate liability for products a company already sold in the past?",
+    "a": "No. Stopping production of a hazardous product avoids future manufacturing exposures, but claims can still arise from units already circulating in customer hands unless prior-product insurance or tail coverage remains in place."
+  }
+},
+  {
   "id": "guide-ev-electric-vehicle-insurance",
   "guideUrl": "guide-ev-electric-vehicle-insurance.html",
   "image": "assets/images/guide-ev-insurance.jpg",

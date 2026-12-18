@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-label="Six Characteristics of Ideally Insurable Loss Exposures">
+  <rect width="960" height="460" rx="16" fill="#F8FAFC"/>
+  <rect x="24" y="20" width="912" height="64" rx="10" fill="#0F172A"/>
+  <text x="480" y="58" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">What Makes a Risk Insurable? 6 Core Underwriting Criteria</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="36" y="108" width="284" height="150" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <text x="56" y="142" fill="#0284C7" font-size="16" font-weight="700">1. Pure Risk Only</text>
+    <text x="56" y="170" fill="#334155" font-size="13.5">Chance of loss or no loss.</text>
+    <text x="56" y="192" fill="#64748B" font-size="12.5">Excludes speculative business</text>
+    <text x="56" y="210" fill="#64748B" font-size="12.5">profit/loss bets or stock trades.</text>
+
+    <rect x="338" y="108" width="284" height="150" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <text x="358" y="142" fill="#0284C7" font-size="16" font-weight="700">2. Fortuitous &amp; Accidental</text>
+    <text x="358" y="170" fill="#334155" font-size="13.5">Unexpected by the policyholder.</text>
+    <text x="358" y="192" fill="#64748B" font-size="12.5">Prevents moral hazard and</text>
+    <text x="358" y="210" fill="#64748B" font-size="12.5">intentional self-inflicted claims.</text>
+
+    <rect x="640" y="108" width="284" height="150" rx="12" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <text x="660" y="142" fill="#0284C7" font-size="16" font-weight="700">3. Definite &amp; Measurable</text>
+    <text x="660" y="170" fill="#334155" font-size="13.5">Clear time, location &amp; dollar loss.</text>
+    <text x="660" y="192" fill="#64748B" font-size="12.5">Burst pipe = insurable; multi-year</text>
+    <text x="660" y="210" fill="#64748B" font-size="12.5">slow wood rot = excluded.</text>
+
+    <rect x="36" y="280" width="284" height="150" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <text x="56" y="314" fill="#059669" font-size="16" font-weight="700">4. Large Similar Exposure Pool</text>
+    <text x="56" y="342" fill="#334155" font-size="13.5">Law of Large Numbers applies.</text>
+    <text x="56" y="364" fill="#64748B" font-size="12.5">Predictable aggregate claim curve</text>
+    <text x="56" y="382" fill="#64748B" font-size="12.5">across thousands of homes/autos.</text>
+
+    <rect x="338" y="280" width="284" height="150" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <text x="358" y="314" fill="#059669" font-size="16" font-weight="700">5. Independent &amp; Non-Catastrophic</text>
+    <text x="358" y="342" fill="#334155" font-size="13.5">One loss does not trigger all.</text>
+    <text x="358" y="364" fill="#64748B" font-size="12.5">Mitigated via geographic spread</text>
+    <text x="358" y="382" fill="#64748B" font-size="12.5">and catastrophe reinsurance.</text>
+
+    <rect x="640" y="280" width="284" height="150" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <text x="660" y="314" fill="#059669" font-size="16" font-weight="700">6. Economically Feasible</text>
+    <text x="660" y="342" fill="#334155" font-size="13.5">Premium makes financial sense.</text>
+    <text x="660" y="364" fill="#64748B" font-size="12.5">High-probability maintenance and</text>
+    <text x="660" y="382" fill="#64748B" font-size="12.5">tiny losses belong in retention.</text>
+  </g>
+</svg>
