@@ -46,26 +46,59 @@
 
   <!-- WebApplication Schema for Google Rich Snippets -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Boat & Watercraft Insurance Calculator",
-    "url": "https://policyguideusa.com/calculator-boat",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Boat & Watercraft Insurance Calculator",
+      "url": "https://policyguideusa.com/calculator-boat",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Calculate marine and watercraft insurance premiums based on hull length, horsepower, vessel value, and liability limits.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA",
+        "url": "https://policyguideusa.com",
+        "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+      }
     },
-    "description": "Calculate marine and watercraft insurance premiums based on hull length, horsepower, vessel value, and liability limits.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "PolicyGuide USA",
-      "url": "https://policyguideusa.com",
-      "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does my Homeowners HO-3 policy cover my pontoon boat or jet ski?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard HO-3 limits watercraft physical damage to roughly $1,500 and excludes Section II liability once outboard engines pass 25 HP or inboard/jet propulsion—making a standalone Watercraft policy mandatory."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Consequential Damage and Salvage coverage on boats?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Salvage pays emergency Coast Guard/commercial tow recovery after grounding, while Pollution Liability covers statutory EPA fines up to $900k+ for accidental marina fuel spills."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can completing a NASBLA Boater Safety Course lower boat premiums?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes—most marine underwriters grant a 5% to 15% safety credit plus lower P&I deductibles when primary operators hold NASBLA/USCG Auxiliary certification."
+          }
+        }
+      ]
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
@@ -404,6 +437,53 @@
         </div>
       </aside>
     </div>
+  
+    <section id="adsense-guide-block" class="card" style="padding: 1.85rem; margin-top: 2rem; border: 1px solid var(--color-border);">
+      <span class="badge badge-primary" style="margin-bottom: 0.45rem;">Methodology &amp; 2026 Benchmarks</span>
+      <h2 style="font-size: 1.45rem; font-weight: 800; margin: 0 0 0.65rem;">Marine Underwriting Benchmarks: Agreed Value vs. Actual Cash Value Hulls</h2>
+      <p style="font-size: 0.96rem; color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">Unlike cars insured under a Personal Auto Policy, motorized boats above 26 feet or 25–50 horsepower receive only tiny sublimits (~$1,000) under standard Homeowners coverage. Dedicated Yacht and Watercraft policies divide protection into Hull Physical Damage, Protection &amp; Indemnity (P&amp;I) Liability, Fuel/Oil Spill Pollution, and On-Water Towing/Salvage.</p>
+
+      <div style="overflow-x: auto; margin-bottom: 1.35rem; border: 1px solid var(--color-border); border-radius: 8px;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.91rem;">
+          <thead>
+            <tr style="background: rgba(56, 189, 248, 0.1); border-bottom: 2px solid var(--color-border);">
+              <th style="padding: 0.75rem 0.95rem; font-weight: 700;">Vessel Class</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Typical Hull Limit</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Est. Annual Rate</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Key Marine Clause</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Personal Watercraft / Jet Ski</strong></td><td style="padding: 0.75rem 0.95rem;">$10,000 – $22,000</td><td style="padding: 0.75rem 0.95rem;">$260 – $540 / yr</td><td style="padding: 0.75rem 0.95rem;">Strict off-season layup &amp; operator age warranty</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Pontoon / Deck Boat (&le;24 ft)</strong></td><td style="padding: 0.75rem 0.95rem;">$25,000 – $65,000</td><td style="padding: 0.75rem 0.95rem;">$380 – $820 / yr</td><td style="padding: 0.75rem 0.95rem;">Inland lakes navigation limits; trailer endorsement</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Sport Cruiser / Wakeboat</strong></td><td style="padding: 0.75rem 0.95rem;">$75,000 – $200,000</td><td style="padding: 0.75rem 0.95rem;">$850 – $2,100 / yr</td><td style="padding: 0.75rem 0.95rem;">Agreed Value vs. ACV hull settlement + Salvage</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Coastal Offshore Yacht (&gt;30 ft)</strong></td><td style="padding: 0.75rem 0.95rem;">$250,000+</td><td style="padding: 0.75rem 0.95rem;">$2,400 – $6,000+ / yr</td><td style="padding: 0.75rem 0.95rem;">Named Windstorm haul-out plan + Coastal boundary</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: var(--color-bg); border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 1.15rem 1.25rem; margin-bottom: 1.5rem;">
+        <h3 style="font-size: 1.06rem; font-weight: 800; margin: 0 0 0.4rem; color: var(--color-primary);">Worked Example: Why Agreed Value Beats ACV After Total Marine Loss</h3>
+        <p style="font-size: 0.93rem; color: var(--color-text-main); line-height: 1.65; margin: 0;">A 7-year-old $80,000 center-console fishing boat sinks in rough coastal inlets. Under a depreciated <strong>Actual Cash Value (ACV)</strong> policy, the adjuster deducts 40% wear and tear and pays $48,000 minus deductible. Under an <strong>Agreed Value Marine policy</strong>, both sides lock $80,000 upfront—paying the full agreed sum plus wreck removal! Study Marine principles in <a href="/ains-102-personal-umbrella-flood-specialty" style="color:var(--color-primary);font-weight:700;">AINS 102 Specialty Lines</a>.</p>
+      </div>
+
+      
+      <h3 style="font-size: 1.2rem; font-weight: 800; margin: 0 0 0.85rem;">Frequently Asked Questions</h3>
+      <div style="display: grid; gap: 0.85rem; margin-bottom: 1.5rem;">
+        
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Does my Homeowners HO-3 policy cover my pontoon boat or jet ski?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Standard HO-3 limits watercraft physical damage to roughly $1,500 and excludes Section II liability once outboard engines pass 25 HP or inboard/jet propulsion—making a standalone Watercraft policy mandatory.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">What is Consequential Damage and Salvage coverage on boats?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Salvage pays emergency Coast Guard/commercial tow recovery after grounding, while Pollution Liability covers statutory EPA fines up to $900k+ for accidental marina fuel spills.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Can completing a NASBLA Boater Safety Course lower boat premiums?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Yes—most marine underwriters grant a 5% to 15% safety credit plus lower P&amp;I deductibles when primary operators hold NASBLA/USCG Auxiliary certification.</p>
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid var(--color-border); padding-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+        <strong style="font-size: 0.86rem; color: var(--color-text-muted);">Related Guides &amp; AINS Modules:</strong>
+        <a href="/ains-102-personal-umbrella-flood-specialty" class="btn btn-outline btn-sm">AINS 102: Watercraft &amp; Umbrella Coverage &rarr;</a><a href="/ains-103-other-commercial-policies" class="btn btn-outline btn-sm">AINS 103: Ocean &amp; Inland Marine Principles &rarr;</a><a href="/calculator-rv" class="btn btn-outline btn-sm">RV &amp; Motorhome Insurance Calculator &rarr;</a>
+      </div>
+    </section>
   </main>
 
   <!-- Quote Modal -->

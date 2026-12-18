@@ -46,26 +46,59 @@
 
   <!-- WebApplication Schema for Google Rich Snippets -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "RV & Motorhome Insurance Calculator",
-    "url": "https://policyguideusa.com/calculator-rv",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "RV & Motorhome Insurance Calculator",
+      "url": "https://policyguideusa.com/calculator-rv",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Estimate motorhome (Class A/B/C) and travel trailer insurance rates, including full-timer endorsements and campsite liability.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA",
+        "url": "https://policyguideusa.com",
+        "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+      }
     },
-    "description": "Estimate motorhome (Class A/B/C) and travel trailer insurance rates, including full-timer endorsements and campsite liability.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "PolicyGuide USA",
-      "url": "https://policyguideusa.com",
-      "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does my pickup truck auto policy cover a fifth-wheel travel trailer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "While your truck’s Part A Liability extends to a hitched trailer causing road injuries, Part D Collision/Comprehensive does NOT pay to fix the trailer itself unless scheduled on an RV or Trailer policy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Total Loss Replacement cover for new RVs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For rigs model-year 1–5, Total Loss Replacement replaces a totaled motorhome with a brand-new comparable current-year model rather than depreciated Actual Cash Value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do RV insurers ask about annual usage days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recreational campers used &le;150 days/year pay lower seasonal rates than Full-Timer RVs occupied >6 months per year."
+          }
+        }
+      ]
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
@@ -407,6 +440,53 @@
         </div>
       </aside>
     </div>
+  
+    <section id="adsense-guide-block" class="card" style="padding: 1.85rem; margin-top: 2rem; border: 1px solid var(--color-border);">
+      <span class="badge badge-primary" style="margin-bottom: 0.45rem;">Methodology &amp; 2026 Benchmarks</span>
+      <h2 style="font-size: 1.45rem; font-weight: 800; margin: 0 0 0.65rem;">Motorhome vs. Travel Trailer Insurance: Class A, B, C &amp; Full-Timer Coverage</h2>
+      <p style="font-size: 0.96rem; color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">Standard Personal Auto Policies explicitly exclude self-propelled motorhomes ("RVs") and provide zero physical damage to travel trailers without special endorsement. RV insurance blends auto liability on highways with homeowners-style Vacation/Campsite Liability when parked and Total Loss Replacement for newer rigs.</p>
+
+      <div style="overflow-x: auto; margin-bottom: 1.35rem; border: 1px solid var(--color-border); border-radius: 8px;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.91rem;">
+          <thead>
+            <tr style="background: rgba(56, 189, 248, 0.1); border-bottom: 2px solid var(--color-border);">
+              <th style="padding: 0.75rem 0.95rem; font-weight: 700;">RV Class &amp; Rig Type</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Typical Rig Value</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Est. Annual Rate</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Essential RV Endorsements</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Travel Trailer / Fifth Wheel</strong></td><td style="padding: 0.75rem 0.95rem;">$25,000 – $95,000</td><td style="padding: 0.75rem 0.95rem;">$420 – $1,150 / yr</td><td style="padding: 0.75rem 0.95rem;">Personal Effects, Roof Protection &amp; Roadside Towing</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Class B / Camper Van</strong></td><td style="padding: 0.75rem 0.95rem;">$90,000 – $190,000</td><td style="padding: 0.75rem 0.95rem;">$950 – $1,850 / yr</td><td style="padding: 0.75rem 0.95rem;">Total Loss Replacement &amp; Emergency Expense ($1k+)</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Class C Motorhome</strong></td><td style="padding: 0.75rem 0.95rem;">$85,000 – $175,000</td><td style="padding: 0.75rem 0.95rem;">$980 – $1,950 / yr</td><td style="padding: 0.75rem 0.95rem;">100/300/100 Auto + Attached Awning/Satellite Coverage</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Class A Diesel Pusher (Full-Timer)</strong></td><td style="padding: 0.75rem 0.95rem;">$200,000 – $550,000</td><td style="padding: 0.75rem 0.95rem;">$1,900 – $4,200+ / yr</td><td style="padding: 0.75rem 0.95rem;">Full-Timer Personal Liability + Medical Payments ($5k+)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: var(--color-bg); border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 1.15rem 1.25rem; margin-bottom: 1.5rem;">
+        <h3 style="font-size: 1.06rem; font-weight: 800; margin: 0 0 0.4rem; color: var(--color-primary);">Worked Example: Part-Time Vacationer vs. Full-Time RV Living</h3>
+        <p style="font-size: 0.93rem; color: var(--color-text-main); line-height: 1.65; margin: 0;">Retirees selling their house to live 11 months a year inside a $220,000 Class A motorhome lose their Homeowners Coverage E liability shield! Only switching to a <strong>Full-Timer RV Endorsement</strong> restores residential-grade Personal Liability (protecting against campground guest falls), higher $10,000+ Personal Effects limits, and Scheduled Medical Payments.</p>
+      </div>
+
+      
+      <h3 style="font-size: 1.2rem; font-weight: 800; margin: 0 0 0.85rem;">Frequently Asked Questions</h3>
+      <div style="display: grid; gap: 0.85rem; margin-bottom: 1.5rem;">
+        
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Does my pickup truck auto policy cover a fifth-wheel travel trailer?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">While your truck’s Part A Liability extends to a hitched trailer causing road injuries, Part D Collision/Comprehensive does NOT pay to fix the trailer itself unless scheduled on an RV or Trailer policy.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">What does Total Loss Replacement cover for new RVs?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">For rigs model-year 1–5, Total Loss Replacement replaces a totaled motorhome with a brand-new comparable current-year model rather than depreciated Actual Cash Value.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Why do RV insurers ask about annual usage days?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Recreational campers used &le;150 days/year pay lower seasonal rates than Full-Timer RVs occupied &gt;6 months per year.</p>
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid var(--color-border); padding-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+        <strong style="font-size: 0.86rem; color: var(--color-text-muted);">Related Guides &amp; AINS Modules:</strong>
+        <a href="/ains-102-personal-umbrella-flood-specialty" class="btn btn-outline btn-sm">AINS 102: Recreational Vehicles &amp; Umbrella &rarr;</a><a href="/calculator-boat" class="btn btn-outline btn-sm">Boat &amp; Watercraft Calculator &rarr;</a><a href="/calculator-auto" class="btn btn-outline btn-sm">Personal Auto Insurance Calculator &rarr;</a>
+      </div>
+    </section>
   </main>
 
   <!-- Quote Modal -->

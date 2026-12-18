@@ -46,26 +46,59 @@
 
   <!-- WebApplication Schema for Google Rich Snippets -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Insurance Discount Matcher Quiz",
-    "url": "https://policyguideusa.com/calculator-discounts",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Insurance Discount Matcher Quiz",
+      "url": "https://policyguideusa.com/calculator-discounts",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Find applicable multi-policy, telematics, safety feature, and loyalty discounts to reduce annual insurance costs.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA",
+        "url": "https://policyguideusa.com",
+        "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+      }
     },
-    "description": "Find applicable multi-policy, telematics, safety feature, and loyalty discounts to reduce annual insurance costs.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "PolicyGuide USA",
-      "url": "https://policyguideusa.com",
-      "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do insurance discounts add together literally (20% + 15% + 10% = 45%)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Insurers apply discounts multiplicatively against specific base rating components (for instance, applying a telematics factor to Collision/BI only, not fees or towing)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does every usage-based telematics app only give discounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No! Programs like Progressive Snapshot and Allstate Drivewise in several states can raise renewal rates ~10%–20% for frequent hard braking and late-night driving, whereas discount-only apps avoid surcharges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the single highest-impact discount for households under age 25?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Maintaining a Good Student 3.0 GPA transcript alongside a distant-student credit (away at college >100 miles without a car) cuts young-driver premiums dramatically."
+          }
+        }
+      ]
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
@@ -368,6 +401,53 @@
         </div>
       </aside>
     </div>
+  
+    <section id="adsense-guide-block" class="card" style="padding: 1.85rem; margin-top: 2rem; border: 1px solid var(--color-border);">
+      <span class="badge badge-primary" style="margin-bottom: 0.45rem;">Methodology &amp; 2026 Benchmarks</span>
+      <h2 style="font-size: 1.45rem; font-weight: 800; margin: 0 0 0.65rem;">Understanding Insurance Discount Stacking &amp; Surcharge Trade-Offs (2026)</h2>
+      <p style="font-size: 0.96rem; color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">Carriers advertise "up to 40% in discounts," yet underwriters cap maximum cumulative discount stacking—often applying credits multiplicatively rather than adding raw percentages together. Knowing which credits stack cleanly (Multi-Policy Bundling + Claims-Free + Paid-in-Full) versus programs carrying hidden surcharge risks keeps your renewal net rate genuinely lowest.</p>
+
+      <div style="overflow-x: auto; margin-bottom: 1.35rem; border: 1px solid var(--color-border); border-radius: 8px;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.91rem;">
+          <thead>
+            <tr style="background: rgba(56, 189, 248, 0.1); border-bottom: 2px solid var(--color-border);">
+              <th style="padding: 0.75rem 0.95rem; font-weight: 700;">Discount Category</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Typical Net Credit</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Documentation Required</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Hidden Fine Print</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Home / Renters + Auto Multi-Policy</strong></td><td style="padding: 0.75rem 0.95rem;">12% – 25%</td><td style="padding: 0.75rem 0.95rem;">Matching Named Insured on both policies</td><td style="padding: 0.75rem 0.95rem;">Cheapest Renters bundle often cuts Auto more than the HO-4 itself costs!</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Safe Driver Telematics (UBI)</strong></td><td style="padding: 0.75rem 0.95rem;">10% – 30%</td><td style="padding: 0.75rem 0.95rem;">90-day or continuous mobile app/OBD sync</td><td style="padding: 0.75rem 0.95rem;">Check surcharge rules: State Farm discount-only vs. Progressive Snapshot hikes.</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Paid-in-Full + Autopay + Paperless</strong></td><td style="padding: 0.75rem 0.95rem;">6% – 14%</td><td style="padding: 0.75rem 0.95rem;">Annual lump payment + EFT routing</td><td style="padding: 0.75rem 0.95rem;">Eliminates $4–$8/mo installment billing fees across 12 bills.</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Good Student &amp; Driver Training</strong></td><td style="padding: 0.75rem 0.95rem;">8% – 15%</td><td style="padding: 0.75rem 0.95rem;">3.0+ GPA transcript each semester (Age &lt;25)</td><td style="padding: 0.75rem 0.95rem;">Must re-submit report cards annually or credit drops silently at renewal.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: var(--color-bg); border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 1.15rem 1.25rem; margin-bottom: 1.5rem;">
+        <h3 style="font-size: 1.06rem; font-weight: 800; margin: 0 0 0.4rem; color: var(--color-primary);">Worked Example: The $14/Month Renters + Auto Net Arbitrage</h3>
+        <p style="font-size: 0.93rem; color: var(--color-text-main); line-height: 1.65; margin: 0;">A 29-year-old apartment tenant pays $1,800/year ($150/mo) for standalone Auto coverage. Adding a $165/year ($13.75/mo) HO-4 Renters policy triggers a 12% Multi-Policy discount on Auto (saving <strong>$216/year</strong>)—dropping total combined insurance to $1,749/year while gaining $30,000 personal property protection and $100,000 liability!</p>
+      </div>
+
+      
+      <h3 style="font-size: 1.2rem; font-weight: 800; margin: 0 0 0.85rem;">Frequently Asked Questions</h3>
+      <div style="display: grid; gap: 0.85rem; margin-bottom: 1.5rem;">
+        
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Do insurance discounts add together literally (20% + 15% + 10% = 45%)?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">No. Insurers apply discounts multiplicatively against specific base rating components (for instance, applying a telematics factor to Collision/BI only, not fees or towing).</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Does every usage-based telematics app only give discounts?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">No! Programs like Progressive Snapshot and Allstate Drivewise in several states can raise renewal rates ~10%–20% for frequent hard braking and late-night driving, whereas discount-only apps avoid surcharges.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">What is the single highest-impact discount for households under age 25?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Maintaining a Good Student 3.0 GPA transcript alongside a distant-student credit (away at college >100 miles without a car) cuts young-driver premiums dramatically.</p>
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid var(--color-border); padding-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+        <strong style="font-size: 0.86rem; color: var(--color-text-muted);">Related Guides &amp; AINS Modules:</strong>
+        <a href="/guide-renters-insurance-bundling-hack" class="btn btn-outline btn-sm">Renters Insurance Bundling Math Guide &rarr;</a><a href="/guide-telematics-usage-based-insurance" class="btn btn-outline btn-sm">Telematics &amp; UBI Surcharge Audit &rarr;</a><a href="/guide-how-to-lower-car-insurance" class="btn btn-outline btn-sm">How to Lower Car Insurance in 2026 &rarr;</a>
+      </div>
+    </section>
   </main>
 
   <!-- Quote Modal -->

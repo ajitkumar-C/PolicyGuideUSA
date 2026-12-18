@@ -46,26 +46,59 @@
 
   <!-- WebApplication Schema for Google Rich Snippets -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Renters Insurance Cost Estimator",
-    "url": "https://policyguideusa.com/calculator-renters",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Renters Insurance Cost Estimator",
+      "url": "https://policyguideusa.com/calculator-renters",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Estimate tenant insurance costs based on personal property replacement value, liability coverage, and deductibles.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA",
+        "url": "https://policyguideusa.com",
+        "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+      }
     },
-    "description": "Estimate tenant insurance costs based on personal property replacement value, liability coverage, and deductibles.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "PolicyGuide USA",
-      "url": "https://policyguideusa.com",
-      "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does HO-4 Renters insurance cover belongings stolen from my car or on vacation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! Coverage C covers personal property worldwide (usually capped at 10% for property kept permanently at another residence, with full off-premises theft protection for travel/car items)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does my Renters policy cover my roommate’s belongings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually no—standard HO-4 covers only the Named Insured and resident relatives. Unrelated roommates should buy separate HO-4 policies so claims stay cleanly separated."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Renters insurance cover floodwater entering a ground-floor apartment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Rising outdoor surface floodwater requires a contents-only NFIP Federal Flood policy ($100,000 max)."
+          }
+        }
+      ]
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
@@ -409,6 +442,53 @@
         </div>
       </aside>
     </div>
+  
+    <section id="adsense-guide-block" class="card" style="padding: 1.85rem; margin-top: 2rem; border: 1px solid var(--color-border);">
+      <span class="badge badge-primary" style="margin-bottom: 0.45rem;">Methodology &amp; 2026 Benchmarks</span>
+      <h2 style="font-size: 1.45rem; font-weight: 800; margin: 0 0 0.65rem;">Inside the ISO HO-4 Renters Policy: Contents, Loss of Use &amp; Liability</h2>
+      <p style="font-size: 0.96rem; color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">Your landlord’s commercial property policy insures ONLY the physical building structure—never your laptop, furniture, wardrobe, or personal negligence lawsuits if an overflowing bathtub floods three downstairs apartments. The standardized <strong>ISO HO-4 Renters Policy</strong> bundles three critical household protections for roughly $14–$22/month.</p>
+
+      <div style="overflow-x: auto; margin-bottom: 1.35rem; border: 1px solid var(--color-border); border-radius: 8px;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.91rem;">
+          <thead>
+            <tr style="background: rgba(56, 189, 248, 0.1); border-bottom: 2px solid var(--color-border);">
+              <th style="padding: 0.75rem 0.95rem; font-weight: 700;">HO-4 Coverage Section</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Typical Default Limit</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Key Claim &amp; Sublimit Rule</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Coverage C — Personal Property</strong></td><td style="padding: 0.75rem 0.95rem;">$20,000 – $75,000</td><td style="padding: 0.75rem 0.95rem;">Choose Replacement Cost (RCV) vs. ACV depreciation; jewelry theft capped at $1,500 unless scheduled.</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Coverage D — Loss of Use (ALE)</strong></td><td style="padding: 0.75rem 0.95rem;">20% – 30% of Cov C</td><td style="padding: 0.75rem 0.95rem;">Pays hotel stays, short-term apartment leases &amp; extra food after a fire/burst pipe makes unit unlivable.</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Coverage E — Personal Liability</strong></td><td style="padding: 0.75rem 0.95rem;">$100,000 – $300,000</td><td style="padding: 0.75rem 0.95rem;">Worldwide non-auto bodily injury/property damage (kitchen fire, guest fall, dog bite) + defense outside limits.</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Coverage F — Guest Medical</strong></td><td style="padding: 0.75rem 0.95rem;">$1,000 – $5,000</td><td style="padding: 0.75rem 0.95rem;">Goodwill no-fault medical payout to visitors injured inside your rented apartment.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: var(--color-bg); border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 1.15rem 1.25rem; margin-bottom: 1.5rem;">
+        <h3 style="font-size: 1.06rem; font-weight: 800; margin: 0 0 0.4rem; color: var(--color-primary);">Worked Example: ACV vs. Replacement Cost on a $4,000 Electronics Theft</h3>
+        <p style="font-size: 0.93rem; color: var(--color-text-main); line-height: 1.65; margin: 0;">Thieves steal a 3-year-old $2,400 workstation laptop and $1,600 camera gear (with $500 deductible). Under basic <strong>Actual Cash Value (ACV)</strong>, 50% electronics depreciation cuts payout to <code>$2,000 &minus; $500 = $1,500</code>. Adding a <strong>Replacement Cost Contents</strong> rider (~$2/mo extra) pays full current-model replacement up to $3,500 after receipts! Learn full HO-4 mechanics in <a href="/ains-102-homeowners-iso-forms" style="color:var(--color-primary);font-weight:700;">AINS 102 Module 3</a>.</p>
+      </div>
+
+      
+      <h3 style="font-size: 1.2rem; font-weight: 800; margin: 0 0 0.85rem;">Frequently Asked Questions</h3>
+      <div style="display: grid; gap: 0.85rem; margin-bottom: 1.5rem;">
+        
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Does HO-4 Renters insurance cover belongings stolen from my car or on vacation?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Yes! Coverage C covers personal property worldwide (usually capped at 10% for property kept permanently at another residence, with full off-premises theft protection for travel/car items).</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Does my Renters policy cover my roommate’s belongings?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Usually no—standard HO-4 covers only the Named Insured and resident relatives. Unrelated roommates should buy separate HO-4 policies so claims stay cleanly separated.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Does Renters insurance cover floodwater entering a ground-floor apartment?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">No. Rising outdoor surface floodwater requires a contents-only NFIP Federal Flood policy ($100,000 max).</p>
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid var(--color-border); padding-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+        <strong style="font-size: 0.86rem; color: var(--color-text-muted);">Related Guides &amp; AINS Modules:</strong>
+        <a href="/ains-102-homeowners-iso-forms" class="btn btn-outline btn-sm">AINS 102: HO-4 Renters vs. HO-3/HO-6 &rarr;</a><a href="/guide-renters-insurance-bundling-hack" class="btn btn-outline btn-sm">How Renters Bundling Lowers Auto Cost &rarr;</a><a href="/guide-water-backup-vs-flood-insurance" class="btn btn-outline btn-sm">Flood vs. Water Backup Coverage Rules &rarr;</a>
+      </div>
+    </section>
   </main>
 
   <!-- Quote Modal -->

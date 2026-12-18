@@ -77,6 +77,22 @@
             "@type": "Answer",
             "text": "AM Best A++ is the highest Financial Strength Rating (FSR) in the insurance industry, signaling exceptional balance-sheet capitalization, reinsurance protection, and Schedule P loss reserve adequacy during multi-billion-dollar catastrophe events."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "How does an insurer’s Combined Ratio affect renewal rates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Combined Ratio equals the Loss Ratio plus the Expense Ratio. When a carrier posts 102% or higher in auto or homeowners lines—meaning claims and expenses exceed earned premiums—it typically files state rate increases, raises percentage wind deductibles, or tightens roof eligibility rules."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are Non-Admitted Excess & Surplus (E&S) carriers backed by State Guaranty Funds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Standard admitted insurers contribute to State Guaranty Funds that pay claims up to statutory caps if an insurer fails, whereas Non-Admitted E&S carriers do not—making AM Best financial ratings critical before binding E&S coverage."
+          }
         }
       ]
     },
@@ -110,7 +126,7 @@
   <link rel="stylesheet" href="css/main.css?v=20260914d">
   <style>
     .nav-dropdown { position: relative; display: inline-flex; align-items: center; }
-    .nav-dropdown-menu { display: none !important; position: absolute; top: calc(100% + 0.35rem); left: 50%; transform: translateX(-50%); background: #0F172A !important; min-width: 265px; padding: 0.5rem 0; border-radius: 12px; box-shadow: 0 20px 48px rgba(0,0,0,0.65); border: 1px solid rgba(255,255,255,0.15) !important; list-style: none !important; margin: 0; z-index: 9999; }
+    .nav-dropdown-menu { display: none !important; position: absolute; top: calc(100% + 0.35rem); left: 50%; transform: translateX(-50%); background: #0F172A !important; min-width: 255px; padding: 0.5rem 0; border-radius: 12px; box-shadow: 0 20px 48px rgba(0,0,0,0.65); border: 1px solid rgba(255,255,255,0.15) !important; list-style: none !important; margin: 0; z-index: 9999; }
     .nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu, .nav-dropdown.open .nav-dropdown-menu { display: block !important; }
     .nav-dropdown-menu li { list-style: none !important; margin: 0; padding: 0; }
     .nav-dropdown-menu li a { display: block !important; padding: 0.55rem 1.15rem; color: #F1F5F9 !important; font-size: 0.9rem; font-weight: 600; text-decoration: none !important; white-space: nowrap; }
@@ -176,11 +192,6 @@
               <li><a href="/ains-102">🏡 AINS 102: Personal Insurance</a></li>
               <li><a href="/ains-103">🏭 AINS 103: Commercial Insurance</a></li>
               <li><a href="/ains-ethics-311-guide">🧭 Ethics 311: Ethical Decisions</a></li>
-              <li class="nav-dropdown-divider"></li>
-              <li class="nav-dropdown-header">Practice Exams (45 Qs)</li>
-              <li><a href="/ains-101-practice-quiz">📝 AINS 101 Practice Exam (15 Qs)</a></li>
-              <li><a href="/ains-102-practice-quiz">📝 AINS 102 Practice Exam (15 Qs)</a></li>
-              <li><a href="/ains-103-practice-quiz">📝 AINS 103 Practice Exam (15 Qs)</a></li>
             </ul>
           </li>
           <li class="nav-dropdown">
@@ -219,7 +230,7 @@
 
       <div class="header-actions">
         <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Theme">
-          <span id="theme-icon">☀️</span>
+          <span id="theme-icon">🌙</span>
         </button>
         <a href="/ains-101" class="btn btn-primary btn-sm" style="white-space: nowrap;">Start AINS 101 &rarr;</a>
         <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
@@ -405,10 +416,53 @@
         <ul style="padding-left: 1.15rem; margin-bottom: 0; font-size: 0.9rem; line-height: 1.7;">
           <li><a href="/underwriting-glossary-iso-forms" style="color: var(--color-primary);">ISO Policy Forms &amp; COPE Guide &rarr;</a></li>
           <li><a href="/commercial-insurance-class-codes" style="color: var(--color-primary);">CGL Class Codes &amp; Rates &rarr;</a></li>
+          <li><a href="/ains-101-how-insurers-succeed" style="color: var(--color-primary);">AINS 101: Combined Ratio &amp; UPR &rarr;</a></li>
           <li><a href="/state-guide" style="color: var(--color-primary);">50-State Statutory Minimums &rarr;</a></li>
         </ul>
       </div>
     </div>
+
+    <section style="margin-top: 2.5rem;">
+      <h2>Evaluating Insurer Financial Solvency &amp; Claims Reliability in 2026</h2>
+      <p style="line-height: 1.7; color: var(--color-text-muted);">
+        Comparing annual premiums without checking balance-sheet strength exposes families and businesses to claim delays, sudden non-renewals, and mid-term insolvency risks—especially in catastrophe-exposed states such as Florida, California, Texas, and Louisiana. Underwriting desks, commercial lenders, and AINS students evaluate four statutory benchmarks together:
+      </p>
+      <div class="inst-grid">
+        <div class="inst-card">
+          <h3 style="font-size: 1.02rem; margin-top: 0;">1. AM Best &amp; S&amp;P Balance-Sheet Tiers</h3>
+          <p style="font-size: 0.88rem; color: var(--color-text-muted); margin: 0; line-height: 1.6;">
+            <strong>A++ (Superior)</strong> and <strong>A+</strong> ratings confirm deep Policyholder Surplus relative to net written premium (typically keeping capacity ratios comfortably below 3:1) and strong catastrophe reinsurance treaties. Commercial mortgagees routinely require at least an <strong>A- VIII</strong> financial size category.
+          </p>
+        </div>
+        <div class="inst-card">
+          <h3 style="font-size: 1.02rem; margin-top: 0;">2. Direct vs. Captive vs. Independent Expense Ratios</h3>
+          <p style="font-size: 0.88rem; color: var(--color-text-muted); margin: 0; line-height: 1.6;">
+            Direct digital carriers (GEICO, USAA) typically operate with lower ongoing acquisition Expense Ratios (~18%–22%) because they do not pay renewal agency commissions, whereas Independent Broker insurers (Chubb, Travelers, Erie) build higher advisory margins into specialized commercial and bundled policies.
+          </p>
+        </div>
+      </div>
+
+      <h3 style="margin-top: 1.5rem;">Worked Financial Ratio Example: Investment Float vs. Underwriting Profit</h3>
+      <p style="line-height: 1.7; color: var(--color-text-muted);">
+        Suppose Carrier Alpha collects <strong>$500M Earned Premium</strong>, pays <strong>$365M in Incurred Losses + LAE</strong> (73% Loss Ratio), and spends <strong>$145M on commissions and underwriting salaries</strong> (29% Expense Ratio on Written Premium). Its <strong>Combined Ratio is 102%</strong>—a 2% pure underwriting loss. However, because liability lawsuits take years to settle, Carrier Alpha invests held Loss Reserves and Unearned Premium Reserves ("float"), earning a 5.5% Investment Income Ratio and finishing the year with a <strong>96.5% Overall Operating Ratio</strong> (3.5% operating profit). Learn the complete formula breakdown in <a href="/ains-101-how-insurers-succeed" style="color: var(--color-primary); font-weight: 700;">AINS 101 Assignment 2</a>.
+      </p>
+
+      <h3 style="margin-top: 1.75rem;">Frequently Asked Questions</h3>
+      <div style="display: grid; gap: 1rem; margin-top: 0.75rem;">
+        <div class="inst-card">
+          <h4 style="margin: 0 0 0.35rem; color: var(--color-primary);">What is a good NAIC Complaint Index score for an insurance company?</h4>
+          <p style="margin: 0; font-size: 0.9rem; color: var(--color-text-muted);">The NAIC sets 1.00 as the national median proportional to premium share. Scores under 0.75 (such as USAA at 0.42 or Chubb at 0.51) show substantially fewer upheld consumer complaints than industry peers.</p>
+        </div>
+        <div class="inst-card">
+          <h4 style="margin: 0 0 0.35rem; color: var(--color-primary);">How does a Combined Ratio affect my renewal premium?</h4>
+          <p style="margin: 0; font-size: 0.9rem; color: var(--color-text-muted);">When a carrier's state loss ratio pushes its Combined Ratio above 100%, actuarial teams file rate increases, shift from flat $1,000 deductibles to 2% wind/hail deductibles, or transition older roofs onto ACV depreciation schedules.</p>
+        </div>
+        <div class="inst-card">
+          <h4 style="margin: 0 0 0.35rem; color: var(--color-primary);">Why does AM Best matter even more for Non-Admitted Surplus Lines (E&amp;S)?</h4>
+          <p style="margin: 0; font-size: 0.9rem; color: var(--color-text-muted);">Admitted insurers participate in State Guaranty Funds that backstop unpaid claims up to statutory caps. Non-Admitted E&amp;S policies lack State Guaranty protection, making A+ or A++ solvency essential.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Quote Modal -->

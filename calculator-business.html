@@ -46,26 +46,59 @@
 
   <!-- WebApplication Schema for Google Rich Snippets -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Business Insurance Cost Estimator",
-    "url": "https://policyguideusa.com/calculator-business",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Business Insurance Cost Estimator",
+      "url": "https://policyguideusa.com/calculator-business",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Estimate commercial business insurance costs for general liability, BOP, and commercial property based on annual revenue and payroll.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA",
+        "url": "https://policyguideusa.com",
+        "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+      }
     },
-    "description": "Estimate commercial business insurance costs for general liability, BOP, and commercial property based on annual revenue and payroll.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "PolicyGuide USA",
-      "url": "https://policyguideusa.com",
-      "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does a Businessowners Policy (BOP) cover employee injuries or company vans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Both BOPs and CPPs exclude employee work injuries and owned vehicles—requiring separate statutory Workers' Compensation and Business Auto (CA 00 01) policies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do leases demand CG 20 10 AND CG 20 37 together?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CG 20 10 covers Additional Insured liability only during ongoing construction work, whereas CG 20 37 extends Additional Insured protection into completed operations years after handoff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if my actual sales exceed my BOP/CGL estimate at year-end?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Commercial insurers conduct a post-expiration Premium Audit against tax/payroll records (Form 941) and bill or refund the exact pro-rata difference."
+          }
+        }
+      ]
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
@@ -455,6 +488,53 @@
         </div>
       </aside>
     </div>
+  
+    <section id="adsense-guide-block" class="card" style="padding: 1.85rem; margin-top: 2rem; border: 1px solid var(--color-border);">
+      <span class="badge badge-primary" style="margin-bottom: 0.45rem;">Methodology &amp; 2026 Benchmarks</span>
+      <h2 style="font-size: 1.45rem; font-weight: 800; margin: 0 0 0.65rem;">Commercial Underwriting: BOP (BP 00 03) vs. CGL (CG 00 01) &amp; Workers' Comp</h2>
+      <p style="font-size: 0.96rem; color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">Commercial insurance splits across four exposure pillars: Property (CP 00 10), Liability (CG 00 01), Commercial Auto (CA 00 01), and statutory Workers' Compensation. Low-to-moderate hazard small firms (under ~$6M–$10M revenue and 35,000 sq ft) bundle Special Property, 12-month Actual Loss Sustained Business Income, and CGL inside a discounted <strong>Businessowners Policy (BOP)</strong>—while trades, bars, and manufacturers buy modular CPPs.</p>
+
+      <div style="overflow-x: auto; margin-bottom: 1.35rem; border: 1px solid var(--color-border); border-radius: 8px;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.91rem;">
+          <thead>
+            <tr style="background: rgba(56, 189, 248, 0.1); border-bottom: 2px solid var(--color-border);">
+              <th style="padding: 0.75rem 0.95rem; font-weight: 700;">Commercial Policy</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">ISO Form / Trigger</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Exposure Audit Basis</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Must-Check Endorsements</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Businessowners Policy (BOP)</strong></td><td style="padding: 0.75rem 0.95rem;">BP 00 03 (Occurrence)</td><td style="padding: 0.75rem 0.95rem;">Revenue / BPP Limit</td><td style="padding: 0.75rem 0.95rem;">Water Backup, Cyber, Limited E&amp;O, HNOA</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Commercial General Liability</strong></td><td style="padding: 0.75rem 0.95rem;">CG 00 01 ($1M / $2M Agg)</td><td style="padding: 0.75rem 0.95rem;">$1,000 Sales or Payroll</td><td style="padding: 0.75rem 0.95rem;">CG 20 10 + CG 20 37 (Ongoing + Completed AI)</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Professional / Tech E&amp;O &amp; Cyber</strong></td><td style="padding: 0.75rem 0.95rem;">Claims-Made (Retro Date!)</td><td style="padding: 0.75rem 0.95rem;">Annual Revenue + MFA/EDR</td><td style="padding: 0.75rem 0.95rem;">Preserve Prior Acts Retro Date + Extended Tail</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Workers' Compensation</strong></td><td style="padding: 0.75rem 0.95rem;">Statutory Part 1 &amp; EL Part 2</td><td style="padding: 0.75rem 0.95rem;">$100 Payroll &times; NCCI Rate &times; EMR</td><td style="padding: 0.75rem 0.95rem;">CGL Stop-Gap in Monopolistic OH, WA, WY, ND</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: var(--color-bg); border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 1.15rem 1.25rem; margin-bottom: 1.5rem;">
+        <h3 style="font-size: 1.06rem; font-weight: 800; margin: 0 0 0.4rem; color: var(--color-primary);">Worked Example: How Workers' Comp EMR Impacts Contractor Bids</h3>
+        <p style="font-size: 0.93rem; color: var(--color-text-main); line-height: 1.65; margin: 0;">A plumbing contractor carries $800,000 annual payroll at a $4.50/$100 manual rate (Manual Premium = <code>8,000 &times; $4.50 = $36,000</code>). Strong safety drops their 3-year <strong>Experience Mod (EMR) to 0.82</strong> (<code>$36,000 &times; 0.82 = $29,520</code>), saving $6,480/year and clearing commercial GC pre-qualification gates (many projects bar subs above 1.00 EMR). Explore full commercial rules in <a href="/ains-103" style="color:var(--color-primary);font-weight:700;">AINS 103 Commercial Insurance</a>.</p>
+      </div>
+
+      
+      <h3 style="font-size: 1.2rem; font-weight: 800; margin: 0 0 0.85rem;">Frequently Asked Questions</h3>
+      <div style="display: grid; gap: 0.85rem; margin-bottom: 1.5rem;">
+        
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Does a Businessowners Policy (BOP) cover employee injuries or company vans?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">No. Both BOPs and CPPs exclude employee work injuries and owned vehicles—requiring separate statutory Workers' Compensation and Business Auto (CA 00 01) policies.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Why do leases demand CG 20 10 AND CG 20 37 together?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">CG 20 10 covers Additional Insured liability only during ongoing construction work, whereas CG 20 37 extends Additional Insured protection into completed operations years after handoff.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">What happens if my actual sales exceed my BOP/CGL estimate at year-end?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Commercial insurers conduct a post-expiration Premium Audit against tax/payroll records (Form 941) and bill or refund the exact pro-rata difference.</p>
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid var(--color-border); padding-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+        <strong style="font-size: 0.86rem; color: var(--color-text-muted);">Related Guides &amp; AINS Modules:</strong>
+        <a href="/commercial-insurance-class-codes" class="btn btn-outline btn-sm">5-Digit ISO CGL Class Codes Directory &rarr;</a><a href="/guide-business-owners-policy-bop" class="btn btn-outline btn-sm">Business Owners Policy (BOP) Guide &rarr;</a><a href="/ains-103-commercial-property" class="btn btn-outline btn-sm">AINS 103: Coinsurance &amp; Business Income &rarr;</a>
+      </div>
+    </section>
   </main>
 
   <!-- Quote Modal -->

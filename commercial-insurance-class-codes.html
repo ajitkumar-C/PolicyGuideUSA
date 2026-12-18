@@ -77,6 +77,22 @@
             "@type": "Answer",
             "text": "CG 20 10 grants Additional Insured status to a project owner or general contractor for ongoing operations, while CG 20 37 extends Additional Insured protection to completed operations after work finishes."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do commercial general liability premiums depend on an annual Premium Audit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because contractors and retail stores fluctuate in actual payroll and gross sales during a 12-month term, carriers collect a deposit premium at policy inception and audit tax/payroll filings after expiration to bill or refund the exact difference."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does a business qualify for a Businessowners Policy (BOP) instead of a standalone CGL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Small, low-to-moderate hazard retail shops, offices, clinics, and consultants under carrier revenue and square-footage caps (typically $6M–$10M sales and under 35,000 sq ft) qualify for a discounted BOP bundling Special Property, Business Income, and CGL—while heavy trades and bars require a standalone CGL or CPP."
+          }
         }
       ]
     },
@@ -110,7 +126,7 @@
   <link rel="stylesheet" href="css/main.css?v=20260914d">
   <style>
     .nav-dropdown { position: relative; display: inline-flex; align-items: center; }
-    .nav-dropdown-menu { display: none !important; position: absolute; top: calc(100% + 0.35rem); left: 50%; transform: translateX(-50%); background: #0F172A !important; min-width: 265px; padding: 0.5rem 0; border-radius: 12px; box-shadow: 0 20px 48px rgba(0,0,0,0.65); border: 1px solid rgba(255,255,255,0.15) !important; list-style: none !important; margin: 0; z-index: 9999; }
+    .nav-dropdown-menu { display: none !important; position: absolute; top: calc(100% + 0.35rem); left: 50%; transform: translateX(-50%); background: #0F172A !important; min-width: 255px; padding: 0.5rem 0; border-radius: 12px; box-shadow: 0 20px 48px rgba(0,0,0,0.65); border: 1px solid rgba(255,255,255,0.15) !important; list-style: none !important; margin: 0; z-index: 9999; }
     .nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu, .nav-dropdown.open .nav-dropdown-menu { display: block !important; }
     .nav-dropdown-menu li { list-style: none !important; margin: 0; padding: 0; }
     .nav-dropdown-menu li a { display: block !important; padding: 0.55rem 1.15rem; color: #F1F5F9 !important; font-size: 0.9rem; font-weight: 600; text-decoration: none !important; white-space: nowrap; }
@@ -176,11 +192,6 @@
               <li><a href="/ains-102">🏡 AINS 102: Personal Insurance</a></li>
               <li><a href="/ains-103">🏭 AINS 103: Commercial Insurance</a></li>
               <li><a href="/ains-ethics-311-guide">🧭 Ethics 311: Ethical Decisions</a></li>
-              <li class="nav-dropdown-divider"></li>
-              <li class="nav-dropdown-header">Practice Exams (45 Qs)</li>
-              <li><a href="/ains-101-practice-quiz">📝 AINS 101 Practice Exam (15 Qs)</a></li>
-              <li><a href="/ains-102-practice-quiz">📝 AINS 102 Practice Exam (15 Qs)</a></li>
-              <li><a href="/ains-103-practice-quiz">📝 AINS 103 Practice Exam (15 Qs)</a></li>
             </ul>
           </li>
           <li class="nav-dropdown">
@@ -219,7 +230,7 @@
 
       <div class="header-actions">
         <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Theme">
-          <span id="theme-icon">☀️</span>
+          <span id="theme-icon">🌙</span>
         </button>
         <a href="/ains-101" class="btn btn-primary btn-sm" style="white-space: nowrap;">Start AINS 101 &rarr;</a>
         <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
@@ -394,10 +405,48 @@
         <ul style="padding-left: 1.15rem; margin-bottom: 0; font-size: 0.9rem; line-height: 1.7;">
           <li><a href="/guide-commercial-general-liability-insurance" style="color: var(--color-primary);">Commercial General Liability Guide &rarr;</a></li>
           <li><a href="/guide-business-owners-policy-bop" style="color: var(--color-primary);">Business Owners Policy (BOP) Explained &rarr;</a></li>
+          <li><a href="/ains-103-small-business-bop-cpp" style="color: var(--color-primary);">AINS 103: BOP vs. CPP &amp; Audits &rarr;</a></li>
           <li><a href="/guide-small-business-cyber-insurance-ransomware" style="color: var(--color-primary);">Small Business Cyber Insurance &rarr;</a></li>
         </ul>
       </div>
     </div>
+
+    <section style="margin-top: 2rem;">
+      <h2>How ISO CGL Rating Bases, Audits &amp; Additional Insureds Work</h2>
+      <p style="line-height: 1.7; color: var(--color-text-muted);">
+        Commercial underwriters map every business operation to 5-digit ISO General Liability class codes inside form <strong>CG 00 01</strong>. Choosing the correct code—and matching the correct rating exposure base (<code>$1,000 Payroll</code> for contractors, <code>$1,000 Gross Sales</code> for retail/consulting, or <code>Area per 1,000 Sq Ft</code> for apartment lessors)—prevents shock premium audit bills and claim rescissions at loss time.
+      </p>
+      <div class="inst-grid">
+        <div class="inst-card">
+          <h3 style="font-size: 1.02rem; margin-top: 0;">Worked Payroll Audit Example (Electrical Class 92478)</h3>
+          <p style="font-size: 0.88rem; color: var(--color-text-muted); margin: 0; line-height: 1.6;">
+            An electrical contractor estimates $400,000 annual payroll at binding (rate $14 per $1,000 = <strong>$5,600</strong> advance deposit). Two commercial projects lift audited year-end payroll to $650,000 (650 units &times; $14 = <strong>$9,100</strong> final premium), resulting in a <strong>$3,500</strong> year-end Audit Endorsement bill.
+          </p>
+        </div>
+        <div class="inst-card">
+          <h3 style="font-size: 1.02rem; margin-top: 0;">Ongoing vs. Completed Operations Endorsements</h3>
+          <p style="font-size: 0.88rem; color: var(--color-text-muted); margin: 0; line-height: 1.6;">
+            General Contractors routinely reject subcontractor certificates showing only <strong>CG 20 10</strong> (Ongoing Operations), because protection terminates the day tools leave the site. Pairing <strong>CG 20 10 + CG 20 37</strong> preserves Additional Insured protection for post-completion pipe or wiring failures. Study full CGL mechanics in <a href="/ains-103-commercial-liability-cgl" style="color: var(--color-primary);">AINS 103 Assignment 3 &rarr;</a>
+          </p>
+        </div>
+      </div>
+
+      <h3 style="margin-top: 1.75rem;">Frequently Asked Questions</h3>
+      <div style="display: grid; gap: 1rem; margin-top: 0.75rem;">
+        <div class="inst-card">
+          <h4 style="margin: 0 0 0.35rem; color: var(--color-primary);">How do ISO CGL class codes set premiums?</h4>
+          <p style="margin: 0; font-size: 0.9rem; color: var(--color-text-muted);">Each 5-digit ISO code assigns an actuarial loss cost per payroll, gross sales, or square-footage exposure unit alongside BOP eligibility and height/action-over restrictions.</p>
+        </div>
+        <div class="inst-card">
+          <h4 style="margin: 0 0 0.35rem; color: var(--color-primary);">Why is payroll used for contractors while gross sales is used for retail?</h4>
+          <p style="margin: 0; font-size: 0.9rem; color: var(--color-text-muted);">Labor hours directly correlate with on-site job hazards for trades (HVAC, plumbing, electrical), whereas customer foot traffic and sold inventory volume track best with gross sales for retail stores and restaurants.</p>
+        </div>
+        <div class="inst-card">
+          <h4 style="margin: 0 0 0.35rem; color: var(--color-primary);">Does a commercial CGL policy include Workers' Compensation or Hired/Non-Owned Auto?</h4>
+          <p style="margin: 0; font-size: 0.9rem; color: var(--color-text-muted);">No. Base CGL excludes auto accidents and employee workplace injuries—requiring a Business Auto Policy (or HNOA rider) and a separate statutory Workers' Compensation policy.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Quote Modal -->

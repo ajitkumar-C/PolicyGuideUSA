@@ -46,26 +46,59 @@
 
   <!-- WebApplication Schema for Google Rich Snippets -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Travel Insurance Premium Estimator",
-    "url": "https://policyguideusa.com/calculator-travel",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Travel Insurance Premium Estimator",
+      "url": "https://policyguideusa.com/calculator-travel",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Calculate trip cancellation, emergency medical evacuation, and CFAR travel insurance costs for domestic and international trips.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA",
+        "url": "https://policyguideusa.com",
+        "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+      }
     },
-    "description": "Calculate trip cancellation, emergency medical evacuation, and CFAR travel insurance costs for domestic and international trips.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "PolicyGuide USA",
-      "url": "https://policyguideusa.com",
-      "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does US Medicare or my employer health plan cover me overseas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Original Medicare provides zero routine coverage outside the US and territories, and many domestic employer PPO/HMOs treat foreign emergencies as out-of-network without air-evacuation benefits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do credit card travel perks replace standalone travel medical insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Credit cards frequently cap emergency medical evacuation at low limits ($2,500–$10,000) and exclude non-card-funded tour components—far below $100k–$250k international hospital needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is Cancel For Any Reason (CFAR) worth adding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CFAR makes sense if anxiety over geopolitics, work schedule changes, or traveling with elderly non-companion relatives makes standard listed-peril cancellation too rigid (and you book within 14–21 days of deposit)."
+          }
+        }
+      ]
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
@@ -445,6 +478,53 @@
         </div>
       </aside>
     </div>
+  
+    <section id="adsense-guide-block" class="card" style="padding: 1.85rem; margin-top: 2rem; border: 1px solid var(--color-border);">
+      <span class="badge badge-primary" style="margin-bottom: 0.45rem;">Methodology &amp; 2026 Benchmarks</span>
+      <h2 style="font-size: 1.45rem; font-weight: 800; margin: 0 0 0.65rem;">Travel Insurance Pricing Drivers: Trip Cancellation, CFAR &amp; Medical Evacuation</h2>
+      <p style="font-size: 0.96rem; color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">Comprehensive travel insurance typically costs <strong>4% to 8% of your non-refundable insured trip total</strong>, climbing to 10%–12% for travelers over age 65 or adding Cancel For Any Reason (CFAR) flexibility. Domestic weekend hops rarely need full cancellation packages if airlines allow free flight credits, whereas international tours and cruises carry huge uninsurable-at-home emergency medical gaps because standard US Medicare/ACA HMOs exclude foreign care.</p>
+
+      <div style="overflow-x: auto; margin-bottom: 1.35rem; border: 1px solid var(--color-border); border-radius: 8px;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.91rem;">
+          <thead>
+            <tr style="background: rgba(56, 189, 248, 0.1); border-bottom: 2px solid var(--color-border);">
+              <th style="padding: 0.75rem 0.95rem; font-weight: 700;">Protection Component</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Recommended Cap</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Core Underwriting Rule</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Trip Cancellation &amp; Interruption</strong></td><td style="padding: 0.75rem 0.95rem;">100% of prepaid non-refundable costs</td><td style="padding: 0.75rem 0.95rem;">Reimburses illness, family death, carrier strike, or NOAA hurricane airport closures.</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Primary Emergency Medical</strong></td><td style="padding: 0.75rem 0.95rem;">$100,000 – $250,000</td><td style="padding: 0.75rem 0.95rem;">Primary coverage pays foreign hospitals directly without billing domestic health insurance first.</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Medical Evacuation &amp; Repatriation</strong></td><td style="padding: 0.75rem 0.95rem;">$250,000 – $500,000</td><td style="padding: 0.75rem 0.95rem;">Crucial on cruises &amp; remote treks where air-ambulance flights cost $75,000–$180,000+.</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Cancel For Any Reason (CFAR)</strong></td><td style="padding: 0.75rem 0.95rem;">50% – 75% reimbursement</td><td style="padding: 0.75rem 0.95rem;">Must purchase within 14–21 days of initial trip deposit; adds ~40%–50% surcharge.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: var(--color-bg); border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 1.15rem 1.25rem; margin-bottom: 1.5rem;">
+        <h3 style="font-size: 1.06rem; font-weight: 800; margin: 0 0 0.4rem; color: var(--color-primary);">Worked Example: Pre-Existing Condition Waiver Window ($12,000 Cruise)</h3>
+        <p style="font-size: 0.93rem; color: var(--color-text-main); line-height: 1.65; margin: 0;">A 68-year-old couple books a $12,000 Mediterranean cruise ($680 comprehensive policy). Buying the policy within 14 days of their first cruise deposit unlocks a <strong>Pre-Existing Medical Condition Waiver</strong> (so flare-ups of treated hypertension remain covered). Waiting until 3 weeks before departure triggers a 60–180 day medical lookback exclusion.</p>
+      </div>
+
+      
+      <h3 style="font-size: 1.2rem; font-weight: 800; margin: 0 0 0.85rem;">Frequently Asked Questions</h3>
+      <div style="display: grid; gap: 0.85rem; margin-bottom: 1.5rem;">
+        
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Does US Medicare or my employer health plan cover me overseas?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Original Medicare provides zero routine coverage outside the US and territories, and many domestic employer PPO/HMOs treat foreign emergencies as out-of-network without air-evacuation benefits.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Do credit card travel perks replace standalone travel medical insurance?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Credit cards frequently cap emergency medical evacuation at low limits ($2,500–$10,000) and exclude non-card-funded tour components—far below $100k–$250k international hospital needs.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">When is Cancel For Any Reason (CFAR) worth adding?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">CFAR makes sense if anxiety over geopolitics, work schedule changes, or traveling with elderly non-companion relatives makes standard listed-peril cancellation too rigid (and you book within 14–21 days of deposit).</p>
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid var(--color-border); padding-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+        <strong style="font-size: 0.86rem; color: var(--color-text-muted);">Related Guides &amp; AINS Modules:</strong>
+        <a href="/ains-102-personal-risk-and-auto-liability" class="btn btn-outline btn-sm">AINS 102: Territorial &amp; Mexico Driving Rules &rarr;</a><a href="/calculator-health" class="btn btn-outline btn-sm">Health &amp; ACA Coverage Calculator &rarr;</a><a href="/calculator-rv" class="btn btn-outline btn-sm">RV &amp; Motorhome Vacation Calculator &rarr;</a>
+      </div>
+    </section>
   </main>
 
   <!-- Quote Modal -->

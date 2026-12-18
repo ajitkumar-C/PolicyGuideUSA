@@ -452,36 +452,63 @@ ${schemaJson}
             <span class="logo-brand-policy">POLICY</span><span class="logo-brand-guide">GUIDE</span>
             <span class="logo-badge-us">US</span>
           </div>
-          <div class="logo-tagline">AMERICA'S INDEPENDENT INSURANCE AUTHORITY</div>
+          <div class="logo-tagline">FREE AINS PREP &amp; P&amp;C INTELLIGENCE</div>
         </div>
       </a>
 
       <nav>
         <ul class="nav-links" id="nav-links">
           <li><a href="/" class="nav-link">Home</a></li>
-          <li><a href="/state-guide" class="nav-link ${activeNav === 'state' ? 'active' : ''}">50-State Guides</a></li>
-          <li><a href="/city-guide" class="nav-link ${activeNav === 'city' ? 'active' : ''}">Metro Guides</a></li>
-          <li><a href="/carrier-comparison" class="nav-link ${activeNav === 'carrier' ? 'active' : ''}">Carrier Matchups</a></li>
           <li class="nav-dropdown">
-            <a href="/calculators" class="nav-link nav-dropdown-toggle ${activeNav === 'calc' ? 'active' : ''}">Tools <span class="nav-dropdown-arrow">▼</span></a>
+            <a href="/insurance-terms" class="nav-link nav-dropdown-toggle">AINS Study <span class="nav-dropdown-arrow">▼</span></a>
             <ul class="nav-dropdown-menu">
-              <li><a href="/calculator-auto">Auto Insurance Calculator</a></li>
-              <li><a href="/calculator-home">Home Insurance Calculator</a></li>
-              <li><a href="/calculator-life">Life Insurance Calculator</a></li>
-              <li><a href="/calculator-vehicle-rate">Vehicle Rate Estimator</a></li>
-              <li><a href="/calculator-deductible">Deductible Simulator</a></li>
-              <li><a href="/calculators">View All 15 Calculators</a></li>
+              <li class="nav-dropdown-header">Certification Tracks</li>
+              <li><a href="/insurance-terms">🎓 Free AINS Study Portal</a></li>
+              <li><a href="/ains-101">📘 AINS 101: Increasing Insurance IQ</a></li>
+              <li><a href="/ains-102">🏡 AINS 102: Personal Insurance</a></li>
+              <li><a href="/ains-103">🏭 AINS 103: Commercial Insurance</a></li>
+              <li><a href="/ains-ethics-311-guide">🧭 Ethics 311: Ethical Decisions</a></li>
             </ul>
           </li>
-          <li><a href="/blog" class="nav-link">Articles</a></li>
+          <li class="nav-dropdown">
+            <a href="/underwriting-glossary-iso-forms" class="nav-link nav-dropdown-toggle">P&amp;C Reference <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li class="nav-dropdown-header">Underwriting &amp; Data Hubs</li>
+              <li><a href="/underwriting-glossary-iso-forms">📑 ISO Forms &amp; COPE Guide</a></li>
+              <li><a href="/commercial-insurance-class-codes">🏢 CGL Class Codes Directory</a></li>
+              <li><a href="/carrier-solvency-naic-ratings">📊 Carrier Solvency &amp; NAIC Matrix</a></li>
+              <li><a href="/insurance-terms#terms-directory">📖 Complete AINS &amp; P&amp;C Glossary</a></li>
+            </ul>
+          </li>
+          <li class="nav-dropdown">
+            <a href="/calculators" class="nav-link nav-dropdown-toggle ${activeNav === 'calc' ? 'active' : ''}">Calculators <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="/calculator-auto">🚗 Auto Insurance Calculator</a></li>
+              <li><a href="/calculator-home">🏡 Home Insurance Calculator</a></li>
+              <li><a href="/calculator-business">💼 Business Insurance (BOP/CGL)</a></li>
+              <li><a href="/calculator-deductible">📈 Deductible Break-Even Simulator</a></li>
+              <li><a href="/calculator-underinsured">⚖️ "Am I Underinsured?" Advisor</a></li>
+              <li><a href="/calculators">Explore All 15 Calculators &rarr;</a></li>
+            </ul>
+          </li>
+          <li class="nav-dropdown">
+            <a href="/state-guide" class="nav-link nav-dropdown-toggle active">Rates &amp; Carriers <span class="nav-dropdown-arrow">▼</span></a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="/state-guide">🗺️ 50-State Minimums &amp; Rates</a></li>
+              <li><a href="/city-guide">🏙️ 15 US Metro City Rates</a></li>
+              <li><a href="/carrier-comparison">🏛️ Top US Carriers Compared</a></li>
+              <li><a href="/calculator-vehicle-rate">🚘 Vehicle Model Rate Index</a></li>
+            </ul>
+          </li>
+          <li><a href="/blog" class="nav-link">Guides</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
         <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Theme">
-          <span id="theme-icon">☀️</span>
+          <span id="theme-icon">🌙</span>
         </button>
-        <button class="btn btn-primary btn-sm open-quote-modal">Compare Rates</button>
+        <a href="/ains-101" class="btn btn-primary btn-sm" style="white-space: nowrap;">Start AINS 101 &rarr;</a>
         <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
       </div>
     </div>
@@ -1046,13 +1073,30 @@ for (const city of US_CITY_DATA) {
         </div>
 
         <h2>Frequently Asked Questions in ${city.name}</h2>
-        <div style="display: flex; flex-direction: column; gap: 1rem; margin: 1rem 0 2.5rem;">
+        <div style="display: flex; flex-direction: column; gap: 1rem; margin: 1rem 0 2rem;">
           ${city.faqs.map(f => `
           <div style="background: var(--color-surface); padding: 1.15rem 1.35rem; border-radius: 8px; border: 1px solid var(--color-border);">
             <h3 style="margin: 0 0 0.45rem 0; font-size: 1.08rem; color: var(--color-text-main);">${f.q}</h3>
             <p style="margin: 0; font-size: 0.94rem; color: var(--color-text-muted); line-height: 1.6;">${f.a}</p>
           </div>`).join('')}
         </div>
+
+        <h2>4. Underwriting Mechanics: Why ${city.name} ZIP Codes Price Differently Than Rural ${city.state}</h2>
+        <p>Insurance actuaries never price an entire state at one flat rate. Across <strong>${city.name}</strong> garaging territories, traffic density, multi-car intersection litigation, catalytic converter and vehicle theft, and uninsured driver share (<strong>${city.uninsuredMotoristPct}</strong> locally) drive significantly higher loss costs than rural ${city.state} counties. On the homeowners side, local <strong>ISO Public Protection Class (PPC 1–10)</strong> fire hydrant access keeps base fire rates competitive inside city limits, yet concentrated storm/peril hazards (${city.topRisk}) push carriers toward higher wind/hail deductibles or stricter roof-age schedules.</p>
+
+        <div style="background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 8px; padding: 1.25rem 1.4rem; margin: 1.25rem 0;">
+          <h3 style="margin: 0 0 0.5rem; font-size: 1.06rem; color: var(--color-primary);">Worked ${city.name} Coverage Protection Scenario</h3>
+          <p style="margin: 0; font-size: 0.94rem; color: var(--color-text-muted); line-height: 1.6;">
+            Relying solely on ${city.state}'s minimum liability limits (<strong>${city.statutoryMinimums.bodilyInjuryPerson}/${city.statutoryMinimums.bodilyInjuryAccident}/${city.statutoryMinimums.propertyDamage}</strong>) in dense ${city.name} traffic creates severe balance-sheet risk: a single collision totaling a modern SUV ($48,000+) immediately exhausts low statutory Property Damage caps, exposing personal wages to court collection. Upgrading to <strong>100/300/100 liability</strong> alongside matching <strong>Uninsured/Underinsured Motorist (UM/UIM)</strong> protection closes that ${city.uninsuredMotoristPct} uninsured exposure while adding only modest monthly cost—especially when bundled with <a href="/calculator-home" style="color: var(--color-primary); font-weight: 700;">Homeowners</a> or <a href="/calculator-renters" style="color: var(--color-primary); font-weight: 700;">Renters insurance</a>.
+          </p>
+        </div>
+
+        <h2>5. Actionable Rate-Savings Playbook for ${city.name} Residents</h2>
+        <ul style="line-height: 1.75; margin-bottom: 2rem;">
+          <li><strong>Compare Metro Spread Carefully:</strong> The spread between the lowest baseline option (${city.recommendedCarriers[0].name} around ${city.recommendedCarriers[0].rateIndex}) and high-tier quotes inside ${city.name} often exceeds $600/year for identical limits.</li>
+          <li><strong>Test Telematics &amp; Low-Mileage Rating:</strong> Urban ${city.name} commuters driving fewer than 7,500 miles/year or avoiding midnight–4 AM hours can cut auto rates 12%–30% using Usage-Based Insurance (see <a href="/ains-102-personal-underwriting-claims" style="color: var(--color-primary);">how UBI telematics works</a>).</li>
+          <li><strong>Run a Deductible Break-Even Check:</strong> Shifting Collision/Homeowners deductibles from $500 to $1,000 typically pays for itself in 18–30 claim-free months—verify your exact threshold with our <a href="/calculator-deductible" style="color: var(--color-primary);">Deductible Simulator</a>.</li>
+        </ul>
 
         <div style="border-top: 1px solid var(--color-border); padding-top: 1.75rem;">
           <h3 style="margin-bottom: 0.85rem; font-size: 1.2rem;">Explore Other Metro &amp; State Insurance Guides</h3>
@@ -1117,6 +1161,10 @@ for (const v of TOP_VEHICLES_DATA) {
     {
       q: `Why does a ${v.name} cost this much to insure?`,
       a: `Key underwriting drivers for the ${v.name} (${v.category}) include its ${v.iihsPick} safety rating, theft profile (${v.theftRisk}), and parts/sensor complexity (${v.repairFactor}).`
+    },
+    {
+      q: `Does a ${v.name} need GAP insurance or higher deductibles?`,
+      a: `If you finance or lease a new ${v.name} with less than 20% down, Loan/Lease Payoff (GAP) bridges negative equity because standard Collision/Comprehensive pays only depreciated Actual Cash Value (ACV). Clean-record drivers keeping $1,000 emergency savings can lower premiums 10%–16% by raising deductibles from $500 to $1,000.`
     }
   ];
 
@@ -1243,8 +1291,19 @@ for (const v of TOP_VEHICLES_DATA) {
           </table>
         </div>
 
-        <h2>3. Underwriting &amp; Repair Cost Breakdown</h2>
-        <p><strong>Body &amp; Sensor Repair Profile:</strong> ${v.repairFactor}. Modern Advanced Driver Assistance Systems (ADAS) like front radar, lane-keeping cameras, and ultrasonic parking sensors raise minor bumper repair bills significantly. Read our <a href="/guide-adas-sensors-car-insurance-repair-costs" style="color: var(--color-primary); font-weight: 700;">ADAS Sensor Repair Cost Guide</a>${v.category.includes('Electric') ? ' and <a href="/guide-ev-electric-vehicle-insurance" style="color: var(--color-primary); font-weight: 700;">Electric Vehicle Insurance Guide</a>' : ''}.</p>
+        <h2>3. Underwriting, ADAS Calibration &amp; Repair Cost Breakdown</h2>
+        <p><strong>Body &amp; Sensor Repair Profile:</strong> ${v.repairFactor}. On modern <strong>${v.name}</strong> trims, insurer rating algorithms assign an <strong>ISO Vehicle Symbol</strong> tied directly to MSRP, aluminum or unibody structural repair hours, and Advanced Driver Assistance Systems (ADAS) such as bumper radar, automatic emergency braking cameras, and blind-spot lidar. Even minor 10 mph parking-lot impacts routinely add $1,200–$2,800 in sensor recalibration charges compared to older analog vehicles. Read our <a href="/guide-adas-sensors-car-insurance-repair-costs" style="color: var(--color-primary); font-weight: 700;">ADAS Sensor Repair Cost Guide</a>${v.category.includes('Electric') ? ' and <a href="/guide-ev-electric-vehicle-insurance" style="color: var(--color-primary); font-weight: 700;">Electric Vehicle Insurance Guide</a>' : ''}.</p>
+
+        <h2>4. Worked Ownership Cost &amp; Coverage Strategy for ${v.name} Drivers</h2>
+        <p>Look closely at the age curve above: a 20-year-old insuring a ${v.name} pays roughly <strong>$${v.age20Annual.toLocaleString()}/year</strong> versus <strong>$${v.age35Annual.toLocaleString()}/year</strong> at age 35—a <strong>$${(v.age20Annual - v.age35Annual).toLocaleString()}/year</strong> difference purely driven by driver-class experience loss curves and young-driver accident frequency. Meanwhile, carrier competition creates wide spreads even for identical clean-record owners: switching from higher-cost quotes to ${v.topCarriers[0].name} (${v.topCarriers[0].rate}) alongside a 15% Home/Renters bundle and a $1,000 deductible often trims $450–$900 annually.</p>
+        <div style="background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 8px; padding: 1.25rem 1.4rem; margin: 1.25rem 0 2rem;">
+          <h3 style="margin: 0 0 0.45rem; font-size: 1.05rem; color: var(--color-primary);">Checklist Before Binding Your ${v.name} Policy</h3>
+          <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.94rem; color: var(--color-text-muted); line-height: 1.65;">
+            <li><strong>Collision vs. Comprehensive (OTC):</strong> Never drop OTC/Comprehensive lightly—Comprehensive covers hail, flood, theft (${v.theftRisk}), and live animal strikes at a fraction of Collision cost.</li>
+            <li><strong>Protect Depreciation Early:</strong> Compare Loan/Lease GAP against dealer markups (usually $5–$10/mo directly on your <a href="/ains-102-personal-auto-coverages-and-rating" style="color: var(--color-primary);">Personal Auto Policy Part D</a>).</li>
+            <li><strong>Verify Liability Above Minimums:</strong> Pair Physical Damage with at least <strong>100/300/100 BI/PD limits</strong> and matching UM/UIM coverage—test your exact deductible trade-off in our <a href="/calculator-deductible" style="color: var(--color-primary);">Deductible Simulator</a>.</li>
+          </ul>
+        </div>
 
         <h2>Frequently Asked Questions</h2>
         <div style="display: flex; flex-direction: column; gap: 1rem; margin: 1rem 0 2.5rem;">

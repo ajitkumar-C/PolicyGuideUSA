@@ -46,26 +46,59 @@
 
   <!-- WebApplication Schema for Google Rich Snippets -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Health Insurance Premium Estimator",
-    "url": "https://policyguideusa.com/calculator-health",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Health Insurance Premium Estimator",
+      "url": "https://policyguideusa.com/calculator-health",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Estimate ACA benchmark health premiums, deductible trade-offs, and out-of-pocket costs across Bronze, Silver, and Gold tiers.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA",
+        "url": "https://policyguideusa.com",
+        "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+      }
     },
-    "description": "Estimate ACA benchmark health premiums, deductible trade-offs, and out-of-pocket costs across Bronze, Silver, and Gold tiers.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "PolicyGuide USA",
-      "url": "https://policyguideusa.com",
-      "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why should households below 250% FPL almost always check Silver ACA plans first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Extra Cost-Sharing Reductions (CSRs) legally attach ONLY to Silver plans—raising real actuarial value from 70% up to 73%, 87%, or 94% with sharply lower deductibles and copays at no extra premium."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the maximum an ACA Marketplace plan can charge in-network in one year?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every ACA-compliant plan caps total annual in-network deductibles, copays, and coinsurance at the federal Out-of-Pocket Maximum ($9,200 single / $18,400 family baseline limits, excluding out-of-network balance billing)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are preventive annual physicals and screenings subject to my HDHP deductible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Federal ACA rules require all non-grandfathered health plans—including Bronze HDHPs—to cover in-network preventive physicals, vaccines, and screenings at $0 copay before meeting any deductible."
+          }
+        }
+      ]
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
@@ -432,6 +465,53 @@
         </div>
       </aside>
     </div>
+  
+    <section id="adsense-guide-block" class="card" style="padding: 1.85rem; margin-top: 2rem; border: 1px solid var(--color-border);">
+      <span class="badge badge-primary" style="margin-bottom: 0.45rem;">Methodology &amp; 2026 Benchmarks</span>
+      <h2 style="font-size: 1.45rem; font-weight: 800; margin: 0 0 0.65rem;">Comparing ACA Metal Tiers, Premium Tax Credits (APTCS) &amp; HSA HDHPs</h2>
+      <p style="font-size: 0.96rem; color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">Selecting an Affordable Care Act (ACA) Marketplace or employer health plan requires balancing monthly net premiums (after federal Advance Premium Tax Credits capped to a percentage of Modified Adjusted Gross Income) against annual Out-of-Pocket Maximums and Cost-Sharing Reductions (CSRs) available exclusively on <strong>Silver plans</strong> for households under 250% FPL.</p>
+
+      <div style="overflow-x: auto; margin-bottom: 1.35rem; border: 1px solid var(--color-border); border-radius: 8px;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.91rem;">
+          <thead>
+            <tr style="background: rgba(56, 189, 248, 0.1); border-bottom: 2px solid var(--color-border);">
+              <th style="padding: 0.75rem 0.95rem; font-weight: 700;">ACA Metal Tier</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Actuarial Cost Share</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Best Household Fit</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Silver CSR / HSA Eligibility</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Bronze (~60% Plan / 40% Member)</strong></td><td style="padding: 0.75rem 0.95rem;">Low monthly, $7,000–$9,200 OOP max</td><td style="padding: 0.75rem 0.95rem;">Healthy individuals &amp; HSA savers</td><td style="padding: 0.75rem 0.95rem;">Many Bronze plans qualify as HSA-eligible HDHPs</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Silver (~70% Base; 73%–94% CSR)</strong></td><td style="padding: 0.75rem 0.95rem;">Balanced premium &amp; copays</td><td style="padding: 0.75rem 0.95rem;">Households &le;250% FPL qualifying for CSR</td><td style="padding: 0.75rem 0.95rem;">CSR cuts deductibles below $1,000 automatically!</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Gold (~80% Plan / 20% Member)</strong></td><td style="padding: 0.75rem 0.95rem;">Higher monthly, ~$1,000–$2,000 ded</td><td style="padding: 0.75rem 0.95rem;">Chronic prescriptions or planned surgery</td><td style="padding: 0.75rem 0.95rem;">Lower per-visit specialist/ER predictability</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Platinum (~90% Plan / 10% Member)</strong></td><td style="padding: 0.75rem 0.95rem;">Highest monthly, lowest OOP shock</td><td style="padding: 0.75rem 0.95rem;">High recurring specialty oncology/biologics</td><td style="padding: 0.75rem 0.95rem;">Often cheaper total annual cost for heavy utilizers</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: var(--color-bg); border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 1.15rem 1.25rem; margin-bottom: 1.5rem;">
+        <h3 style="font-size: 1.06rem; font-weight: 800; margin: 0 0 0.4rem; color: var(--color-primary);">Worked Example: Checking True Annual Total Cost (Premium + OOP Max)</h3>
+        <p style="font-size: 0.93rem; color: var(--color-text-main); line-height: 1.65; margin: 0;">Suppose a 38-year-old compares a Bronze HDHP ($260/mo after subsidy; $7,500 OOP max) against a Gold PPO ($450/mo after subsidy; $4,000 OOP max). Annual fixed cost is $3,120 vs. $5,400 ($2,280 saved upfront on Bronze). In a low-claim year, Bronze wins by $2,280+ tax savings via an <strong>HSA (triple tax advantage)</strong>; in an $18,000 hospital surgery year, total exposure is $10,620 vs. $9,400—making Gold only $1,220 ahead in worst-case utilization. Read more in our <a href="/guide-hdhp-vs-ppo-health-insurance-hsa" style="color:var(--color-primary);font-weight:700;">HDHP vs. PPO &amp; HSA Guide</a>.</p>
+      </div>
+
+      
+      <h3 style="font-size: 1.2rem; font-weight: 800; margin: 0 0 0.85rem;">Frequently Asked Questions</h3>
+      <div style="display: grid; gap: 0.85rem; margin-bottom: 1.5rem;">
+        
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Why should households below 250% FPL almost always check Silver ACA plans first?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Extra Cost-Sharing Reductions (CSRs) legally attach ONLY to Silver plans—raising real actuarial value from 70% up to 73%, 87%, or 94% with sharply lower deductibles and copays at no extra premium.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">What is the maximum an ACA Marketplace plan can charge in-network in one year?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Every ACA-compliant plan caps total annual in-network deductibles, copays, and coinsurance at the federal Out-of-Pocket Maximum ($9,200 single / $18,400 family baseline limits, excluding out-of-network balance billing).</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Are preventive annual physicals and screenings subject to my HDHP deductible?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">No. Federal ACA rules require all non-grandfathered health plans—including Bronze HDHPs—to cover in-network preventive physicals, vaccines, and screenings at $0 copay before meeting any deductible.</p>
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid var(--color-border); padding-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+        <strong style="font-size: 0.86rem; color: var(--color-text-muted);">Related Guides &amp; AINS Modules:</strong>
+        <a href="/guide-hdhp-vs-ppo-health-insurance-hsa" class="btn btn-outline btn-sm">HDHP vs. PPO Health Insurance &amp; HSA Math &rarr;</a><a href="/guide-glp1-ozempic-wegovy-health-insurance-coverage" class="btn btn-outline btn-sm">2026 GLP-1 Prescription Coverage Rules &rarr;</a><a href="/calculator-life" class="btn btn-outline btn-sm">Term Life Income Replacement Calculator &rarr;</a>
+      </div>
+    </section>
   </main>
 
   <!-- Quote Modal -->

@@ -46,26 +46,59 @@
 
   <!-- WebApplication Schema for Google Rich Snippets -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Pet Insurance Premium Estimator",
-    "url": "https://policyguideusa.com/calculator-pet",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Pet Insurance Premium Estimator",
+      "url": "https://policyguideusa.com/calculator-pet",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Calculate veterinary insurance costs for dogs and cats based on breed risk factors, pet age, and reimbursement tiers.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PolicyGuide USA",
+        "url": "https://policyguideusa.com",
+        "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+      }
     },
-    "description": "Calculate veterinary insurance costs for dogs and cats based on breed risk factors, pet age, and reimbursement tiers.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "PolicyGuide USA",
-      "url": "https://policyguideusa.com",
-      "logo": "https://policyguideusa.com/assets/images/policyguide-logo.svg"
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does pet insurance cover pre-existing conditions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Any illness or injury showing symptoms before enrollment or during the 14-day illness waiting period (or 6-month orthopedic/cruciate waiting period) is excluded—making early puppy/kitten enrollment critical."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between an Annual Deductible and a Per-Incident Deductible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An annual deductible is paid once per policy year across all conditions, whereas a per-incident deductible resets separately for every new diagnosis (meaning multiple recurring conditions cost more out of pocket)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are prescription diets and hereditary breed disorders covered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comprehensive Accident + Illness plans typically cover hereditary conditions (hip dysplasia, cherry eye, cancer) once waiting periods clear, while routine exam fees and prescription diets often require optional riders."
+          }
+        }
+      ]
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
@@ -409,6 +442,53 @@
         </div>
       </aside>
     </div>
+  
+    <section id="adsense-guide-block" class="card" style="padding: 1.85rem; margin-top: 2rem; border: 1px solid var(--color-border);">
+      <span class="badge badge-primary" style="margin-bottom: 0.45rem;">Methodology &amp; 2026 Benchmarks</span>
+      <h2 style="font-size: 1.45rem; font-weight: 800; margin: 0 0 0.65rem;">How Pet Insurance Reimbursement, Waiting Periods &amp; Pre-Existing Rules Work</h2>
+      <p style="font-size: 0.96rem; color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">Modern US pet insurance functions like property reimbursement rather than human HMO networks: you pay any licensed veterinarian or emergency specialist directly, submit the itemized invoice, and receive 70%–90% reimbursement above your annual deductible up to your annual cap.</p>
+
+      <div style="overflow-x: auto; margin-bottom: 1.35rem; border: 1px solid var(--color-border); border-radius: 8px;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.91rem;">
+          <thead>
+            <tr style="background: rgba(56, 189, 248, 0.1); border-bottom: 2px solid var(--color-border);">
+              <th style="padding: 0.75rem 0.95rem; font-weight: 700;">Coverage Tier</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Annual Deductible</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Reimbursement %</th><th style="padding: 0.75rem 0.95rem; font-weight: 700;">Avg Monthly Cost (Dog / Cat)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Accident-Only Basic</strong></td><td style="padding: 0.75rem 0.95rem;">$250 – $500</td><td style="padding: 0.75rem 0.95rem;">80%</td><td style="padding: 0.75rem 0.95rem;">$16 – $28 / mo (Dog) &bull; $10 – $16 / mo (Cat)</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Accident + Illness Standard ($10k Cap)</strong></td><td style="padding: 0.75rem 0.95rem;">$250 – $500</td><td style="padding: 0.75rem 0.95rem;">80%</td><td style="padding: 0.75rem 0.95rem;">$45 – $78 / mo (Dog) &bull; $24 – $42 / mo (Cat)</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Accident + Illness Unlimited</strong></td><td style="padding: 0.75rem 0.95rem;">$500</td><td style="padding: 0.75rem 0.95rem;">90%</td><td style="padding: 0.75rem 0.95rem;">$68 – $115 / mo (Dog) &bull; $34 – $55 / mo (Cat)</td></tr><tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.75rem 0.95rem;"><strong>Wellness &amp; Preventive Add-On</strong></td><td style="padding: 0.75rem 0.95rem;">$0 (Flat Allowance)</td><td style="padding: 0.75rem 0.95rem;">Scheduled caps</td><td style="padding: 0.75rem 0.95rem;">+$18 – $32 / mo for vaccines, dental &amp; exams</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: var(--color-bg); border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 1.15rem 1.25rem; margin-bottom: 1.5rem;">
+        <h3 style="font-size: 1.06rem; font-weight: 800; margin: 0 0 0.4rem; color: var(--color-primary);">Worked Example: $6,200 CCL Knee Surgery Reimbursement Math</h3>
+        <p style="font-size: 0.93rem; color: var(--color-text-main); line-height: 1.65; margin: 0;">Suppose your 4-year-old Labrador needs bilateral cranial cruciate ligament (CCL) surgery costing <strong>$6,200</strong> under an 80% reimbursement plan with a $500 annual deductible (already unmet). Payout calculation: <code>($6,200 &minus; $500 deductible) &times; 80% = $4,560 reimbursed</code> under an annual deductible policy, leaving $1,640 out of pocket instead of $6,200.</p>
+      </div>
+
+      
+      <h3 style="font-size: 1.2rem; font-weight: 800; margin: 0 0 0.85rem;">Frequently Asked Questions</h3>
+      <div style="display: grid; gap: 0.85rem; margin-bottom: 1.5rem;">
+        
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Does pet insurance cover pre-existing conditions?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">No. Any illness or injury showing symptoms before enrollment or during the 14-day illness waiting period (or 6-month orthopedic/cruciate waiting period) is excluded—making early puppy/kitten enrollment critical.</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">What is the difference between an Annual Deductible and a Per-Incident Deductible?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">An annual deductible is paid once per policy year across all conditions, whereas a per-incident deductible resets separately for every new diagnosis (meaning multiple recurring conditions cost more out of pocket).</p>
+        </div>
+        <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.15rem;">
+          <h4 style="font-size: 1rem; font-weight: 800; margin: 0 0 0.35rem;">Are prescription diets and hereditary breed disorders covered?</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">Comprehensive Accident + Illness plans typically cover hereditary conditions (hip dysplasia, cherry eye, cancer) once waiting periods clear, while routine exam fees and prescription diets often require optional riders.</p>
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid var(--color-border); padding-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+        <strong style="font-size: 0.86rem; color: var(--color-text-muted);">Related Guides &amp; AINS Modules:</strong>
+        <a href="/guide-pet-insurance-buying-guide" class="btn btn-outline btn-sm">Complete Pet Insurance Buying Guide (2026) &rarr;</a><a href="/calculator-health" class="btn btn-outline btn-sm">Human Health &amp; ACA Subsidy Calculator &rarr;</a><a href="/ains-101-why-we-have-insurance" class="btn btn-outline btn-sm">AINS 101: How Indemnity &amp; Deductibles Work &rarr;</a>
+      </div>
+    </section>
   </main>
 
   <!-- Quote Modal -->
